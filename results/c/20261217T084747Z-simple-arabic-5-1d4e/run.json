@@ -1,0 +1,33 @@
+{
+"mode": "final",
+"run": "20261217T084747Z-simple-arabic-5-1d4e",
+"cell": {
+"name": "simple-arabic-5",
+"route": "c",
+"family": "simple",
+"language": "arabic",
+"error": 0.05,
+"languages": [
+"arabic",
+"hebrew"
+],
+"solver": "routes.c.solver",
+"settings": {
+"starts": 2,
+"keep": 1,
+"code_trials": 40000,
+"error": 0.05,
+"codes": false
+},
+"threads": 6,
+"time_limit_s": 600,
+"uses_model": false
+},
+"commit": "c830b3acf960ac61f3eac3c96d345d834ecf7ef0",
+"salt": "1d4ea21ec13220de4d910d9e6ca792ee",
+"cell_sha256": "321d55e8f3ac5ca2f64a2b82925196c755c29e45acb49649a1d1de66ebbf7ac2",
+"pair": [],
+"cell_path": "routes/c/cells/02-simple-arabic-5.json",
+"sources": "arena.runner",
+"started": "20261217T084747Z"
+}

@@ -1,0 +1,26 @@
+{
+"mode": "tune",
+"cell": {
+"name": "known-italian",
+"route": "b",
+"family": "naibbe-known",
+"language": "italian",
+"error": 0.0,
+"languages": [
+"latin",
+"italian"
+],
+"solver": "routes.b.known",
+"settings": {
+"sign_starts": 10
+},
+"threads": 6,
+"time_limit_s": 600,
+"uses_model": false
+},
+"controls": 4,
+"negatives": 4,
+"first_seed": 11,
+"sources": "routes.b.sources",
+"started": "20261217T082351Z"
+}

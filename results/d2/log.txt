@@ -1,0 +1,234 @@
+Route D2. Step A. Times are UTC. Each row gives the file time, SHA-256 and path.
+Git could not create PROJECT/index.lock. Permission denied at 2026-12-17T12:45:22Z.
+These four batches are local. Commit in this order before any matching. This log omits its own hash.
+
+1. 2026-12-17T12:45:38+00:00 Code and tests. Ruff passed. Mypy passed on arena (36 files) and D2 (13 files). Pytest passed 115 tests in 134.55 s.
+2026-12-17T12:39:31+00:00 3ed2eb41656b3e86be2e9a87c1068e3e6c62367ebfdb8a4306a736f161abbbd6 .gitattributes
+2026-12-17T12:40:05+00:00 2e06d292e75776038e2ad3d7b6f695eb7106271a4991e712df38b34614298434 pyproject.toml
+2026-12-17T12:32:18+00:00 20a74bc5d08505c16ccc983fa122308fded479828ad14462c0dc54b2c0480c13 routes/d/match/__init__.py
+2026-12-17T12:39:54+00:00 5821cf4384a0de39798e78824b9baba4a18a39a3ee9958c3addd66436d542f63 routes/d/match/__main__.py
+2026-12-17T12:39:20+00:00 4c852af2eceaf9dd90e80e5dfefd2cef0d0a145835f4dd3f5550c7d7d6cece6e routes/d/match/cards.py
+2026-12-17T12:32:21+00:00 b913e637c179040a1305ab810eacbf2861ccf30ca582c39b37b838bb9560f75e routes/d/match/common.py
+2026-12-17T12:42:32+00:00 0f40d1b17e35251b4a828fff4517af49a06b9cb713704c89e88a92b043091870 routes/d/match/mapping.py
+2026-12-17T12:42:34+00:00 5ad7e90cacfc957261b8b73f1632dcc1801eb4ebd0daded74eb5952be0ccab23 routes/d/match/pipeline.py
+2026-12-17T12:36:24+00:00 e6fd94a9de73fb745d77734c97671eaeb97f3a411735f98ad0d0e7dc82af5642 routes/d/match/power.py
+2026-12-17T12:42:50+00:00 fc7f3edc52f414e7d8287865d54dfc27e29cec81bbc17b6a36f0990e86440bdd routes/d/match/report.py
+2026-12-17T12:39:23+00:00 1df2922755fdf69143133590562a0a6fce2a86eda9bfbe4aaedad87a7389bd92 routes/d/match/session.py
+2026-12-17T12:37:04+00:00 f61dde926f5226663bc8d33621d84e398438ca3dbac1d5817189f31a0ee42ea2 routes/d/match/stats.py
+2026-12-17T12:42:06+00:00 e6c623dac2f0c4899a4c0260eba6fb29c39472902a9b6167c03ecb37ba1195c5 routes/d/match/tests/test_chain.py
+2026-12-17T12:42:04+00:00 a73f76402e8038bf16ab7e866fc111fb3021ddbfdddd07a97609047f5e06f402 routes/d/match/tests/test_measure.py
+2026-12-17T12:42:03+00:00 252b5ca0f4df233d9847f163609fbf4dcc70b953441fee3fd88e5a79d89d0aca routes/d/match/tests/test_prepare.py
+
+2. 2026-12-17T12:47:32+00:00 Method, seeds, call order and Step B commands. No matches exist.
+2026-12-17T12:47:16+00:00 554206a713171e8ed02a87cdc7db514a456dee40e9d678165f8fdfc110cd6ecb results/d2/README.md
+
+3. 2026-12-17T12:47:42+00:00 Private map and fixed offers. 116 objects. 1,802 figure pairs and 621 part to plant pairs.
+2026-12-17T12:47:34+00:00 80fe675fe482e7b76b4de18b98293889f507481471a453f852147fc22c5a6a50 results/d2/map.json
+2026-12-17T12:47:34+00:00 cb8b5d38aea86fdd19c0da144c57b271fecf33f81c7ea49136bb9ae32232d837 results/d2/offered.json
+
+4. 2026-12-17T12:48:11+00:00 Two private packet manifests, then the files they cover. Each packet contains four prompts and 40 images. No call ran.
+2026-12-17T12:47:45+00:00 f263b997b60d47c4bf7242d86776bd2315c454504373cd4a8fe18ad82a8b112e <packet root>/m1/BEKCSH-01.png
+2026-12-17T12:47:45+00:00 a10b846a333cd5b1554149d7e7c721fc4bffc87f91c2c99024a5a59300d8105a <packet root>/m1/BEKCSH-02.png
+2026-12-17T12:47:45+00:00 96f383dec5fb5f8472859b40699b2602e8f66cb58817be856f8e2785e44d2d1e <packet root>/m1/BEKCSH-03.png
+2026-12-17T12:47:45+00:00 5fe2eab7e215516fe1fa38cbe12729632891f502cc79fde8741a1987051d4537 <packet root>/m1/BEKCSH-04.png
+2026-12-17T12:47:45+00:00 a0bd9289e0bccdf70c672b84eff95ba99d47cf2a75d33bcce5373d932db6a034 <packet root>/m1/BEKCSH-05.png
+2026-12-17T12:47:45+00:00 410eda51f370d8793d77339ca45ab4e8ccdf14b041048c82a0b8a50618f4f46f <packet root>/m1/BEKCSH-06.png
+2026-12-17T12:47:45+00:00 f5799641f90fc4fa2b4bd0a05847c45de19e8c7b2c909eb842aa7569443dfe33 <packet root>/m1/BEKCSH-07.png
+2026-12-17T12:47:45+00:00 827050fadd60abdd8be693d2461699a2f4a53c54a14dd593f25d21e116c47b39 <packet root>/m1/BEKCSH-08.png
+2026-12-17T12:47:45+00:00 57fae44273560c4d625a27639393dc7fd8e366b1c19e8d3c8f7dcd8f3462376f <packet root>/m1/BEKCSH-09.png
+2026-12-17T12:47:45+00:00 0bd34cef042f7a5e7a36a0abd61215a97354425fb6308b1df2d78202f35babbe <packet root>/m1/BEKCSH-10.png
+2026-12-17T12:47:45+00:00 fd449fd4edf67eda17f9d3634171059f236d1e97bcdfa94e5eaf23a5c80f4c42 <packet root>/m1/FXXTPS-01.png
+2026-12-17T12:47:45+00:00 01e517afc1d85ee5ca316fc55d700cc8f27a4add532b4870c81907b8db581e73 <packet root>/m1/FXXTPS-02.png
+2026-12-17T12:47:46+00:00 e16dc68871b573d09600bce56fbc004bd6983e6faa96b30a907ca4e635717213 <packet root>/m1/FXXTPS-03.png
+2026-12-17T12:47:46+00:00 9d4be67231502036ebee76e61e9828c4c9b023c8530be4930b7337f9256c097b <packet root>/m1/FXXTPS-04.png
+2026-12-17T12:47:46+00:00 3ae05e6ed784bf8c892151c157470c1da00c1ea20c305a194266876868eff1c9 <packet root>/m1/FXXTPS-05.png
+2026-12-17T12:47:46+00:00 a638ea2db240b9bedb8659e6527e972a855ccc87be33537e6280ee4126298aee <packet root>/m1/FXXTPS-06.png
+2026-12-17T12:47:46+00:00 4afb01fb666c831257e1bc770ea2262e7222c257912c5e7314f9fa1fb0b31282 <packet root>/m1/FXXTPS-07.png
+2026-12-17T12:47:46+00:00 f8cb9fef015836c9395488f59e818282f330216117ee6ee2a5d594efed26d56a <packet root>/m1/FXXTPS-08.png
+2026-12-17T12:47:46+00:00 6a4ffdbc768ed1abb7bd9874f9c61de0342cf5959b114fc4d2f42dc4a99c9410 <packet root>/m1/FXXTPS-09.png
+2026-12-17T12:47:46+00:00 2ab311eeda8a51e55ec6c2573ba4217276e5ece092c16dc207269141ec33c46a <packet root>/m1/FXXTPS-10.png
+2026-12-17T12:47:44+00:00 171f5d6fa34ce31783a53147587b28b4995fb71a23401c4a374510e1c0f57b0c <packet root>/m1/JFTLQX-01.png
+2026-12-17T12:47:44+00:00 f144bd5e192ed7c552399dbb2be80ec48fbd2581bebb782b9cc88341d8a5c3b6 <packet root>/m1/JFTLQX-02.png
+2026-12-17T12:47:44+00:00 e755a6fef3f20d2bb16b32ff949d47db7983afaf6c8c9e73cc06c9b32b8da616 <packet root>/m1/JFTLQX-03.png
+2026-12-17T12:47:44+00:00 b984688842b19a96aa63fa87b5a9aa19883d6783628db40e1eb627fc9724d3e2 <packet root>/m1/JFTLQX-04.png
+2026-12-17T12:47:44+00:00 6ddea4d31e8f7f1b9de2d59ed1e9d120110f42293d35457c14a974fec33ea5b1 <packet root>/m1/JFTLQX-05.png
+2026-12-17T12:47:44+00:00 59e8f5afe6639497a771b90fa30d59db213eb12896561629c590efb383276d7b <packet root>/m1/JFTLQX-06.png
+2026-12-17T12:47:44+00:00 b6d2839cd10b55693e8c914b1761e078920dd945eb4ca721cca37cad637d3934 <packet root>/m1/JFTLQX-07.png
+2026-12-17T12:47:44+00:00 d94eeaed47487fae8acf41621f7cbb193bff5e25a37959198a7943f1575f7773 <packet root>/m1/JFTLQX-08.png
+2026-12-17T12:47:44+00:00 b6982a5265b85e0ffe12cab9baf483139a94445f71aa9d4418c251013a90ee6d <packet root>/m1/JFTLQX-09.png
+2026-12-17T12:47:44+00:00 6a8e3d93c9b80db59d75d5213f8bd5d9c8ac8ba318419957d727d882268b9e46 <packet root>/m1/JFTLQX-10.png
+2026-12-17T12:47:44+00:00 31433d741882b6102e49e156342b0eedcc227d4c9a892108d0b7bfb3c9a31b73 <packet root>/m1/prompt-01.txt
+2026-12-17T12:47:45+00:00 93a9dad5c0edae7b6da14df77971f015a8f4ffb4d6861b840e1881b4b33e7551 <packet root>/m1/prompt-02.txt
+2026-12-17T12:47:46+00:00 3a77b205b0babc0d6e617c796972e6fb3df36ef2d919cb6875fe3b670d504171 <packet root>/m1/prompt-03.txt
+2026-12-17T12:47:48+00:00 0deaa3eeb02225e471f893eef15b4f286f7f719e35d8815db28b4bde1e7bcb0c <packet root>/m1/prompt-04.txt
+2026-12-17T12:47:46+00:00 a44e965758734e6da7b6f5bb6ccacb600f94967d18260be4867023ee526f52d4 <packet root>/m1/QCRYJX-01.png
+2026-12-17T12:47:47+00:00 ee5ada6150edf581a60a4a01344f8f195f74b5ce63ba336176bf7ec8c17cdc55 <packet root>/m1/QCRYJX-02.png
+2026-12-17T12:47:47+00:00 3573675846607017724908fc8717177bf0ac430f3dcabff23894179a99b0353c <packet root>/m1/QCRYJX-03.png
+2026-12-17T12:47:47+00:00 47bff69230cefd444e6be44c2721cdafe5f4d797e50b33a250181f83d8b88e8a <packet root>/m1/QCRYJX-04.png
+2026-12-17T12:47:47+00:00 30c779cf43a1e19eded4ec6fcdb41b285733097e2ffe028f625110a7109b68e1 <packet root>/m1/QCRYJX-05.png
+2026-12-17T12:47:47+00:00 72cf1ec1a6605246dd225b5057c43dbd9d28033dc8bcbfa2665d26b3227db267 <packet root>/m1/QCRYJX-06.png
+2026-12-17T12:47:48+00:00 2c7715c53581181023f47efaab16cbfc08d3dde09482015f6815d02d746c693b <packet root>/m1/QCRYJX-07.png
+2026-12-17T12:47:48+00:00 9cda2ab2de0c31dd59d64ba106522e27f8915e29894d88b935072e4e1f9d8dcf <packet root>/m1/QCRYJX-08.png
+2026-12-17T12:47:48+00:00 aa433d2fd7d67d9a79b42b24773aac0403a7c0d2666d3d6b2949db6084e7a3fc <packet root>/m1/QCRYJX-09.png
+2026-12-17T12:47:48+00:00 e56405261d13b58ec7ab5008679e8cd4ccb2380ef5efe9f05d6ae0cec33cbdd0 <packet root>/m1/QCRYJX-10.png
+2026-12-17T12:47:51+00:00 041f4b340bda753d3e1228e2ae0d6d8c85016eb644b7b5f62730813e461a9f2a <packet root>/m2/AUJBKZ-01.png
+2026-12-17T12:47:51+00:00 9b7f2f7f1bd6d9a21ec4ec21b9877816e706e68516e38b33be227c13a2d3b7a3 <packet root>/m2/AUJBKZ-02.png
+2026-12-17T12:47:51+00:00 f1db2305f0dc24a576abf58ac4f25545ead581d2876d9c6acdcc53d4037f51a0 <packet root>/m2/AUJBKZ-03.png
+2026-12-17T12:47:51+00:00 cadb690a412dd899fe259961e19c6a5704a740d7a1db493569ee5cec0b64c442 <packet root>/m2/AUJBKZ-04.png
+2026-12-17T12:47:51+00:00 7261ad199dff276949a6f2be210265156dd0e21d9cb02607378c1d0be4e50814 <packet root>/m2/AUJBKZ-05.png
+2026-12-17T12:47:51+00:00 8154719baf318b9976695b8398284fce99f9d2af694ef726848c6f83f83057bf <packet root>/m2/AUJBKZ-06.png
+2026-12-17T12:47:51+00:00 99e9d4fb7b2745036125f4b4572271a1ff8090d3a445403259d4e348d2f40f44 <packet root>/m2/AUJBKZ-07.png
+2026-12-17T12:47:51+00:00 874c0118c9978aa4ed73a282beaf611709a83e7ecdf81bcf1bfef87b317b4a3a <packet root>/m2/AUJBKZ-08.png
+2026-12-17T12:47:51+00:00 835758e71dd1c3c4720ac068ee6bff37b047f7f911dae1c5bd69acda7c2e8b3d <packet root>/m2/AUJBKZ-09.png
+2026-12-17T12:47:51+00:00 b125dd320f3ad47b3735deac1e7b039620b199602a437084dd55b74d568d3ad4 <packet root>/m2/AUJBKZ-10.png
+2026-12-17T12:47:50+00:00 ce1973f66597da7c73c56f27b6c52fe2793bb4b7a199248e857906ad3e9ead56 <packet root>/m2/prompt-01.txt
+2026-12-17T12:47:51+00:00 3e63c635d18d58a45759febae09536e45b16680f18f497002126b00913289fe2 <packet root>/m2/prompt-02.txt
+2026-12-17T12:47:51+00:00 8122f88676e66dab5f7dda81c4f0df864c750b99358b7be6f7dfe7c59a648380 <packet root>/m2/prompt-03.txt
+2026-12-17T12:47:53+00:00 222e4cfd338c3efaf879a7d05a1be301eb27a0b2e25cad6b24d6ee10c89cc665 <packet root>/m2/prompt-04.txt
+2026-12-17T12:47:49+00:00 1caead23db6a1a99065e630481ae93f21cd4926a55c7234dc5fd382c5a42be82 <packet root>/m2/RXDVVD-01.png
+2026-12-17T12:47:49+00:00 926a93bfb0cbdbaa740506a53caf67c7abc2c89ba816f257456322e2707a6b08 <packet root>/m2/RXDVVD-02.png
+2026-12-17T12:47:49+00:00 b038a731643cd82dc568f05a7aa6e704cb02ffcf31be8e8e0eb4931004d46c8b <packet root>/m2/RXDVVD-03.png
+2026-12-17T12:47:49+00:00 63df6380d4d94334519a77035553493ecac5d0c2667165c905994a7f22801df2 <packet root>/m2/RXDVVD-04.png
+2026-12-17T12:47:49+00:00 f49cf6a641b1cb528013ce03d40fad9e36a2ddec35308be677ede58f78cbac91 <packet root>/m2/RXDVVD-05.png
+2026-12-17T12:47:49+00:00 98d306e9298a0ec4768cb18fe3c0505864c23e146c1f05000cda91cd4939365e <packet root>/m2/RXDVVD-06.png
+2026-12-17T12:47:49+00:00 9bc6fc4ef68497677b7eb6974845cf4839bdc177ace7097e2dd4e08c0db92750 <packet root>/m2/RXDVVD-07.png
+2026-12-17T12:47:49+00:00 0da897c04637f4c6c7911a8ca7776b317dc3ba0573398e4656896887538705b5 <packet root>/m2/RXDVVD-08.png
+2026-12-17T12:47:50+00:00 e69f3ca25df60a6c963a2f7d2f5a47731c69d239c7423e170ad6e4cae89922f3 <packet root>/m2/RXDVVD-09.png
+2026-12-17T12:47:50+00:00 649d48eb20ae49e6aedd5de47ad824134039f3fef6d85c6ba694d38957698808 <packet root>/m2/RXDVVD-10.png
+2026-12-17T12:47:50+00:00 f3827ddcc3b785265b61cf8e00a4149db192b2db958a2680b0685f91ea090ce3 <packet root>/m2/XZGWBK-01.png
+2026-12-17T12:47:50+00:00 cc00fa37b8b8a83995c4ebca174a3252429fe1088ca6b4c2fe63015ba096a165 <packet root>/m2/XZGWBK-02.png
+2026-12-17T12:47:50+00:00 8c3cccebcde7478c8291d400bbab480802e164445f41056f7538eacccf90bb0f <packet root>/m2/XZGWBK-03.png
+2026-12-17T12:47:50+00:00 fbac747b92e17abbdecacd3b0bbbec3858a2fc1bee58cd634c5a628095fa75de <packet root>/m2/XZGWBK-04.png
+2026-12-17T12:47:50+00:00 d914708d3bad3cccd8c0bae68a70b64cdc90097ab987854e7cd8109e71f8ef4e <packet root>/m2/XZGWBK-05.png
+2026-12-17T12:47:50+00:00 354d3df4e10f8eda92c990c33631bc7a4dffcc93865bf217a33409520a06e11c <packet root>/m2/XZGWBK-06.png
+2026-12-17T12:47:50+00:00 e1ccd5756ee9ac99800435f28908fa4e58f138a20936112adcf62d800a331ce5 <packet root>/m2/XZGWBK-07.png
+2026-12-17T12:47:50+00:00 859976c12e48094bcaa29bece314b2d56ee5f27c7a890825be7612cb3f343c4c <packet root>/m2/XZGWBK-08.png
+2026-12-17T12:47:50+00:00 ec1288d373cbd2825289a7841a1c6c4fd96da389011148274c5afa267bda5498 <packet root>/m2/XZGWBK-09.png
+2026-12-17T12:47:51+00:00 79db702fa9952439c10fe47ca77418effe8d93a834f81784817e8ae18619b10e <packet root>/m2/XZGWBK-10.png
+2026-12-17T12:47:52+00:00 7b5ce1a985a1289b9054b1d1caef08154c4e29a157a91ef096ad99f18de37969 <packet root>/m2/ZHHBMA-01.png
+2026-12-17T12:47:52+00:00 e9e2d56c13f2c814973b6adc9928c6f29cbb9ea316841f1152f4c72e9d8641d6 <packet root>/m2/ZHHBMA-02.png
+2026-12-17T12:47:52+00:00 49b9796a4931f1404d6b93b851610f85b50977a43e1027c8e0f37774d4350873 <packet root>/m2/ZHHBMA-03.png
+2026-12-17T12:47:52+00:00 6b17628afc6ae0d711c148d9b82989cb9e1d0b8ea79ff69f4c9b9ed4203e9c08 <packet root>/m2/ZHHBMA-04.png
+2026-12-17T12:47:52+00:00 ce81a7b42ccd84972f6797132581db8054a1ec761b062fbeaa774a060c73fe73 <packet root>/m2/ZHHBMA-05.png
+2026-12-17T12:47:53+00:00 610b0eee1900e4b4111b91db783227589c828b7b722e0202f91209ac126cf592 <packet root>/m2/ZHHBMA-06.png
+2026-12-17T12:47:53+00:00 8670b4f558ebe1ac74f4a59f973d2ea93f03ae5eced479faf29bd23f2bf0a218 <packet root>/m2/ZHHBMA-07.png
+2026-12-17T12:47:53+00:00 17b81ccbe69d137d74da0c4b5a1ebbcbb1a08cb43467890493f469534f620948 <packet root>/m2/ZHHBMA-08.png
+2026-12-17T12:47:53+00:00 2196dd1cb27fccb408336a560f013fb61e15b9e4d191733db38785ad5d833b50 <packet root>/m2/ZHHBMA-09.png
+2026-12-17T12:47:53+00:00 4b101671a0915064d7603599041d07e8a8e1fce6b07a9f6bd0ed97eba83655b2 <packet root>/m2/ZHHBMA-10.png
+2026-12-17T12:47:49+00:00 09bc00278faf919a3ad37e00ab4915a97dc6ca6b49975ff7d36f179f55ff6323 results/d2/m1.json
+2026-12-17T12:47:54+00:00 1ae9aeb72874eb80c12f06b55075ba1b458c24bd8d501256d6671f80dfb352fd results/d2/m2.json
+
+Added by the orchestrating session at the commit, before any matching: the packet root had a personal path in
+common.py, README.md and this log. It is now the variable VOYNICH_PACKETS. So the hashes above for common.py and
+README.md are those of the files before this change. No other byte changed. The four batches are committed in this order.
+
+Route D2. Repair 1. 2026-12-17T13:18:43+00:00.
+The older hashes above belong to Step A. The rows below give the new SHA-256 values for this repair.
+This log keeps the original 14,187 bytes. It omits its own hash. Commit these batches in order.
+No matcher ran. The tests used made-up replies and temporary files. No real freeze, power run or join ran.
+
+One check now rejects two answers or an invalid reply at call time and at audit.
+Only a logged failed reply can use the one retry. A restart checks all attempts. Two failures void the session.
+The eight prompts distinguish unfinished work from a completed comparison with no confident match.
+The report counts distinct unclear objects in the shared pairs and states the limits of agreement.
+It gives each defined null mean without relaxing the rule for a p-value.
+Power now gives the least, mean and most copies and shares over all 200 runs.
+The notes cover the page count, locus and ring evidence, EVA characters and the cost of the pair search.
+Tests cover the reply history, a restart, unequal lengths, clock errors, counts, disclosures and small samples.
+
+Pytest on routes/d passed 146 tests in 95.52 s. Ruff passed. Mypy on arena and routes/d/match passed (50 files).
+Adding the root as a third mypy target lists arena twice. That separate check stopped at the duplicate module.
+
+Verified before and after. The 80 cards match all 80 Step A hashes above.
+Each packet offers all 1,802 figure pairs and 621 part to plant pairs exactly once.
+Only four prompt hashes changed in each manifest. The names, rows, cells and order stayed fixed.
+Seeds remain 71031, 71047, 71059 and 71069 for m1, m2, draws and power.
+The card list uses sorted packet paths. Each line is the hex hash, two spaces, the path and LF.
+785f83abc9967c2861382e3376969d5f916a9fbe2ed8469018057968fda4339c  80 cards (list SHA-256)
+80fe675fe482e7b76b4de18b98293889f507481471a453f852147fc22c5a6a50  results/d2/map.json
+cb8b5d38aea86fdd19c0da144c57b271fecf33f81c7ea49136bb9ae32232d837  results/d2/offered.json
+a1d086d1420ef93464d22aeb4fde2469e1f60fcfc3c927c965d267bfc703cf10  routes/d/match/common.py (seeds and file names)
+
+1. Check each answer and keep both attempts.
+2026-12-17T13:14:48+00:00 439421c7a126a1aef893221fc024dda66bd7828ec06ed88707d915b449428ff6 routes/d/match/session.py
+2026-12-17T13:14:18+00:00 6ce5460d70988d31b2ff08d17de9c0ba9e108914dc868b7660d2e45566ef1609 routes/d/match/tests/test_session.py
+
+2. Clarify comparison rules and refresh prompt hashes.
+2026-12-17T13:14:51+00:00 d9b479e3722f388c26c951d1e0ab934a209a9ccccfefa650d1b2d61b14927292 routes/d/match/cards.py
+2026-12-17T13:13:25+00:00 7f082655309eeca14016626d0042cde2ef5999c76c5ba7bc123fd48dac396f65 routes/d/match/tests/test_prepare.py
+2026-12-17T13:15:59+00:00 3abb78da36a239c8f779c143cd76e728649fef85010d8cf242accd4f9f319cb4 results/d2/m1.json
+2026-12-17T13:16:00+00:00 271eaa7547f707bc62e12cae0eca2d51de487ef95acd079461bdba1c82f560e4 results/d2/m2.json
+2026-12-17T13:15:59+00:00 a9874c5734673b05c697879d28e2f29d5055c7e084a66de33c8115fe3e78349c <packet root>/m1/prompt-01.txt
+2026-12-17T13:15:59+00:00 e10b51ca6a643015dceeeb2cd27bb6cf8f09bc7cc03b56b6453c16a11cec8753 <packet root>/m1/prompt-02.txt
+2026-12-17T13:15:59+00:00 24c6a53f19355358b2f3bcb2d4ee9d610699e3705aca292d8448813003e34354 <packet root>/m1/prompt-03.txt
+2026-12-17T13:15:59+00:00 db9e97689253eaf01b96435616804bc59bb8b614a698a2bbd08f315d1e75df71 <packet root>/m1/prompt-04.txt
+2026-12-17T13:16:00+00:00 691f1bde137ba5168b8f5a4cd684d6dc986dd2cdca0fea3b3e11da77eaa4f117 <packet root>/m2/prompt-01.txt
+2026-12-17T13:16:00+00:00 7f4f20b173029e5c39a60b9cc0f21f671767f7758b3887411dca4ca5095f7a7c <packet root>/m2/prompt-02.txt
+2026-12-17T13:16:00+00:00 c509aa486bd0be9d88554e4c5ff73cfe3d3b9521306d98411d826fef223def1e <packet root>/m2/prompt-03.txt
+2026-12-17T13:16:00+00:00 e9dca5b79b715749570389a3b8db60784d56dfcc79af1104e91ed3d2cab56446 <packet root>/m2/prompt-04.txt
+
+3. Keep defined null means and count all 200 planting runs.
+Include the power table change in routes/d/match/report.py here so it uses the new shares. Its final hash is below.
+2026-12-17T13:11:36+00:00 b4a14b65f66e12f78fcedf304de355673f43f46c9c0c736189175bea96cb1acf routes/d/match/stats.py
+2026-12-17T13:11:38+00:00 eec8c06e17c44253858758961e2a9866859363e823c2435b6abc530688f96466 routes/d/match/power.py
+2026-12-17T13:08:26+00:00 a4f33150c4050fa9bc22898952445c4d5f9a4ba75dbabf2725bd78f3368c0290 routes/d/match/tests/test_measure.py
+
+4. Report unclear objects, limits and means. Include the rest of routes/d/match/report.py.
+2026-12-17T13:14:49+00:00 0910369a26c44627e64694351942d2a6834dfc98985e25cef4a1080cc8abe214 routes/d/match/report.py
+2026-12-17T13:11:39+00:00 8610199f22c3cb8fd2d623f11b2a4ae06a7190d7447ea34acd96646268b5b18b routes/d/match/pipeline.py
+2026-12-17T13:14:19+00:00 7da461c6ad8dc6dd68985e197f9fa171822245e1cdef2b4807846bfb6caee894 routes/d/match/tests/test_chain.py
+
+5. Record the method, recovery steps and repair hashes.
+2026-12-17T13:15:43+00:00 988481043592de54f56b0d6288f0e80e428757f35e9ac92acc6b9006e90294d3 results/d2/README.md
+Include results/d2/log.txt in this batch.
+
+Route D2. Repair 2. 2026-12-17T13:46:31+00:00.
+The first 19,312 bytes are unchanged from Step A and repair 1. This section omits its own hash.
+No matcher ran. Tests used stand-ins and scripted replies. No real freeze, power run or join ran.
+
+D2 checks the evidence before appending a single result to calls.jsonl. A refusal records audit-failed.
+An invalid first reply still allows one retry. Tests then supplied an in-folder command or a reused thread.
+Each refusal stopped m1 on restart and blocked every m2 job. Thread checks cover both matchers.
+Tests also cover a changed reply copy, a call that never started and a process error after a complete answer.
+All eight bad-history cases check their own error message. A progress message with a reply field counts as an answer.
+The notes explain the attempt loop, exit codes and who removes an empty job folder after a crash.
+
+Pytest on routes/d passed 153 tests in 150.54 s. Ruff passed. Mypy on arena and routes/d/match passed (50 files).
+With the root as a third target, mypy stopped at duplicate module "arena". The root alone repeats "conftest".
+With explicit package bases and data excluded, the wider check found 149 errors in 34 files outside arena and Route D.
+
+Only prompt-04.txt lost one line in each packet. Only its hash changed in each manifest.
+The printed rows still offer each of the 1,802 figure pairs and 621 part to plant pairs once per packet.
+The seeds remain 71031, 71047, 71059 and 71069 for m1, m2, draws and power.
+Unchanged SHA-256 values follow. Packet lists use sorted paths, with hash, two spaces, path and LF on each line.
+713627a42d3b838d7ecaab98da6d76047bde3c4539192b9b11932947bea2a946  log.txt before this section
+785f83abc9967c2861382e3376969d5f916a9fbe2ed8469018057968fda4339c  80 cards (list SHA-256, each card also checked against Step A)
+453b3c85e0f6e994aeb4abe2ee935467930f011f913e3e87a3fec4439a9c3884  6 figure prompts (list SHA-256)
+abc70e4aad9fc8523215024ffd66292119c114dbe21f9010a4452bc1e06b167b  seeds (sorted JSON as in pipeline.lock)
+80fe675fe482e7b76b4de18b98293889f507481471a453f852147fc22c5a6a50  results/d2/map.json
+cb8b5d38aea86fdd19c0da144c57b271fecf33f81c7ea49136bb9ae32232d837  results/d2/offered.json
+a1d086d1420ef93464d22aeb4fde2469e1f60fcfc3c927c965d267bfc703cf10  routes/d/match/common.py
+a9874c5734673b05c697879d28e2f29d5055c7e084a66de33c8115fe3e78349c  <packet root>/m1/prompt-01.txt
+e10b51ca6a643015dceeeb2cd27bb6cf8f09bc7cc03b56b6453c16a11cec8753  <packet root>/m1/prompt-02.txt
+24c6a53f19355358b2f3bcb2d4ee9d610699e3705aca292d8448813003e34354  <packet root>/m1/prompt-03.txt
+691f1bde137ba5168b8f5a4cd684d6dc986dd2cdca0fea3b3e11da77eaa4f117  <packet root>/m2/prompt-01.txt
+7f4f20b173029e5c39a60b9cc0f21f671767f7758b3887411dca4ca5095f7a7c  <packet root>/m2/prompt-02.txt
+c509aa486bd0be9d88554e4c5ff73cfe3d3b9521306d98411d826fef223def1e  <packet root>/m2/prompt-03.txt
+
+Commit in this order. Times are UTC. Packet files stay outside git.
+
+1. Check the whole attempt before writing its result.
+2026-12-17T13:41:14+00:00 d242cb4a32829cace795f56e52e4e076ab6fc600c42a5cfe4c7e0f80664fda33 routes/d/match/session.py
+2026-12-17T13:40:55+00:00 56dcc8378ea6cfa5d6f992361386cd4f6e062fcd320dca423a50d967fa3d276e routes/d/match/tests/test_session.py
+
+2. Keep the row rule for figures only.
+2026-12-17T13:38:53+00:00 25abf3e854d8014197a3a785406d3151e37c2bb91ee47b7d8505fd65b5fc1fcf routes/d/match/cards.py
+2026-12-17T13:37:34+00:00 a030553c127ee54805a6143e98856aae961d72e51999a15cf06bd7fd77616fc6 routes/d/match/tests/test_prepare.py
+2026-12-17T13:39:33+00:00 7766ab182aaff0bedd3721b680824fc5cb9b8462cb5d4e6ac96e03a9c18ad406 results/d2/m1.json
+2026-12-17T13:39:33+00:00 a11e364faaa1a7c34fb04bc8a95d15259f8ffd568cd06d0f3d771c5bba60af3c results/d2/m2.json
+2026-12-17T13:39:33+00:00 ec64c9ae9431d03603861d79d00cd82a5318bba3a52b2cc17f1e1c4106255a08 <packet root>/m1/prompt-04.txt
+2026-12-17T13:39:33+00:00 25b1ce03a8865c04020877dd939449350c672b473b943a57cb09a0e762ba8c26 <packet root>/m2/prompt-04.txt
+
+3. Record the operating steps and repair evidence.
+2026-12-17T13:40:14+00:00 2bb6166461dd20cb12cd6a066f9b1e565f71fa0fb7db85bb567a94b7fc27fbf6 results/d2/README.md
+Include results/d2/log.txt in this batch.

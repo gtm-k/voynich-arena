@@ -1,0 +1,3018 @@
+{
+ "sources": {
+  "data/sheets.csv": "72c1194cc54350bb8b63d499de284440f6805e15e03d4b6b69a8482c1cd26c26",
+  "data/image_pages.csv": "d204034425fd505fc81cffe54123c8611d8859e901a3f3d4e84240e8f2a0e223",
+  "data/open/text/ZL3b-n.txt": "f8a1be3e4a46b0b646013dd1020eeb9d9f998e5521b1bed4e8ff5c2caaa4d9fb",
+  "results/d1/boxes.json": "84e99d4aeee6f20881b01e631b7e716a10bd7bc84cacfb360e8f67ff05d6e3b3",
+  "results/d1/usable_map.json": "721e001c34a727704f48afdf6080ca7eca60e88da23ba022c325610730ea6990",
+  "results/d1/usable_crops.json": "487e73fa5529e1572af45e9e53fcc8d4f3263e532e86b44cbebf2ac2503a1f7c",
+  "results/d1/plan-all.json": "7204ff96f3a781620b8f603c0efc8a440522a7ae5bf45f7a839b4b62442f6798",
+  "results/d1/calls.jsonl": {
+   "original_sha256": "93352ecc2ceb0ca5518d9bf028903d4582018a065d682a10b2246c42defa2c24",
+   "released_sha256": "63b17902a3dd59a07213066325dc314674b2f105bf9bec031850cf112f264b68"
+  }
+ },
+ "counts": {
+  "plant_part": {
+   "objects": 23,
+   "states": {
+    "labelled": 1,
+    "no label": 0,
+    "unclear": 22
+   },
+   "hands": {
+    "1": 10,
+    "unknown": 13
+   },
+   "label_exclusions": {},
+   "reasons": {
+    "one part and locus beside bottom jar": 1,
+    "several possible pages": 13,
+    "several parts without locus coordinates": 9
+   }
+  },
+  "figure": {
+   "objects": 66,
+   "states": {
+    "labelled": 10,
+    "no label": 0,
+    "unclear": 56
+   },
+   "hands": {
+    "unknown": 56,
+    "4": 10
+   },
+   "label_exclusions": {},
+   "reasons": {
+    "several possible pages": 56,
+    "ring and clock agree": 10
+   }
+  },
+  "plant": {
+   "objects": 27,
+   "states": {
+    "labelled": 1,
+    "no label": 21,
+    "unclear": 5
+   },
+   "hands": {
+    "1": 15,
+    "5": 2,
+    "unknown": 3,
+    "2": 6,
+    "3": 1
+   },
+   "label_exclusions": {},
+   "reasons": {
+    "no label locus on page": 21,
+    "f90 photo conflict": 3,
+    "one plant enclosing one label box and one Lp": 1,
+    "no unique herbal label position": 2
+   },
+   "paragraphs": {
+    "distinct_pages": 23,
+    "empty": 1,
+    "words_kept": 1853,
+    "words_with_question_mark": 15
+   }
+  }
+ },
+ "crops": {
+  "022218337a9d": {
+   "object": "object-022218337a9d",
+   "kind": "plant",
+   "photo": "089_44v",
+   "box": [
+    0.406,
+    0.252,
+    0.9245,
+    0.8995
+   ],
+   "possible_pages": [
+    "f44v"
+   ],
+   "page": "f44v",
+   "sheet": "F4",
+   "hand": "1",
+   "section": "H",
+   "state": "no label",
+   "reason": "no label locus on page",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": 93
+  },
+  "024b5ee61fb0": {
+   "object": "object-024b5ee61fb0",
+   "kind": "figure",
+   "photo": "129_70v-part",
+   "box": [
+    0.532,
+    0.162,
+    0.635,
+    0.261
+   ],
+   "possible_pages": [
+    "f70v2",
+    "f70v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "ram",
+   "page_words": null
+  },
+  "04900aca1b11": {
+   "object": "object-04900aca1b11",
+   "kind": "plant",
+   "photo": "096_48r",
+   "box": [
+    0.121,
+    0.1975,
+    0.6415,
+    0.873
+   ],
+   "possible_pages": [
+    "f48r"
+   ],
+   "page": "f48r",
+   "sheet": "F1",
+   "hand": "5",
+   "section": "H",
+   "state": "no label",
+   "reason": "no label locus on page",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": 82
+  },
+  "095b90139899": {
+   "object": "object-095b90139899",
+   "kind": "figure",
+   "photo": "131_71v-and-72r",
+   "box": [
+    0.75969,
+    0.768,
+    0.78985,
+    0.852
+   ],
+   "possible_pages": [
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "crab",
+   "page_words": null
+  },
+  "0f844b47f456": {
+   "object": "object-0f844b47f456",
+   "kind": "plant_part",
+   "photo": "176_99r",
+   "box": [
+    0.229,
+    0.614,
+    0.948,
+    0.949
+   ],
+   "possible_pages": [
+    "f99r"
+   ],
+   "page": "f99r",
+   "sheet": "S1",
+   "hand": "1",
+   "section": "P",
+   "state": "labelled",
+   "reason": "one part and locus beside bottom jar",
+   "locus": "f99r.46",
+   "label_issue": null,
+   "sign": null,
+   "page_words": null
+  },
+  "101c07a7d90f": {
+   "object": "object-101c07a7d90f",
+   "kind": "plant_part",
+   "photo": "182_102v-part",
+   "box": [
+    0.279,
+    0.21,
+    0.398,
+    0.292
+   ],
+   "possible_pages": [
+    "f102v2",
+    "f102v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "P",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": null
+  },
+  "13d9b980876c": {
+   "object": "object-13d9b980876c",
+   "kind": "figure",
+   "photo": "132_72v-part",
+   "box": [
+    0.71903,
+    0.558,
+    0.78731,
+    0.663
+   ],
+   "possible_pages": [
+    "f72v3",
+    "f72v2",
+    "f72v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "maiden",
+   "page_words": null
+  },
+  "15e751d94f1e": {
+   "object": "object-15e751d94f1e",
+   "kind": "plant",
+   "photo": "102_51r",
+   "box": [
+    0.306,
+    0.129,
+    0.894,
+    0.975
+   ],
+   "possible_pages": [
+    "f51r"
+   ],
+   "page": "f51r",
+   "sheet": "G3",
+   "hand": "1",
+   "section": "H",
+   "state": "no label",
+   "reason": "no label locus on page",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": 85
+  },
+  "1a3eb2bd5603": {
+   "object": "object-1a3eb2bd5603",
+   "kind": "figure",
+   "photo": "130_71r",
+   "box": [
+    0.414,
+    0.674,
+    0.542,
+    0.769
+   ],
+   "possible_pages": [
+    "f71r"
+   ],
+   "page": "f71r",
+   "sheet": "K1",
+   "hand": "4",
+   "section": "Z",
+   "state": "labelled",
+   "reason": "ring and clock agree",
+   "locus": "f71r.9",
+   "label_issue": null,
+   "sign": "ram",
+   "page_words": null
+  },
+  "1abb8dc607f1": {
+   "object": "object-1abb8dc607f1",
+   "kind": "plant",
+   "photo": "054_27r",
+   "box": [
+    0.626,
+    0.6185,
+    0.888,
+    0.9875
+   ],
+   "possible_pages": [
+    "f27r"
+   ],
+   "page": "f27r",
+   "sheet": "D3",
+   "hand": "1",
+   "section": "H",
+   "state": "no label",
+   "reason": "no label locus on page",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": 85
+  },
+  "1c275337e29a": {
+   "object": "object-1c275337e29a",
+   "kind": "figure",
+   "photo": "131_71v-and-72r",
+   "box": [
+    0.43323,
+    0.394,
+    0.46246,
+    0.484
+   ],
+   "possible_pages": [
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "bull",
+   "page_words": null
+  },
+  "1c7949139212": {
+   "object": "object-1c7949139212",
+   "kind": "plant",
+   "photo": "166_90r",
+   "box": [
+    0.28,
+    0.047,
+    0.929,
+    0.962
+   ],
+   "possible_pages": [
+    "f90r1",
+    "f90r2",
+    "f90v2",
+    "f90v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "H",
+   "state": "unclear",
+   "reason": "f90 photo conflict",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": null
+  },
+  "1d69298bead8": {
+   "object": "object-1d69298bead8",
+   "kind": "plant",
+   "photo": "078_39r",
+   "box": [
+    0.063,
+    0.247,
+    0.824,
+    0.974
+   ],
+   "possible_pages": [
+    "f39r"
+   ],
+   "page": "f39r",
+   "sheet": "E2",
+   "hand": "2",
+   "section": "H",
+   "state": "no label",
+   "reason": "no label locus on page",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": 149
+  },
+  "1df3465c82f2": {
+   "object": "object-1df3465c82f2",
+   "kind": "plant",
+   "photo": "012_5r",
+   "box": [
+    0.24,
+    0.316,
+    0.8298,
+    0.9665
+   ],
+   "possible_pages": [
+    "f5r"
+   ],
+   "page": "f5r",
+   "sheet": "A4",
+   "hand": "1",
+   "section": "H",
+   "state": "no label",
+   "reason": "no label locus on page",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": 48
+  },
+  "20c615ccff1f": {
+   "object": "object-20c615ccff1f",
+   "kind": "figure",
+   "photo": "130_71r",
+   "box": [
+    0.165,
+    0.633,
+    0.322,
+    0.73
+   ],
+   "possible_pages": [
+    "f71r"
+   ],
+   "page": "f71r",
+   "sheet": "K1",
+   "hand": "4",
+   "section": "Z",
+   "state": "labelled",
+   "reason": "ring and clock agree",
+   "locus": "f71r.10",
+   "label_issue": null,
+   "sign": "ram",
+   "page_words": null
+  },
+  "214c7038af4a": {
+   "object": "object-214c7038af4a",
+   "kind": "figure",
+   "photo": "130_71r",
+   "box": [
+    0.423,
+    0.165,
+    0.53,
+    0.259
+   ],
+   "possible_pages": [
+    "f71r"
+   ],
+   "page": "f71r",
+   "sheet": "K1",
+   "hand": "4",
+   "section": "Z",
+   "state": "labelled",
+   "reason": "ring and clock agree",
+   "locus": "f71r.4",
+   "label_issue": null,
+   "sign": "ram",
+   "page_words": null
+  },
+  "23e21dbc92bf": {
+   "object": "object-23e21dbc92bf",
+   "kind": "figure",
+   "photo": "131_71v-and-72r",
+   "box": [
+    0.62646,
+    0.091,
+    0.664,
+    0.213
+   ],
+   "possible_pages": [
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "twins",
+   "page_words": null
+  },
+  "249bc96364ec": {
+   "object": "object-249bc96364ec",
+   "kind": "figure",
+   "photo": "132_72v-part",
+   "box": [
+    0.17714,
+    0.481,
+    0.25257,
+    0.573
+   ],
+   "possible_pages": [
+    "f72v3",
+    "f72v2",
+    "f72v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "lion",
+   "page_words": null
+  },
+  "261bdc0da5e8": {
+   "object": "object-261bdc0da5e8",
+   "kind": "figure",
+   "photo": "128_70v-part",
+   "box": [
+    0.433,
+    0.115,
+    0.489,
+    0.202
+   ],
+   "possible_pages": [
+    "f70v2",
+    "f70v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "fish",
+   "page_words": null
+  },
+  "2851a7e6f1f8": {
+   "object": "object-2851a7e6f1f8",
+   "kind": "figure",
+   "photo": "129_70v-part",
+   "box": [
+    0.552,
+    0.635,
+    0.646,
+    0.744
+   ],
+   "possible_pages": [
+    "f70v2",
+    "f70v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "ram",
+   "page_words": null
+  },
+  "29ddfcd7e579": {
+   "object": "object-29ddfcd7e579",
+   "kind": "plant_part",
+   "photo": "177_99v",
+   "box": [
+    0.645,
+    0.232,
+    0.776,
+    0.366
+   ],
+   "possible_pages": [
+    "f99v"
+   ],
+   "page": "f99v",
+   "sheet": "S1",
+   "hand": "1",
+   "section": "P",
+   "state": "unclear",
+   "reason": "several parts without locus coordinates",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": null
+  },
+  "2b2d4117f68e": {
+   "object": "object-2b2d4117f68e",
+   "kind": "figure",
+   "photo": "128_70v-part",
+   "box": [
+    0.335,
+    0.519,
+    0.405,
+    0.644
+   ],
+   "possible_pages": [
+    "f70v2",
+    "f70v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "fish",
+   "page_words": null
+  },
+  "2b410f5418dc": {
+   "object": "object-2b410f5418dc",
+   "kind": "plant_part",
+   "photo": "163_88v-and-89r",
+   "box": [
+    0.8056,
+    0.343,
+    0.9608,
+    0.4595
+   ],
+   "possible_pages": [
+    "f88v",
+    "f89r1",
+    "f89r2"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "P",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": null
+  },
+  "2c40f1dc8353": {
+   "object": "object-2c40f1dc8353",
+   "kind": "figure",
+   "photo": "128_70v-part",
+   "box": [
+    0.546,
+    0.708,
+    0.601,
+    0.802
+   ],
+   "possible_pages": [
+    "f70v2",
+    "f70v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "fish",
+   "page_words": null
+  },
+  "2d6262fb9d8c": {
+   "object": "object-2d6262fb9d8c",
+   "kind": "figure",
+   "photo": "131_71v-and-72r",
+   "box": [
+    0.74492,
+    0.22,
+    0.77016,
+    0.317
+   ],
+   "possible_pages": [
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "crab",
+   "page_words": null
+  },
+  "2fd72d517514": {
+   "object": "object-2fd72d517514",
+   "kind": "plant",
+   "photo": "048_24r",
+   "box": [
+    0.198,
+    0.091,
+    0.9115,
+    0.9635
+   ],
+   "possible_pages": [
+    "f24r"
+   ],
+   "page": "f24r",
+   "sheet": "C1",
+   "hand": "1",
+   "section": "H",
+   "state": "no label",
+   "reason": "no label locus on page",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": 105
+  },
+  "309463c3765b": {
+   "object": "object-309463c3765b",
+   "kind": "figure",
+   "photo": "133_72v-part",
+   "box": [
+    0.7626,
+    0.3205,
+    0.9215,
+    0.399
+   ],
+   "possible_pages": [
+    "f72v3",
+    "f72v2",
+    "f72v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "scales",
+   "page_words": null
+  },
+  "30c11c3ee91e": {
+   "object": "object-30c11c3ee91e",
+   "kind": "figure",
+   "photo": "133_72v-part",
+   "box": [
+    0.5495,
+    0.643,
+    0.6561,
+    0.7745
+   ],
+   "possible_pages": [
+    "f72v3",
+    "f72v2",
+    "f72v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "scales",
+   "page_words": null
+  },
+  "323edd1bca9b": {
+   "object": "object-323edd1bca9b",
+   "kind": "plant",
+   "photo": "081_40v",
+   "box": [
+    0.4075,
+    0.0385,
+    0.903,
+    0.9685
+   ],
+   "possible_pages": [
+    "f40v"
+   ],
+   "page": "f40v",
+   "sheet": "E1",
+   "hand": "2",
+   "section": "H",
+   "state": "no label",
+   "reason": "no label locus on page",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": 99
+  },
+  "39c3691f5b8f": {
+   "object": "object-39c3691f5b8f",
+   "kind": "plant",
+   "photo": "165_89v-part-and-90r",
+   "box": [
+    0.4076,
+    0.1055,
+    0.6872,
+    0.9705
+   ],
+   "possible_pages": [
+    "f90r1",
+    "f90r2",
+    "f90v2",
+    "f90v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "H",
+   "state": "unclear",
+   "reason": "f90 photo conflict",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": null
+  },
+  "3e1676679783": {
+   "object": "object-3e1676679783",
+   "kind": "plant_part",
+   "photo": "177_99v",
+   "box": [
+    0.239,
+    0.255,
+    0.308,
+    0.3775
+   ],
+   "possible_pages": [
+    "f99v"
+   ],
+   "page": "f99v",
+   "sheet": "S1",
+   "hand": "1",
+   "section": "P",
+   "state": "unclear",
+   "reason": "several parts without locus coordinates",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": null
+  },
+  "3f7ad82214b4": {
+   "object": "object-3f7ad82214b4",
+   "kind": "plant_part",
+   "photo": "176_99r",
+   "box": [
+    0.204,
+    0.139,
+    0.406,
+    0.2075
+   ],
+   "possible_pages": [
+    "f99r"
+   ],
+   "page": "f99r",
+   "sheet": "S1",
+   "hand": "1",
+   "section": "P",
+   "state": "unclear",
+   "reason": "several parts without locus coordinates",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": null
+  },
+  "410575bcf216": {
+   "object": "object-410575bcf216",
+   "kind": "figure",
+   "photo": "128_70v-part",
+   "box": [
+    0.186,
+    0.492,
+    0.277,
+    0.552
+   ],
+   "possible_pages": [
+    "f70v2",
+    "f70v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "fish",
+   "page_words": null
+  },
+  "4179177decb5": {
+   "object": "object-4179177decb5",
+   "kind": "figure",
+   "photo": "129_70v-part",
+   "box": [
+    0.708,
+    0.577,
+    0.814,
+    0.691
+   ],
+   "possible_pages": [
+    "f70v2",
+    "f70v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "ram",
+   "page_words": null
+  },
+  "43c805d3da13": {
+   "object": "object-43c805d3da13",
+   "kind": "figure",
+   "photo": "132_72v-part",
+   "box": [
+    0.43943,
+    0.519,
+    0.50114,
+    0.633
+   ],
+   "possible_pages": [
+    "f72v3",
+    "f72v2",
+    "f72v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "lion",
+   "page_words": null
+  },
+  "43d958d808a8": {
+   "object": "object-43d958d808a8",
+   "kind": "plant",
+   "photo": "027_13v",
+   "box": [
+    0.4305,
+    0.148,
+    0.9015,
+    0.963
+   ],
+   "possible_pages": [
+    "f13v"
+   ],
+   "page": "f13v",
+   "sheet": "B4",
+   "hand": "1",
+   "section": "H",
+   "state": "no label",
+   "reason": "no label locus on page",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": 61
+  },
+  "45f6d9659dda": {
+   "object": "object-45f6d9659dda",
+   "kind": "figure",
+   "photo": "128_70v-part",
+   "box": [
+    0.378,
+    0.225,
+    0.469,
+    0.337
+   ],
+   "possible_pages": [
+    "f70v2",
+    "f70v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "fish",
+   "page_words": null
+  },
+  "46cfbd3421b7": {
+   "object": "object-46cfbd3421b7",
+   "kind": "plant_part",
+   "photo": "163_88v-and-89r",
+   "box": [
+    0.7468,
+    0.744,
+    0.82,
+    0.966
+   ],
+   "possible_pages": [
+    "f88v",
+    "f89r1",
+    "f89r2"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "P",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": null
+  },
+  "47fa7acb83af": {
+   "object": "object-47fa7acb83af",
+   "kind": "figure",
+   "photo": "132_72v-part",
+   "box": [
+    0.25886,
+    0.399,
+    0.31543,
+    0.463
+   ],
+   "possible_pages": [
+    "f72v3",
+    "f72v2",
+    "f72v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "lion",
+   "page_words": null
+  },
+  "497222b1c76c": {
+   "object": "object-497222b1c76c",
+   "kind": "figure",
+   "photo": "130_71r",
+   "box": [
+    0.063,
+    0.465,
+    0.191,
+    0.553
+   ],
+   "possible_pages": [
+    "f71r"
+   ],
+   "page": "f71r",
+   "sheet": "K1",
+   "hand": "4",
+   "section": "Z",
+   "state": "labelled",
+   "reason": "ring and clock agree",
+   "locus": "f71r.11",
+   "label_issue": null,
+   "sign": "ram",
+   "page_words": null
+  },
+  "4c3ecc11a429": {
+   "object": "object-4c3ecc11a429",
+   "kind": "figure",
+   "photo": "129_70v-part",
+   "box": [
+    0.364,
+    0.48,
+    0.508,
+    0.56
+   ],
+   "possible_pages": [
+    "f70v2",
+    "f70v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "ram",
+   "page_words": null
+  },
+  "4da74d49f712": {
+   "object": "object-4da74d49f712",
+   "kind": "figure",
+   "photo": "129_70v-part",
+   "box": [
+    0.4,
+    0.297,
+    0.508,
+    0.421
+   ],
+   "possible_pages": [
+    "f70v2",
+    "f70v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "ram",
+   "page_words": null
+  },
+  "4f36185548cb": {
+   "object": "object-4f36185548cb",
+   "kind": "plant",
+   "photo": "167_90v-part",
+   "box": [
+    0.1995,
+    0.02,
+    0.97,
+    0.974
+   ],
+   "possible_pages": [
+    "f90r1",
+    "f90r2",
+    "f90v2",
+    "f90v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "H",
+   "state": "unclear",
+   "reason": "f90 photo conflict",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": null
+  },
+  "4fa200b210ca": {
+   "object": "object-4fa200b210ca",
+   "kind": "figure",
+   "photo": "131_71v-and-72r",
+   "box": [
+    0.42861,
+    0.522,
+    0.45661,
+    0.628
+   ],
+   "possible_pages": [
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "bull",
+   "page_words": null
+  },
+  "55b8dbe0cc22": {
+   "object": "object-55b8dbe0cc22",
+   "kind": "plant_part",
+   "photo": "176_99r",
+   "box": [
+    0.414,
+    0.14,
+    0.633,
+    0.224
+   ],
+   "possible_pages": [
+    "f99r"
+   ],
+   "page": "f99r",
+   "sheet": "S1",
+   "hand": "1",
+   "section": "P",
+   "state": "unclear",
+   "reason": "several parts without locus coordinates",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": null
+  },
+  "62e61706ad24": {
+   "object": "object-62e61706ad24",
+   "kind": "plant",
+   "photo": "105_52v",
+   "box": [
+    0.54,
+    0.0465,
+    0.958,
+    0.912
+   ],
+   "possible_pages": [
+    "f52v"
+   ],
+   "page": "f52v",
+   "sheet": "G4",
+   "hand": "1",
+   "section": "H",
+   "state": "no label",
+   "reason": "no label locus on page",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": 72
+  },
+  "6587b6f62543": {
+   "object": "object-6587b6f62543",
+   "kind": "figure",
+   "photo": "131_71v-and-72r",
+   "box": [
+    0.15385,
+    0.176,
+    0.18646,
+    0.271
+   ],
+   "possible_pages": [
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "bull",
+   "page_words": null
+  },
+  "691812c4b8cb": {
+   "object": "object-691812c4b8cb",
+   "kind": "plant",
+   "photo": "083_41v",
+   "box": [
+    0.2008,
+    0.0955,
+    0.93,
+    0.949
+   ],
+   "possible_pages": [
+    "f41v"
+   ],
+   "page": "f41v",
+   "sheet": "F1",
+   "hand": "5",
+   "section": "H",
+   "state": "labelled",
+   "reason": "one plant enclosing one label box and one Lp",
+   "locus": "f41v.1",
+   "label_issue": null,
+   "sign": null,
+   "page_words": 62
+  },
+  "6d456abf759c": {
+   "object": "object-6d456abf759c",
+   "kind": "figure",
+   "photo": "133_72v-part",
+   "box": [
+    0.3458,
+    0.412,
+    0.471,
+    0.496
+   ],
+   "possible_pages": [
+    "f72v3",
+    "f72v2",
+    "f72v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "scales",
+   "page_words": null
+  },
+  "6d8954583e9d": {
+   "object": "object-6d8954583e9d",
+   "kind": "plant",
+   "photo": "081_40v",
+   "box": [
+    0.1256,
+    0.5775,
+    0.4617,
+    0.9655
+   ],
+   "possible_pages": [
+    "f40v"
+   ],
+   "page": "f40v",
+   "sheet": "E1",
+   "hand": "2",
+   "section": "H",
+   "state": "no label",
+   "reason": "no label locus on page",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": 99
+  },
+  "6d93029e96e3": {
+   "object": "object-6d93029e96e3",
+   "kind": "figure",
+   "photo": "131_71v-and-72r",
+   "box": [
+    0.06123,
+    0.466,
+    0.09538,
+    0.55
+   ],
+   "possible_pages": [
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "bull",
+   "page_words": null
+  },
+  "6f99681a30a9": {
+   "object": "object-6f99681a30a9",
+   "kind": "figure",
+   "photo": "128_70v-part",
+   "box": [
+    0.747,
+    0.489,
+    0.827,
+    0.58
+   ],
+   "possible_pages": [
+    "f70v2",
+    "f70v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "fish",
+   "page_words": null
+  },
+  "72bd91048de5": {
+   "object": "object-72bd91048de5",
+   "kind": "figure",
+   "photo": "128_70v-part",
+   "box": [
+    0.709,
+    0.287,
+    0.806,
+    0.349
+   ],
+   "possible_pages": [
+    "f70v2",
+    "f70v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "fish",
+   "page_words": null
+  },
+  "77eb29441376": {
+   "object": "object-77eb29441376",
+   "kind": "figure",
+   "photo": "130_71r",
+   "box": [
+    0.734,
+    0.456,
+    0.866,
+    0.554
+   ],
+   "possible_pages": [
+    "f71r"
+   ],
+   "page": "f71r",
+   "sheet": "K1",
+   "hand": "4",
+   "section": "Z",
+   "state": "labelled",
+   "reason": "ring and clock agree",
+   "locus": "f71r.7",
+   "label_issue": null,
+   "sign": "ram",
+   "page_words": null
+  },
+  "7a349c367bed": {
+   "object": "object-7a349c367bed",
+   "kind": "figure",
+   "photo": "130_71r",
+   "box": [
+    0.574,
+    0.207,
+    0.717,
+    0.299
+   ],
+   "possible_pages": [
+    "f71r"
+   ],
+   "page": "f71r",
+   "sheet": "K1",
+   "hand": "4",
+   "section": "Z",
+   "state": "labelled",
+   "reason": "ring and clock agree",
+   "locus": "f71r.5",
+   "label_issue": null,
+   "sign": "ram",
+   "page_words": null
+  },
+  "7cb4f2806773": {
+   "object": "object-7cb4f2806773",
+   "kind": "figure",
+   "photo": "131_71v-and-72r",
+   "box": [
+    0.59969,
+    0.639,
+    0.62892,
+    0.755
+   ],
+   "possible_pages": [
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "twins",
+   "page_words": null
+  },
+  "7ce057989045": {
+   "object": "object-7ce057989045",
+   "kind": "plant_part",
+   "photo": "176_99r",
+   "box": [
+    0.602,
+    0.474,
+    0.72,
+    0.555
+   ],
+   "possible_pages": [
+    "f99r"
+   ],
+   "page": "f99r",
+   "sheet": "S1",
+   "hand": "1",
+   "section": "P",
+   "state": "unclear",
+   "reason": "several parts without locus coordinates",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": null
+  },
+  "7d2e2a49bffd": {
+   "object": "object-7d2e2a49bffd",
+   "kind": "figure",
+   "photo": "131_71v-and-72r",
+   "box": [
+    0.18954,
+    0.416,
+    0.22431,
+    0.507
+   ],
+   "possible_pages": [
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "bull",
+   "page_words": null
+  },
+  "8016f3daad96": {
+   "object": "object-8016f3daad96",
+   "kind": "figure",
+   "photo": "132_72v-part",
+   "box": [
+    0.82794,
+    0.449,
+    0.89366,
+    0.5335
+   ],
+   "possible_pages": [
+    "f72v3",
+    "f72v2",
+    "f72v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "maiden",
+   "page_words": null
+  },
+  "85aa9eff7451": {
+   "object": "object-85aa9eff7451",
+   "kind": "figure",
+   "photo": "131_71v-and-72r",
+   "box": [
+    0.23077,
+    0.471,
+    0.26061,
+    0.575
+   ],
+   "possible_pages": [
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "bull",
+   "page_words": null
+  },
+  "85b236a7e88b": {
+   "object": "object-85b236a7e88b",
+   "kind": "plant_part",
+   "photo": "176_99r",
+   "box": [
+    0.312,
+    0.468,
+    0.368,
+    0.546
+   ],
+   "possible_pages": [
+    "f99r"
+   ],
+   "page": "f99r",
+   "sheet": "S1",
+   "hand": "1",
+   "section": "P",
+   "state": "unclear",
+   "reason": "several parts without locus coordinates",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": null
+  },
+  "85ca32b7b16e": {
+   "object": "object-85ca32b7b16e",
+   "kind": "plant",
+   "photo": "037_18v",
+   "box": [
+    0.202,
+    0.101,
+    0.892,
+    0.968
+   ],
+   "possible_pages": [
+    "f18v"
+   ],
+   "page": "f18v",
+   "sheet": "C2",
+   "hand": "1",
+   "section": "H",
+   "state": "no label",
+   "reason": "no label locus on page",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": 66
+  },
+  "86a0797ed3ac": {
+   "object": "object-86a0797ed3ac",
+   "kind": "plant_part",
+   "photo": "163_88v-and-89r",
+   "box": [
+    0.8224,
+    0.741,
+    0.9664,
+    0.969
+   ],
+   "possible_pages": [
+    "f88v",
+    "f89r1",
+    "f89r2"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "P",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": null
+  },
+  "86ab366620e1": {
+   "object": "object-86ab366620e1",
+   "kind": "figure",
+   "photo": "132_72v-part",
+   "box": [
+    0.18229,
+    0.4,
+    0.24743,
+    0.494
+   ],
+   "possible_pages": [
+    "f72v3",
+    "f72v2",
+    "f72v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "lion",
+   "page_words": null
+  },
+  "87a10b7ba264": {
+   "object": "object-87a10b7ba264",
+   "kind": "plant_part",
+   "photo": "176_99r",
+   "box": [
+    0.364,
+    0.038,
+    0.404,
+    0.142
+   ],
+   "possible_pages": [
+    "f99r"
+   ],
+   "page": "f99r",
+   "sheet": "S1",
+   "hand": "1",
+   "section": "P",
+   "state": "unclear",
+   "reason": "several parts without locus coordinates",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": null
+  },
+  "87fdaa5072c1": {
+   "object": "object-87fdaa5072c1",
+   "kind": "figure",
+   "photo": "128_70v-part",
+   "box": [
+    0.486,
+    0.217,
+    0.578,
+    0.31
+   ],
+   "possible_pages": [
+    "f70v2",
+    "f70v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "fish",
+   "page_words": null
+  },
+  "893c091957e5": {
+   "object": "object-893c091957e5",
+   "kind": "plant_part",
+   "photo": "177_99v",
+   "box": [
+    0.303,
+    0.256,
+    0.415,
+    0.371
+   ],
+   "possible_pages": [
+    "f99v"
+   ],
+   "page": "f99v",
+   "sheet": "S1",
+   "hand": "1",
+   "section": "P",
+   "state": "unclear",
+   "reason": "several parts without locus coordinates",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": null
+  },
+  "8b77358e6429": {
+   "object": "object-8b77358e6429",
+   "kind": "figure",
+   "photo": "130_71r",
+   "box": [
+    0.486,
+    0.311,
+    0.639,
+    0.394
+   ],
+   "possible_pages": [
+    "f71r"
+   ],
+   "page": "f71r",
+   "sheet": "K1",
+   "hand": "4",
+   "section": "Z",
+   "state": "labelled",
+   "reason": "ring and clock agree",
+   "locus": "f71r.14",
+   "label_issue": null,
+   "sign": "ram",
+   "page_words": null
+  },
+  "8d069dc3175b": {
+   "object": "object-8d069dc3175b",
+   "kind": "plant",
+   "photo": "101_50v",
+   "box": [
+    0.35,
+    0.245,
+    0.879,
+    0.978
+   ],
+   "possible_pages": [
+    "f50v"
+   ],
+   "page": "f50v",
+   "sheet": "G2",
+   "hand": "2",
+   "section": "H",
+   "state": "no label",
+   "reason": "no label locus on page",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": 96
+  },
+  "8d9cc8b834dd": {
+   "object": "object-8d9cc8b834dd",
+   "kind": "plant_part",
+   "photo": "182_102v-part",
+   "box": [
+    0.864,
+    0.16,
+    0.93,
+    0.332
+   ],
+   "possible_pages": [
+    "f102v2",
+    "f102v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "P",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": null
+  },
+  "8dc62e2e82ec": {
+   "object": "object-8dc62e2e82ec",
+   "kind": "plant_part",
+   "photo": "176_99r",
+   "box": [
+    0.494,
+    0.2925,
+    0.6665,
+    0.375
+   ],
+   "possible_pages": [
+    "f99r"
+   ],
+   "page": "f99r",
+   "sheet": "S1",
+   "hand": "1",
+   "section": "P",
+   "state": "unclear",
+   "reason": "several parts without locus coordinates",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": null
+  },
+  "8fa177cc99ca": {
+   "object": "object-8fa177cc99ca",
+   "kind": "figure",
+   "photo": "131_71v-and-72r",
+   "box": [
+    0.52092,
+    0.078,
+    0.55108,
+    0.206
+   ],
+   "possible_pages": [
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "twins",
+   "page_words": null
+  },
+  "97f00a61b3fc": {
+   "object": "object-97f00a61b3fc",
+   "kind": "plant_part",
+   "photo": "164_89v-part",
+   "box": [
+    0.548,
+    0.338,
+    0.906,
+    0.582
+   ],
+   "possible_pages": [
+    "f89v2",
+    "f89v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "P",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": null
+  },
+  "98d9f7611592": {
+   "object": "object-98d9f7611592",
+   "kind": "plant_part",
+   "photo": "164_89v-part",
+   "box": [
+    0.736,
+    0.071,
+    0.925,
+    0.358
+   ],
+   "possible_pages": [
+    "f89v2",
+    "f89v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "P",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": null
+  },
+  "9d048ae55d7d": {
+   "object": "object-9d048ae55d7d",
+   "kind": "figure",
+   "photo": "128_70v-part",
+   "box": [
+    0.193,
+    0.356,
+    0.273,
+    0.435
+   ],
+   "possible_pages": [
+    "f70v2",
+    "f70v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "fish",
+   "page_words": null
+  },
+  "9dd9408fcc01": {
+   "object": "object-9dd9408fcc01",
+   "kind": "plant_part",
+   "photo": "163_88v-and-89r",
+   "box": [
+    0.6612,
+    0.51,
+    0.6968,
+    0.631
+   ],
+   "possible_pages": [
+    "f88v",
+    "f89r1",
+    "f89r2"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "P",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": null
+  },
+  "9f3a2fa878ca": {
+   "object": "object-9f3a2fa878ca",
+   "kind": "figure",
+   "photo": "131_71v-and-72r",
+   "box": [
+    0.48739,
+    0.103,
+    0.51754,
+    0.253
+   ],
+   "possible_pages": [
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "twins",
+   "page_words": null
+  },
+  "a09b264c8ec7": {
+   "object": "object-a09b264c8ec7",
+   "kind": "plant",
+   "photo": "104_52r",
+   "box": [
+    0.0975,
+    0.136,
+    0.7955,
+    0.9575
+   ],
+   "possible_pages": [
+    "f52r"
+   ],
+   "page": "f52r",
+   "sheet": "G4",
+   "hand": "1",
+   "section": "H",
+   "state": "no label",
+   "reason": "no label locus on page",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": 65
+  },
+  "a2f5a457da5a": {
+   "object": "object-a2f5a457da5a",
+   "kind": "figure",
+   "photo": "131_71v-and-72r",
+   "box": [
+    0.41631,
+    0.29,
+    0.45169,
+    0.349
+   ],
+   "possible_pages": [
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "bull",
+   "page_words": null
+  },
+  "a5315655cc5e": {
+   "object": "object-a5315655cc5e",
+   "kind": "figure",
+   "photo": "130_71r",
+   "box": [
+    0.694,
+    0.326,
+    0.859,
+    0.41
+   ],
+   "possible_pages": [
+    "f71r"
+   ],
+   "page": "f71r",
+   "sheet": "K1",
+   "hand": "4",
+   "section": "Z",
+   "state": "labelled",
+   "reason": "ring and clock agree",
+   "locus": "f71r.6",
+   "label_issue": null,
+   "sign": "ram",
+   "page_words": null
+  },
+  "a740627c27cc": {
+   "object": "object-a740627c27cc",
+   "kind": "plant_part",
+   "photo": "183_102v-part",
+   "box": [
+    0.2502,
+    0.5105,
+    0.402,
+    0.6745
+   ],
+   "possible_pages": [
+    "f102v2",
+    "f102v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "P",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": null
+  },
+  "ab823014904b": {
+   "object": "object-ab823014904b",
+   "kind": "plant",
+   "photo": "021_9v",
+   "box": [
+    0.459,
+    0.1525,
+    0.966,
+    0.9615
+   ],
+   "possible_pages": [
+    "f9v"
+   ],
+   "page": "f9v",
+   "sheet": "B1",
+   "hand": "1",
+   "section": "H",
+   "state": "no label",
+   "reason": "no label locus on page",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": 83
+  },
+  "b17649108021": {
+   "object": "object-b17649108021",
+   "kind": "figure",
+   "photo": "131_71v-and-72r",
+   "box": [
+    0.10892,
+    0.191,
+    0.13785,
+    0.306
+   ],
+   "possible_pages": [
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "bull",
+   "page_words": null
+  },
+  "b3ff4d127ceb": {
+   "object": "object-b3ff4d127ceb",
+   "kind": "figure",
+   "photo": "131_71v-and-72r",
+   "box": [
+    0.38677,
+    0.365,
+    0.42246,
+    0.434
+   ],
+   "possible_pages": [
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "bull",
+   "page_words": null
+  },
+  "b4f18d84847b": {
+   "object": "object-b4f18d84847b",
+   "kind": "figure",
+   "photo": "131_71v-and-72r",
+   "box": [
+    0.392,
+    0.203,
+    0.42523,
+    0.28
+   ],
+   "possible_pages": [
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "bull",
+   "page_words": null
+  },
+  "baf21593d7fd": {
+   "object": "object-baf21593d7fd",
+   "kind": "plant",
+   "photo": "044_22r",
+   "box": [
+    0.385,
+    0.191,
+    0.8765,
+    0.973
+   ],
+   "possible_pages": [
+    "f22r"
+   ],
+   "page": "f22r",
+   "sheet": "C3",
+   "hand": "1",
+   "section": "H",
+   "state": "no label",
+   "reason": "no label locus on page",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": 102
+  },
+  "bb37ffdaab87": {
+   "object": "object-bb37ffdaab87",
+   "kind": "figure",
+   "photo": "133_72v-part",
+   "box": [
+    0.4505,
+    0.6505,
+    0.5664,
+    0.7675
+   ],
+   "possible_pages": [
+    "f72v3",
+    "f72v2",
+    "f72v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "scales",
+   "page_words": null
+  },
+  "c49b75c5f7c8": {
+   "object": "object-c49b75c5f7c8",
+   "kind": "figure",
+   "photo": "131_71v-and-72r",
+   "box": [
+    0.11108,
+    0.324,
+    0.13815,
+    0.444
+   ],
+   "possible_pages": [
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "bull",
+   "page_words": null
+  },
+  "c6e67cc60d5b": {
+   "object": "object-c6e67cc60d5b",
+   "kind": "plant_part",
+   "photo": "163_88v-and-89r",
+   "box": [
+    0.846,
+    0.514,
+    0.98,
+    0.7835
+   ],
+   "possible_pages": [
+    "f88v",
+    "f89r1",
+    "f89r2"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "P",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": null
+  },
+  "cb0badefeb21": {
+   "object": "object-cb0badefeb21",
+   "kind": "plant",
+   "photo": "090_45r",
+   "box": [
+    0.1795,
+    0.2785,
+    0.8385,
+    0.948
+   ],
+   "possible_pages": [
+    "f45r"
+   ],
+   "page": "f45r",
+   "sheet": "F4",
+   "hand": "1",
+   "section": "H",
+   "state": "no label",
+   "reason": "no label locus on page",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": 85
+  },
+  "cb1758a87ed6": {
+   "object": "object-cb1758a87ed6",
+   "kind": "figure",
+   "photo": "131_71v-and-72r",
+   "box": [
+    0.69385,
+    0.428,
+    0.73662,
+    0.544
+   ],
+   "possible_pages": [
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "crab",
+   "page_words": null
+  },
+  "cb35020f7d87": {
+   "object": "object-cb35020f7d87",
+   "kind": "plant",
+   "photo": "047_23v",
+   "box": [
+    0.278,
+    0.1405,
+    0.931,
+    0.9835
+   ],
+   "possible_pages": [
+    "f23v"
+   ],
+   "page": "f23v",
+   "sheet": "C2",
+   "hand": "1",
+   "section": "H",
+   "state": "no label",
+   "reason": "no label locus on page",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": 84
+  },
+  "d0ac7239a55e": {
+   "object": "object-d0ac7239a55e",
+   "kind": "figure",
+   "photo": "130_71r",
+   "box": [
+    0.283,
+    0.286,
+    0.41,
+    0.415
+   ],
+   "possible_pages": [
+    "f71r"
+   ],
+   "page": "f71r",
+   "sheet": "K1",
+   "hand": "4",
+   "section": "Z",
+   "state": "labelled",
+   "reason": "ring and clock agree",
+   "locus": "f71r.13",
+   "label_issue": null,
+   "sign": "ram",
+   "page_words": null
+  },
+  "d2509396ca35": {
+   "object": "object-d2509396ca35",
+   "kind": "figure",
+   "photo": "131_71v-and-72r",
+   "box": [
+    0.37908,
+    0.505,
+    0.40892,
+    0.622
+   ],
+   "possible_pages": [
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "bull",
+   "page_words": null
+  },
+  "d600035c0c1c": {
+   "object": "object-d600035c0c1c",
+   "kind": "figure",
+   "photo": "131_71v-and-72r",
+   "box": [
+    0.30369,
+    0.362,
+    0.33815,
+    0.519
+   ],
+   "possible_pages": [
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "bull",
+   "page_words": null
+  },
+  "d89e908cab89": {
+   "object": "object-d89e908cab89",
+   "kind": "figure",
+   "photo": "131_71v-and-72r",
+   "box": [
+    0.80554,
+    0.372,
+    0.84216,
+    0.44
+   ],
+   "possible_pages": [
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "crab",
+   "page_words": null
+  },
+  "d90e60692a78": {
+   "object": "object-d90e60692a78",
+   "kind": "figure",
+   "photo": "131_71v-and-72r",
+   "box": [
+    0.78246,
+    0.314,
+    0.80985,
+    0.416
+   ],
+   "possible_pages": [
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "crab",
+   "page_words": null
+  },
+  "d9bf2503b85b": {
+   "object": "object-d9bf2503b85b",
+   "kind": "figure",
+   "photo": "132_72v-part",
+   "box": [
+    0.43886,
+    0.36,
+    0.52343,
+    0.443
+   ],
+   "possible_pages": [
+    "f72v3",
+    "f72v2",
+    "f72v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "lion",
+   "page_words": null
+  },
+  "db8e0c4081a0": {
+   "object": "object-db8e0c4081a0",
+   "kind": "plant",
+   "photo": "118_65r",
+   "box": [
+    0.041,
+    0.019,
+    0.881,
+    0.97
+   ],
+   "possible_pages": [
+    "f65r"
+   ],
+   "page": "f65r",
+   "sheet": "H2",
+   "hand": "3",
+   "section": "H",
+   "state": "unclear",
+   "reason": "no unique herbal label position",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": 0
+  },
+  "dba0f1630ad5": {
+   "object": "object-dba0f1630ad5",
+   "kind": "figure",
+   "photo": "131_71v-and-72r",
+   "box": [
+    0.63385,
+    0.552,
+    0.67169,
+    0.636
+   ],
+   "possible_pages": [
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "twins",
+   "page_words": null
+  },
+  "df21f1120026": {
+   "object": "object-df21f1120026",
+   "kind": "figure",
+   "photo": "128_70v-part",
+   "box": [
+    0.397,
+    0.717,
+    0.481,
+    0.804
+   ],
+   "possible_pages": [
+    "f70v2",
+    "f70v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "fish",
+   "page_words": null
+  },
+  "e083f55bb319": {
+   "object": "object-e083f55bb319",
+   "kind": "figure",
+   "photo": "132_72v-part",
+   "box": [
+    0.31372,
+    0.563,
+    0.39086,
+    0.69
+   ],
+   "possible_pages": [
+    "f72v3",
+    "f72v2",
+    "f72v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "lion",
+   "page_words": null
+  },
+  "e1878b928be1": {
+   "object": "object-e1878b928be1",
+   "kind": "plant_part",
+   "photo": "182_102v-part",
+   "box": [
+    0.577,
+    0.223,
+    0.698,
+    0.308
+   ],
+   "possible_pages": [
+    "f102v2",
+    "f102v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "P",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": null
+  },
+  "e6235369cebd": {
+   "object": "object-e6235369cebd",
+   "kind": "plant",
+   "photo": "110_55r",
+   "box": [
+    0.1075,
+    0.371,
+    0.713,
+    0.986
+   ],
+   "possible_pages": [
+    "f55r"
+   ],
+   "page": "f55r",
+   "sheet": "G2",
+   "hand": "2",
+   "section": "H",
+   "state": "no label",
+   "reason": "no label locus on page",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": 118
+  },
+  "e73e5fb1884b": {
+   "object": "object-e73e5fb1884b",
+   "kind": "plant",
+   "photo": "066_33r",
+   "box": [
+    0.0704,
+    0.192,
+    0.8877,
+    0.9785
+   ],
+   "possible_pages": [
+    "f33r"
+   ],
+   "page": "f33r",
+   "sheet": "E1",
+   "hand": "2",
+   "section": "H",
+   "state": "no label",
+   "reason": "no label locus on page",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": 71
+  },
+  "e93ee7d335fe": {
+   "object": "object-e93ee7d335fe",
+   "kind": "figure",
+   "photo": "131_71v-and-72r",
+   "box": [
+    0.32092,
+    0.512,
+    0.35908,
+    0.618
+   ],
+   "possible_pages": [
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "bull",
+   "page_words": null
+  },
+  "ed51118392f3": {
+   "object": "object-ed51118392f3",
+   "kind": "figure",
+   "photo": "128_70v-part",
+   "box": [
+    0.515,
+    0.598,
+    0.641,
+    0.668
+   ],
+   "possible_pages": [
+    "f70v2",
+    "f70v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "fish",
+   "page_words": null
+  },
+  "f04413ed04d3": {
+   "object": "object-f04413ed04d3",
+   "kind": "plant",
+   "photo": "088_44r",
+   "box": [
+    0.1811,
+    0.0855,
+    0.8322,
+    0.936
+   ],
+   "possible_pages": [
+    "f44r"
+   ],
+   "page": "f44r",
+   "sheet": "F4",
+   "hand": "1",
+   "section": "H",
+   "state": "no label",
+   "reason": "no label locus on page",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": 68
+  },
+  "f3ef1e3a03d2": {
+   "object": "object-f3ef1e3a03d2",
+   "kind": "plant",
+   "photo": "034_17r",
+   "box": [
+    0.287,
+    0.177,
+    0.9195,
+    0.946
+   ],
+   "possible_pages": [
+    "f17r"
+   ],
+   "page": "f17r",
+   "sheet": "C1",
+   "hand": "1",
+   "section": "H",
+   "state": "unclear",
+   "reason": "no unique herbal label position",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": 74
+  },
+  "f569615901d3": {
+   "object": "object-f569615901d3",
+   "kind": "figure",
+   "photo": "131_71v-and-72r",
+   "box": [
+    0.29815,
+    0.647,
+    0.33508,
+    0.72
+   ],
+   "possible_pages": [
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "bull",
+   "page_words": null
+  },
+  "f659d76b5f14": {
+   "object": "object-f659d76b5f14",
+   "kind": "figure",
+   "photo": "131_71v-and-72r",
+   "box": [
+    0.19569,
+    0.233,
+    0.23477,
+    0.321
+   ],
+   "possible_pages": [
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "bull",
+   "page_words": null
+  },
+  "f88aeed766f5": {
+   "object": "object-f88aeed766f5",
+   "kind": "figure",
+   "photo": "131_71v-and-72r",
+   "box": [
+    0.08523,
+    0.61,
+    0.12708,
+    0.701
+   ],
+   "possible_pages": [
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "bull",
+   "page_words": null
+  },
+  "f8a53a589645": {
+   "object": "object-f8a53a589645",
+   "kind": "plant_part",
+   "photo": "163_88v-and-89r",
+   "box": [
+    0.6196,
+    0.319,
+    0.808,
+    0.4495
+   ],
+   "possible_pages": [
+    "f88v",
+    "f89r1",
+    "f89r2"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "P",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": null
+  },
+  "fc5f63adb3ba": {
+   "object": "object-fc5f63adb3ba",
+   "kind": "figure",
+   "photo": "131_71v-and-72r",
+   "box": [
+    0.55385,
+    0.658,
+    0.58585,
+    0.761
+   ],
+   "possible_pages": [
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "Z",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": "twins",
+   "page_words": null
+  },
+  "ff36be3c6dfa": {
+   "object": "object-ff36be3c6dfa",
+   "kind": "plant_part",
+   "photo": "182_102v-part",
+   "box": [
+    0.755,
+    0.408,
+    0.916,
+    0.607
+   ],
+   "possible_pages": [
+    "f102v2",
+    "f102v1"
+   ],
+   "page": null,
+   "sheet": null,
+   "hand": null,
+   "section": "P",
+   "state": "unclear",
+   "reason": "several possible pages",
+   "locus": null,
+   "label_issue": null,
+   "sign": null,
+   "page_words": null
+  },
+  "ffb4411064ed": {
+   "object": "object-ffb4411064ed",
+   "kind": "figure",
+   "photo": "130_71r",
+   "box": [
+    0.63,
+    0.606,
+    0.751,
+    0.728
+   ],
+   "possible_pages": [
+    "f71r"
+   ],
+   "page": "f71r",
+   "sheet": "K1",
+   "hand": "4",
+   "section": "Z",
+   "state": "labelled",
+   "reason": "ring and clock agree",
+   "locus": "f71r.8",
+   "label_issue": null,
+   "sign": "ram",
+   "page_words": null
+  }
+ }
+}

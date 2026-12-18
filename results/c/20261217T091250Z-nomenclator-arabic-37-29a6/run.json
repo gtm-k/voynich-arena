@@ -1,0 +1,33 @@
+{
+"mode": "final",
+"run": "20261217T091250Z-nomenclator-arabic-37-29a6",
+"cell": {
+"name": "nomenclator-arabic-37",
+"route": "c",
+"family": "nomenclator",
+"language": "arabic",
+"error": 0.37,
+"languages": [
+"arabic",
+"hebrew"
+],
+"solver": "routes.c.solver",
+"settings": {
+"starts": 2,
+"keep": 1,
+"code_trials": 40000,
+"error": 0.37,
+"codes": true
+},
+"threads": 6,
+"time_limit_s": 600,
+"uses_model": false
+},
+"commit": "c830b3acf960ac61f3eac3c96d345d834ecf7ef0",
+"salt": "29a682930211ef69604a3bf49c8007ef",
+"cell_sha256": "13b51e2f7d32763fe450312a04f59d97ccb19f06c74136a05a37f33934915b83",
+"pair": [],
+"cell_path": "routes/c/cells/06-nomenclator-arabic-37.json",
+"sources": "arena.runner",
+"started": "20261217T091250Z"
+}

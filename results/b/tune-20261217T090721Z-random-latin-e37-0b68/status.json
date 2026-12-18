@@ -1,0 +1,558 @@
+{
+"status": "tuning, no status",
+"solver_seconds": {
+"runs": 10,
+"median": 22.882500000006985,
+"longest": 29.530999999959022
+},
+"rules": [
+{
+"rule": "2.1",
+"standing": "official",
+"note": "",
+"status": "tuning, no status",
+"cell": {
+"name": "random-latin-e37",
+"route": "b",
+"family": "naibbe-random",
+"language": "latin",
+"error": 0.37,
+"languages": [
+"latin",
+"italian"
+],
+"solver": "routes.b.solver",
+"settings": {
+"starts": 8,
+"trials": [
+70000,
+60000,
+50000
+],
+"sign_starts": 10
+},
+"threads": 6,
+"time_limit_s": 600,
+"uses_model": false
+},
+"groups": {
+"control": {
+"required": 6,
+"valid": 6,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0
+},
+"true_key": {
+"required": 6,
+"valid": 6,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0
+},
+"twin": {
+"required": 1,
+"valid": 1,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0
+},
+"markov": {
+"required": 1,
+"valid": 1,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0
+},
+"copying": {
+"required": 1,
+"valid": 1,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0
+},
+"scrambled": {
+"required": 1,
+"valid": 1,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0
+}
+},
+"runs": [
+{
+"group": "true_key",
+"layout": "A",
+"number": 0,
+"outcome": "valid",
+"d": false,
+"read": null,
+"language": "latin",
+"over": -3.9609200251937535,
+"margin": null,
+"why": ""
+},
+{
+"group": "control",
+"layout": "A",
+"number": 0,
+"outcome": "valid",
+"d": false,
+"read": false,
+"language": "latin",
+"over": -4.061232684761403,
+"margin": 0.8379539749331224,
+"why": ""
+},
+{
+"group": "true_key",
+"layout": "B",
+"number": 1,
+"outcome": "valid",
+"d": false,
+"read": null,
+"language": "latin",
+"over": -3.996459582198579,
+"margin": null,
+"why": ""
+},
+{
+"group": "control",
+"layout": "B",
+"number": 1,
+"outcome": "valid",
+"d": false,
+"read": false,
+"language": "latin",
+"over": -4.343024313292847,
+"margin": 0.5438312537194268,
+"why": ""
+},
+{
+"group": "true_key",
+"layout": "A",
+"number": 2,
+"outcome": "valid",
+"d": false,
+"read": null,
+"language": "latin",
+"over": -3.77272506350005,
+"margin": null,
+"why": ""
+},
+{
+"group": "control",
+"layout": "A",
+"number": 2,
+"outcome": "valid",
+"d": false,
+"read": false,
+"language": "latin",
+"over": -3.9317093834963304,
+"margin": 0.5446125995582394,
+"why": ""
+},
+{
+"group": "true_key",
+"layout": "B",
+"number": 3,
+"outcome": "valid",
+"d": false,
+"read": null,
+"language": "latin",
+"over": -3.965621554882718,
+"margin": null,
+"why": ""
+},
+{
+"group": "control",
+"layout": "B",
+"number": 3,
+"outcome": "valid",
+"d": false,
+"read": false,
+"language": "latin",
+"over": -4.073307451088398,
+"margin": 0.7562127724627388,
+"why": ""
+},
+{
+"group": "true_key",
+"layout": "A",
+"number": 4,
+"outcome": "valid",
+"d": false,
+"read": null,
+"language": "latin",
+"over": -3.945976205013605,
+"margin": null,
+"why": ""
+},
+{
+"group": "control",
+"layout": "A",
+"number": 4,
+"outcome": "valid",
+"d": false,
+"read": false,
+"language": "latin",
+"over": -4.027778371053324,
+"margin": 0.6903200521540365,
+"why": ""
+},
+{
+"group": "true_key",
+"layout": "B",
+"number": 5,
+"outcome": "valid",
+"d": false,
+"read": null,
+"language": "latin",
+"over": -3.8846022393155764,
+"margin": null,
+"why": ""
+},
+{
+"group": "control",
+"layout": "B",
+"number": 5,
+"outcome": "valid",
+"d": false,
+"read": false,
+"language": "latin",
+"over": -4.191381087587409,
+"margin": 0.6062198534044914,
+"why": ""
+},
+{
+"group": "copying",
+"layout": "A",
+"number": 0,
+"outcome": "valid",
+"d": false,
+"read": null,
+"language": "italian",
+"over": -4.94915126320306,
+"margin": 0.05679782002672429,
+"why": ""
+},
+{
+"group": "markov",
+"layout": "A",
+"number": 0,
+"outcome": "valid",
+"d": false,
+"read": null,
+"language": "italian",
+"over": -4.128325855923801,
+"margin": 0.05923013189271753,
+"why": ""
+},
+{
+"group": "scrambled",
+"layout": "A",
+"number": 0,
+"outcome": "valid",
+"d": false,
+"read": null,
+"language": "italian",
+"over": -6.490569619901214,
+"margin": 0.14476104731160433,
+"why": ""
+},
+{
+"group": "twin",
+"layout": "A",
+"number": 0,
+"outcome": "valid",
+"d": false,
+"read": null,
+"language": "latin",
+"over": -5.041035330758466,
+"margin": 0.04633092822794982,
+"why": ""
+}
+]
+},
+{
+"rule": "2.2",
+"standing": "proposed, the owner has not decided",
+"note": "A detection means that the language score reaches or beats the same output strings drawn independently. It is not evidence of meaning by itself.",
+"status": "tuning, no status",
+"cell": {
+"name": "random-latin-e37",
+"route": "b",
+"family": "naibbe-random",
+"language": "latin",
+"error": 0.37,
+"languages": [
+"latin",
+"italian"
+],
+"solver": "routes.b.solver",
+"settings": {
+"starts": 8,
+"trials": [
+70000,
+60000,
+50000
+],
+"sign_starts": 10
+},
+"threads": 6,
+"time_limit_s": 600,
+"uses_model": false
+},
+"groups": {
+"control": {
+"required": 6,
+"valid": 6,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0
+},
+"true_key": {
+"required": 6,
+"valid": 6,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0
+},
+"twin": {
+"required": 1,
+"valid": 1,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0
+},
+"markov": {
+"required": 1,
+"valid": 1,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0
+},
+"copying": {
+"required": 1,
+"valid": 1,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0
+},
+"scrambled": {
+"required": 1,
+"valid": 1,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0
+}
+},
+"runs": [
+{
+"group": "true_key",
+"layout": "A",
+"number": 0,
+"outcome": "valid",
+"d": false,
+"read": null,
+"language": "latin",
+"over": -6.535783294823624,
+"margin": null,
+"why": ""
+},
+{
+"group": "control",
+"layout": "A",
+"number": 0,
+"outcome": "valid",
+"d": false,
+"read": false,
+"language": "latin",
+"over": -6.636326815198004,
+"margin": 1.4908053880992256,
+"why": ""
+},
+{
+"group": "true_key",
+"layout": "B",
+"number": 1,
+"outcome": "valid",
+"d": false,
+"read": null,
+"language": "latin",
+"over": -6.604959647378307,
+"margin": null,
+"why": ""
+},
+{
+"group": "control",
+"layout": "B",
+"number": 1,
+"outcome": "valid",
+"d": false,
+"read": false,
+"language": "latin",
+"over": -6.939176819663116,
+"margin": 0.9550307129324631,
+"why": ""
+},
+{
+"group": "true_key",
+"layout": "A",
+"number": 2,
+"outcome": "valid",
+"d": false,
+"read": null,
+"language": "latin",
+"over": -6.379709532644641,
+"margin": null,
+"why": ""
+},
+{
+"group": "control",
+"layout": "A",
+"number": 2,
+"outcome": "valid",
+"d": false,
+"read": false,
+"language": "latin",
+"over": -6.532621173736123,
+"margin": 1.0132956159360171,
+"why": ""
+},
+{
+"group": "true_key",
+"layout": "B",
+"number": 3,
+"outcome": "valid",
+"d": false,
+"read": null,
+"language": "latin",
+"over": -6.580653334223508,
+"margin": null,
+"why": ""
+},
+{
+"group": "control",
+"layout": "B",
+"number": 3,
+"outcome": "valid",
+"d": false,
+"read": false,
+"language": "latin",
+"over": -6.690135973652069,
+"margin": 1.2241335862211393,
+"why": ""
+},
+{
+"group": "true_key",
+"layout": "A",
+"number": 4,
+"outcome": "valid",
+"d": false,
+"read": null,
+"language": "latin",
+"over": -6.558295515189236,
+"margin": null,
+"why": ""
+},
+{
+"group": "control",
+"layout": "A",
+"number": 4,
+"outcome": "valid",
+"d": false,
+"read": false,
+"language": "latin",
+"over": -6.6371996646225675,
+"margin": 1.1879698342180252,
+"why": ""
+},
+{
+"group": "true_key",
+"layout": "B",
+"number": 5,
+"outcome": "valid",
+"d": false,
+"read": null,
+"language": "latin",
+"over": -6.456494207702608,
+"margin": null,
+"why": ""
+},
+{
+"group": "control",
+"layout": "B",
+"number": 5,
+"outcome": "valid",
+"d": false,
+"read": false,
+"language": "latin",
+"over": -6.759480603830086,
+"margin": 1.118081254328958,
+"why": ""
+},
+{
+"group": "copying",
+"layout": "A",
+"number": 0,
+"outcome": "valid",
+"d": false,
+"read": null,
+"language": "latin",
+"over": -8.357029745403711,
+"margin": 0.1859638874535996,
+"why": ""
+},
+{
+"group": "markov",
+"layout": "A",
+"number": 0,
+"outcome": "valid",
+"d": false,
+"read": null,
+"language": "latin",
+"over": -7.147834728817049,
+"margin": 0.21611373934160127,
+"why": ""
+},
+{
+"group": "scrambled",
+"layout": "A",
+"number": 0,
+"outcome": "valid",
+"d": false,
+"read": null,
+"language": "italian",
+"over": -11.247382354919948,
+"margin": 0.02543633398054368,
+"why": ""
+},
+{
+"group": "twin",
+"layout": "A",
+"number": 0,
+"outcome": "valid",
+"d": false,
+"read": null,
+"language": "latin",
+"over": -7.603068229977401,
+"margin": 0.6428720081700376,
+"why": ""
+}
+]
+}
+]
+}

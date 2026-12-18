@@ -1,0 +1,4542 @@
+{
+ "commit": "57e0b03b59c9e322c30f334afb3f8e5708f64798",
+ "seed": 20261216,
+ "shuffles": 100,
+ "bootstrap_draws": 2000,
+ "matched_samples": 50,
+ "minimum_junctions": 100,
+ "minimum_sheets": 5,
+ "text": "data/open/text/ZL3b-n.txt, paragraph loci of the open sheets",
+ "edge_link_by_junction": {
+  "all": {
+   "lines": 3330,
+   "sheets": 39,
+   "link": {
+    "certain": {
+     "value": 0.16026033352802888,
+     "low": 0.13089604987871384,
+     "high": 0.18463029840349038,
+     "bootstrap_mean": 0.15841721428722327,
+     "draws_used": 2000,
+     "junctions": 22557,
+     "dropped_unreadable": 61,
+     "sheets": 39,
+     "plain_information": 0.176821602596861,
+     "first_glyph_entropy": 3.0456573891866503,
+     "largest_pairs": [
+      {
+       "pair": "y q",
+       "count": 2867,
+       "shuffled": 1696.9
+      },
+      {
+       "pair": "n c",
+       "count": 1173,
+       "shuffled": 714.1
+      },
+      {
+       "pair": "n o",
+       "count": 1253,
+       "shuffled": 840.0
+      },
+      {
+       "pair": "y a",
+       "count": 85,
+       "shuffled": 428.3
+      },
+      {
+       "pair": "y s",
+       "count": 852,
+       "shuffled": 1184.0
+      },
+      {
+       "pair": "r a",
+       "count": 551,
+       "shuffled": 252.9
+      },
+      {
+       "pair": "n q",
+       "count": 296,
+       "shuffled": 545.8
+      },
+      {
+       "pair": "r q",
+       "count": 190,
+       "shuffled": 427.6
+      }
+     ]
+    },
+    "uncertain": {
+     "value": 0.498563837652125,
+     "low": 0.4492260437891279,
+     "high": 0.5609753376940183,
+     "bootstrap_mean": 0.5055377215781651,
+     "draws_used": 2000,
+     "junctions": 1985,
+     "dropped_unreadable": 2,
+     "sheets": 39,
+     "plain_information": 0.5692860136123505,
+     "first_glyph_entropy": 3.365080681631536,
+     "largest_pairs": [
+      {
+       "pair": "r a",
+       "count": 213,
+       "shuffled": 29.1
+      },
+      {
+       "pair": "y o",
+       "count": 11,
+       "shuffled": 154.3
+      },
+      {
+       "pair": "l k",
+       "count": 122,
+       "shuffled": 16.0
+      },
+      {
+       "pair": "y q",
+       "count": 30,
+       "shuffled": 113.7
+      },
+      {
+       "pair": "s a",
+       "count": 88,
+       "shuffled": 7.2
+      },
+      {
+       "pair": "y c",
+       "count": 38,
+       "shuffled": 116.7
+      },
+      {
+       "pair": "o l",
+       "count": 71,
+       "shuffled": 6.0
+      },
+      {
+       "pair": "l s",
+       "count": 96,
+       "shuffled": 38.7
+      }
+     ]
+    },
+    "gap": {
+     "value": -0.012099456537514625,
+     "low": -0.10605707896531932,
+     "high": 0.038249001203696585,
+     "bootstrap_mean": -0.03655682378360652,
+     "draws_used": 2000,
+     "junctions": 616,
+     "dropped_unreadable": 3,
+     "sheets": 32,
+     "plain_information": 0.15449350918505217,
+     "first_glyph_entropy": 2.658543001749368,
+     "largest_pairs": [
+      {
+       "pair": "y y",
+       "count": 46,
+       "shuffled": 16.4
+      },
+      {
+       "pair": "y d",
+       "count": 60,
+       "shuffled": 34.9
+      },
+      {
+       "pair": "y o",
+       "count": 64,
+       "shuffled": 40.6
+      },
+      {
+       "pair": "y s",
+       "count": 51,
+       "shuffled": 34.3
+      },
+      {
+       "pair": "y q",
+       "count": 14,
+       "shuffled": 27.4
+      },
+      {
+       "pair": "l c",
+       "count": 8,
+       "shuffled": 20.2
+      },
+      {
+       "pair": "r c",
+       "count": 10,
+       "shuffled": 22.1
+      },
+      {
+       "pair": "y k",
+       "count": 0,
+       "shuffled": 11.3
+      }
+     ]
+    },
+    "line_end": {
+     "value": -0.007213376492921017,
+     "low": -0.024400368791456593,
+     "high": 0.004461478939267035,
+     "bootstrap_mean": -0.00934521889696759,
+     "draws_used": 2000,
+     "junctions": 2692,
+     "dropped_unreadable": 20,
+     "sheets": 39,
+     "plain_information": 0.04393260084068573,
+     "first_glyph_entropy": 2.939804232416444,
+     "largest_pairs": [
+      {
+       "pair": "y c",
+       "count": 47,
+       "shuffled": 214.9
+      },
+      {
+       "pair": "y y",
+       "count": 172,
+       "shuffled": 63.5
+      },
+      {
+       "pair": "y o",
+       "count": 136,
+       "shuffled": 229.2
+      },
+      {
+       "pair": "m s",
+       "count": 102,
+       "shuffled": 9.4
+      },
+      {
+       "pair": "y d",
+       "count": 201,
+       "shuffled": 113.6
+      },
+      {
+       "pair": "m y",
+       "count": 87,
+       "shuffled": 4.8
+      },
+      {
+       "pair": "m d",
+       "count": 87,
+       "shuffled": 8.9
+      },
+      {
+       "pair": "l c",
+       "count": 9,
+       "shuffled": 82.3
+      }
+     ]
+    }
+   },
+   "certain_minus": {
+    "uncertain": {
+     "value": -0.3383035041240961,
+     "low": -0.4010407462476968,
+     "high": -0.2910486042012744,
+     "bootstrap_mean": -0.34712050729094185,
+     "draws_used": 2000
+    },
+    "gap": {
+     "value": 0.1723597900655435,
+     "low": 0.11946027893597688,
+     "high": 0.27109776501140753,
+     "bootstrap_mean": 0.1949740380708298,
+     "draws_used": 2000
+    },
+    "line_end": {
+     "value": 0.1674737100209499,
+     "low": 0.13538319358909243,
+     "high": 0.19826120235056066,
+     "bootstrap_mean": 0.16776243318419087,
+     "draws_used": 2000
+    }
+   },
+   "matched": {
+    "uncertain": {
+     "of": 1985,
+     "matched": 1938,
+     "sheets": 39,
+     "this_kind": {
+      "value": 0.47813906367134434,
+      "low": 0.4146271144580875,
+      "high": 0.5232290748536497,
+      "bootstrap_mean": 0.4724782245223161,
+      "draws_used": 2000
+     },
+     "certain": {
+      "value": 0.17551227545100773,
+      "low": 0.14014584427504118,
+      "high": 0.19493774663483213,
+      "bootstrap_mean": 0.16937258984113945,
+      "draws_used": 2000
+     },
+     "certain_minus_this_kind": {
+      "value": -0.3026267882203366,
+      "low": -0.3466588516829807,
+      "high": -0.2561515050058545,
+      "bootstrap_mean": -0.30310563468117663,
+      "draws_used": 2000
+     }
+    },
+    "gap": {
+     "of": 616,
+     "matched": 611,
+     "sheets": 32,
+     "this_kind": {
+      "value": 0.013513086308541006,
+      "low": -0.019131467071072873,
+      "high": 0.052962196143355976,
+      "bootstrap_mean": 0.015528931147102288,
+      "draws_used": 2000
+     },
+     "certain": {
+      "value": 0.0778491119711675,
+      "low": 0.05431220924405255,
+      "high": 0.0937118876723922,
+      "bootstrap_mean": 0.07361400645781103,
+      "draws_used": 2000
+     },
+     "certain_minus_this_kind": {
+      "value": 0.0643360256626265,
+      "low": 0.01041984119563302,
+      "high": 0.09920739265776507,
+      "bootstrap_mean": 0.05808507531070873,
+      "draws_used": 2000
+     }
+    },
+    "line_end": {
+     "of": 2692,
+     "matched": 2379,
+     "sheets": 39,
+     "this_kind": {
+      "value": -0.0014090978267306542,
+      "low": -0.01090439920387604,
+      "high": 0.014051686376710565,
+      "bootstrap_mean": 0.00040001004135851315,
+      "draws_used": 2000
+     },
+     "certain": {
+      "value": 0.13303057373322943,
+      "low": 0.10087208770601495,
+      "high": 0.1613051560507763,
+      "bootstrap_mean": 0.13080604023938827,
+      "draws_used": 2000
+     },
+     "certain_minus_this_kind": {
+      "value": 0.1344396715599601,
+      "low": 0.09609524363214385,
+      "high": 0.16323661717177998,
+      "bootstrap_mean": 0.13040603019802974,
+      "draws_used": 2000
+     }
+    }
+   },
+   "matched_by_main_label_of_the_sheet": {
+    "uncertain": {
+     "of": 1985,
+     "matched": 1944,
+     "sheets": 39,
+     "this_kind": {
+      "value": 0.47671522283654066,
+      "low": 0.4152498932874336,
+      "high": 0.5225546327014031,
+      "bootstrap_mean": 0.4718690089582547,
+      "draws_used": 2000
+     },
+     "certain": {
+      "value": 0.17993826238496152,
+      "low": 0.14665222927069915,
+      "high": 0.19810380807653394,
+      "bootstrap_mean": 0.17388412878208714,
+      "draws_used": 2000
+     },
+     "certain_minus_this_kind": {
+      "value": -0.29677696045157914,
+      "low": -0.3428327370735719,
+      "high": -0.25047793477431857,
+      "bootstrap_mean": -0.2979848801761675,
+      "draws_used": 2000
+     }
+    },
+    "gap": {
+     "of": 616,
+     "matched": 613,
+     "sheets": 32,
+     "this_kind": {
+      "value": 0.017581506314570353,
+      "low": -0.015011759700426558,
+      "high": 0.056774322378949124,
+      "bootstrap_mean": 0.017978740173761224,
+      "draws_used": 2000
+     },
+     "certain": {
+      "value": 0.082804073771271,
+      "low": 0.057718511158949895,
+      "high": 0.10251129530309759,
+      "bootstrap_mean": 0.07964251942648681,
+      "draws_used": 2000
+     },
+     "certain_minus_this_kind": {
+      "value": 0.06522256745670064,
+      "low": 0.010587276715277474,
+      "high": 0.10502066211086626,
+      "bootstrap_mean": 0.0616637792527256,
+      "draws_used": 2000
+     }
+    },
+    "line_end": {
+     "of": 2692,
+     "matched": 2382,
+     "sheets": 39,
+     "this_kind": {
+      "value": 0.00021435141961307497,
+      "low": -0.009542176758462442,
+      "high": 0.01579160296088122,
+      "bootstrap_mean": 0.0019363317216473828,
+      "draws_used": 2000
+     },
+     "certain": {
+      "value": 0.1370404587145584,
+      "low": 0.1055843113107725,
+      "high": 0.16604158251990758,
+      "bootstrap_mean": 0.1344740273279632,
+      "draws_used": 2000
+     },
+     "certain_minus_this_kind": {
+      "value": 0.13682610729494532,
+      "low": 0.09776447524239565,
+      "high": 0.16538254502369895,
+      "bootstrap_mean": 0.13253769560631576,
+      "draws_used": 2000
+     }
+    }
+   },
+   "like_inside_a_word": {
+    "certain": {
+     "junctions": 22557,
+     "pairs_nearer_inside": 3090,
+     "share_like_inside": {
+      "value": 0.0,
+      "low": 0.0,
+      "high": 0.02,
+      "bootstrap_mean": 0.00349,
+      "draws_used": 2000
+     },
+     "bits_for_inside_over_space": {
+      "value": -1.6674505381755076,
+      "low": -1.8372684160901676,
+      "high": -1.4719526841990083,
+      "bootstrap_mean": -1.6592892567099498,
+      "draws_used": 2000
+     }
+    },
+    "uncertain": {
+     "junctions": 1985,
+     "pairs_nearer_inside": 889,
+     "share_like_inside": {
+      "value": 0.59,
+      "low": 0.5,
+      "high": 0.66,
+      "bootstrap_mean": 0.585515,
+      "draws_used": 2000
+     },
+     "bits_for_inside_over_space": {
+      "value": 0.11480966861351485,
+      "low": -0.05173429841093619,
+      "high": 0.26242955726175105,
+      "bootstrap_mean": 0.11164724786163796,
+      "draws_used": 2000
+     }
+    },
+    "gap": {
+     "junctions": 616,
+     "pairs_nearer_inside": 61,
+     "share_like_inside": {
+      "value": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "bootstrap_mean": 5e-06,
+      "draws_used": 2000
+     },
+     "bits_for_inside_over_space": {
+      "value": -1.5145183707068064,
+      "low": -1.666980150581868,
+      "high": -1.344047441959928,
+      "bootstrap_mean": -1.5132619801248515,
+      "draws_used": 2000
+     }
+    },
+    "line_end": {
+     "junctions": 2692,
+     "pairs_nearer_inside": 705,
+     "share_like_inside": {
+      "value": 0.11,
+      "low": 0.06,
+      "high": 0.16,
+      "bootstrap_mean": 0.10910500000000002,
+      "draws_used": 2000
+     },
+     "bits_for_inside_over_space": {
+      "value": -1.3145490479126851,
+      "low": -1.536004558914673,
+      "high": -1.1009899714508131,
+      "bootstrap_mean": -1.3108737154727488,
+      "draws_used": 2000
+     }
+    },
+    "inside": {
+     "junctions": 113393,
+     "pairs_nearer_inside": 93652,
+     "share_like_inside": {
+      "value": 1.0,
+      "low": 1.0,
+      "high": 1.0,
+      "bootstrap_mean": 1.0,
+      "draws_used": 2000
+     },
+     "bits_for_inside_over_space": {
+      "value": 2.6299742394255468,
+      "low": 2.4993280463414695,
+      "high": 2.729214844235422,
+      "bootstrap_mean": 2.6221150514675404,
+      "draws_used": 2000
+     }
+    }
+   }
+  },
+  "Currier A": {
+   "lines": 1184,
+   "sheets": 21,
+   "link": {
+    "certain": {
+     "value": 0.08608029403027408,
+     "low": 0.07011225244627788,
+     "high": 0.09857806730141007,
+     "bootstrap_mean": 0.08473268376882491,
+     "draws_used": 2000,
+     "junctions": 6457,
+     "dropped_unreadable": 22,
+     "sheets": 21,
+     "plain_information": 0.11871232518737893,
+     "first_glyph_entropy": 2.895132909978911,
+     "largest_pairs": [
+      {
+       "pair": "r c",
+       "count": 439,
+       "shuffled": 281.5
+      },
+      {
+       "pair": "y q",
+       "count": 354,
+       "shuffled": 228.6
+      },
+      {
+       "pair": "n c",
+       "count": 330,
+       "shuffled": 244.8
+      },
+      {
+       "pair": "l c",
+       "count": 377,
+       "shuffled": 292.6
+      },
+      {
+       "pair": "l d",
+       "count": 266,
+       "shuffled": 186.7
+      },
+      {
+       "pair": "y y",
+       "count": 77,
+       "shuffled": 145.9
+      },
+      {
+       "pair": "r o",
+       "count": 265,
+       "shuffled": 208.0
+      },
+      {
+       "pair": "y k",
+       "count": 153,
+       "shuffled": 99.5
+      }
+     ]
+    },
+    "uncertain": {
+     "value": 0.4854385743231912,
+     "low": 0.3900214306610518,
+     "high": 0.5771220448962973,
+     "bootstrap_mean": 0.48280506054856537,
+     "draws_used": 2000,
+     "junctions": 614,
+     "dropped_unreadable": 0,
+     "sheets": 21,
+     "plain_information": 0.6571362749256229,
+     "first_glyph_entropy": 3.3518244488541615,
+     "largest_pairs": [
+      {
+       "pair": "l d",
+       "count": 48,
+       "shuffled": 16.4
+      },
+      {
+       "pair": "r a",
+       "count": 35,
+       "shuffled": 6.4
+      },
+      {
+       "pair": "y o",
+       "count": 5,
+       "shuffled": 33.1
+      },
+      {
+       "pair": "y c",
+       "count": 15,
+       "shuffled": 42.4
+      },
+      {
+       "pair": "s a",
+       "count": 26,
+       "shuffled": 2.3
+      },
+      {
+       "pair": "o k",
+       "count": 22,
+       "shuffled": 3.4
+      },
+      {
+       "pair": "o r",
+       "count": 20,
+       "shuffled": 1.4
+      },
+      {
+       "pair": "y k",
+       "count": 30,
+       "shuffled": 12.0
+      }
+     ]
+    },
+    "gap": {
+     "value": -0.04870933242232223,
+     "low": -0.16263840571699067,
+     "high": 0.031475073335791734,
+     "bootstrap_mean": -0.07144663936538725,
+     "draws_used": 2000,
+     "junctions": 411,
+     "dropped_unreadable": 2,
+     "sheets": 20,
+     "plain_information": 0.1701116026997226,
+     "first_glyph_entropy": 2.5736541061627696,
+     "largest_pairs": [
+      {
+       "pair": "y o",
+       "count": 36,
+       "shuffled": 20.2
+      },
+      {
+       "pair": "y s",
+       "count": 35,
+       "shuffled": 20.8
+      },
+      {
+       "pair": "y d",
+       "count": 37,
+       "shuffled": 23.6
+      },
+      {
+       "pair": "l c",
+       "count": 5,
+       "shuffled": 17.0
+      },
+      {
+       "pair": "y y",
+       "count": 19,
+       "shuffled": 8.2
+      },
+      {
+       "pair": "r c",
+       "count": 8,
+       "shuffled": 18.4
+      },
+      {
+       "pair": "y c",
+       "count": 44,
+       "shuffled": 35.9
+      },
+      {
+       "pair": "y k",
+       "count": 0,
+       "shuffled": 7.5
+      }
+     ]
+    },
+    "line_end": {
+     "value": -0.022168526690709206,
+     "low": -0.060713881803122004,
+     "high": 0.007477896863948174,
+     "bootstrap_mean": -0.026531708313032736,
+     "draws_used": 2000,
+     "junctions": 990,
+     "dropped_unreadable": 9,
+     "sheets": 21,
+     "plain_information": 0.08613664085793668,
+     "first_glyph_entropy": 2.8514681172254086,
+     "largest_pairs": [
+      {
+       "pair": "y c",
+       "count": 23,
+       "shuffled": 83.7
+      },
+      {
+       "pair": "l c",
+       "count": 3,
+       "shuffled": 44.4
+      },
+      {
+       "pair": "r c",
+       "count": 4,
+       "shuffled": 44.6
+      },
+      {
+       "pair": "y y",
+       "count": 61,
+       "shuffled": 25.6
+      },
+      {
+       "pair": "n c",
+       "count": 7,
+       "shuffled": 39.4
+      },
+      {
+       "pair": "m o",
+       "count": 31,
+       "shuffled": 6.3
+      },
+      {
+       "pair": "n q",
+       "count": 38,
+       "shuffled": 14.8
+      },
+      {
+       "pair": "m y",
+       "count": 25,
+       "shuffled": 3.1
+      }
+     ]
+    }
+   },
+   "certain_minus": {
+    "uncertain": {
+     "value": -0.39935828029291714,
+     "low": -0.4928034579153259,
+     "high": -0.3039879999222685,
+     "bootstrap_mean": -0.39807237677974044,
+     "draws_used": 2000
+    },
+    "gap": {
+     "value": 0.1347896264525963,
+     "low": 0.051418314575362535,
+     "high": 0.2490654215659118,
+     "bootstrap_mean": 0.15617932313421218,
+     "draws_used": 2000
+    },
+    "line_end": {
+     "value": 0.10824882072098328,
+     "low": 0.0668215864791063,
+     "high": 0.15534949107483043,
+     "bootstrap_mean": 0.11126439208185765,
+     "draws_used": 2000
+    }
+   },
+   "matched": {
+    "uncertain": {
+     "of": 614,
+     "matched": 603,
+     "sheets": 21,
+     "this_kind": {
+      "value": 0.41761496100005235,
+      "low": 0.3023458952025192,
+      "high": 0.49560781709807356,
+      "bootstrap_mean": 0.4011124760579527,
+      "draws_used": 2000
+     },
+     "certain": {
+      "value": 0.11604066682732816,
+      "low": 0.06933020281853272,
+      "high": 0.13465322713246725,
+      "bootstrap_mean": 0.10294540337605754,
+      "draws_used": 2000
+     },
+     "certain_minus_this_kind": {
+      "value": -0.3015742941727242,
+      "low": -0.38812575848349723,
+      "high": -0.2093232935873881,
+      "bootstrap_mean": -0.2981670726818952,
+      "draws_used": 2000
+     }
+    },
+    "gap": {
+     "of": 411,
+     "matched": 409,
+     "sheets": 20,
+     "this_kind": {
+      "value": -0.0005787805776417965,
+      "low": -0.035410834671590924,
+      "high": 0.05850773594261751,
+      "bootstrap_mean": 0.007992385730946808,
+      "draws_used": 2000
+     },
+     "certain": {
+      "value": 0.08537462620285924,
+      "low": 0.0595896558796163,
+      "high": 0.09869765259264895,
+      "bootstrap_mean": 0.07897404538874955,
+      "draws_used": 2000
+     },
+     "certain_minus_this_kind": {
+      "value": 0.08595340678050103,
+      "low": 0.01684090013448899,
+      "high": 0.12023559375822003,
+      "bootstrap_mean": 0.07098165965780275,
+      "draws_used": 2000
+     }
+    },
+    "line_end": {
+     "of": 990,
+     "matched": 961,
+     "sheets": 21,
+     "this_kind": {
+      "value": -0.004111687779659534,
+      "low": -0.02575264322107125,
+      "high": 0.027133147093940636,
+      "bootstrap_mean": -0.0014892218904837852,
+      "draws_used": 2000
+     },
+     "certain": {
+      "value": 0.07274187674564396,
+      "low": 0.055334547749004474,
+      "high": 0.09197092922005952,
+      "bootstrap_mean": 0.07272269968115244,
+      "draws_used": 2000
+     },
+     "certain_minus_this_kind": {
+      "value": 0.0768535645253035,
+      "low": 0.03941588378160707,
+      "high": 0.10610286126153004,
+      "bootstrap_mean": 0.07421192157163625,
+      "draws_used": 2000
+     }
+    }
+   },
+   "matched_by_main_label_of_the_sheet": {
+    "uncertain": {
+     "of": 614,
+     "matched": 603,
+     "sheets": 21,
+     "this_kind": {
+      "value": 0.42628234027880946,
+      "low": 0.3147966242739549,
+      "high": 0.4992818574554694,
+      "bootstrap_mean": 0.40853931365765944,
+      "draws_used": 2000
+     },
+     "certain": {
+      "value": 0.11880311972459051,
+      "low": 0.07151386209651299,
+      "high": 0.13374980584931506,
+      "bootstrap_mean": 0.10486282827798626,
+      "draws_used": 2000
+     },
+     "certain_minus_this_kind": {
+      "value": -0.30747922055421895,
+      "low": -0.39738333561438716,
+      "high": -0.21391777046648258,
+      "bootstrap_mean": -0.3036764853796732,
+      "draws_used": 2000
+     }
+    },
+    "gap": {
+     "of": 411,
+     "matched": 410,
+     "sheets": 20,
+     "this_kind": {
+      "value": -0.0018009356090938622,
+      "low": -0.039185331550131174,
+      "high": 0.060284922677181815,
+      "bootstrap_mean": 0.006268007450995635,
+      "draws_used": 2000
+     },
+     "certain": {
+      "value": 0.09839486138958109,
+      "low": 0.06384837567327742,
+      "high": 0.11247201039750486,
+      "bootstrap_mean": 0.09010789788203312,
+      "draws_used": 2000
+     },
+     "certain_minus_this_kind": {
+      "value": 0.10019579699867495,
+      "low": 0.025269392493615112,
+      "high": 0.13479366072679788,
+      "bootstrap_mean": 0.0838398904310375,
+      "draws_used": 2000
+     }
+    },
+    "line_end": {
+     "of": 990,
+     "matched": 962,
+     "sheets": 21,
+     "this_kind": {
+      "value": -0.004333997171879725,
+      "low": -0.025042309457491457,
+      "high": 0.02770214836415556,
+      "bootstrap_mean": -0.0010948685871016602,
+      "draws_used": 2000
+     },
+     "certain": {
+      "value": 0.07665435238036455,
+      "low": 0.05975864119987698,
+      "high": 0.0937647928603307,
+      "bootstrap_mean": 0.0760218965511789,
+      "draws_used": 2000
+     },
+     "certain_minus_this_kind": {
+      "value": 0.08098834955224428,
+      "low": 0.04310286728674114,
+      "high": 0.11059119342214967,
+      "bootstrap_mean": 0.07711676513828056,
+      "draws_used": 2000
+     }
+    }
+   },
+   "like_inside_a_word": {
+    "certain": {
+     "junctions": 6457,
+     "pairs_nearer_inside": 1583,
+     "share_like_inside": {
+      "value": 0.0,
+      "low": 0.0,
+      "high": 0.04,
+      "bootstrap_mean": 0.007435000000000001,
+      "draws_used": 2000
+     },
+     "bits_for_inside_over_space": {
+      "value": -1.4218336492257906,
+      "low": -1.533855232100691,
+      "high": -1.298755601897492,
+      "bootstrap_mean": -1.4195472669480422,
+      "draws_used": 2000
+     }
+    },
+    "uncertain": {
+     "junctions": 614,
+     "pairs_nearer_inside": 317,
+     "share_like_inside": {
+      "value": 0.56,
+      "low": 0.44,
+      "high": 0.6900000000000001,
+      "bootstrap_mean": 0.55842,
+      "draws_used": 2000
+     },
+     "bits_for_inside_over_space": {
+      "value": 0.07095298254745194,
+      "low": -0.17134798026400308,
+      "high": 0.35455378260834436,
+      "bootstrap_mean": 0.07100915713028529,
+      "draws_used": 2000
+     }
+    },
+    "gap": {
+     "junctions": 411,
+     "pairs_nearer_inside": 77,
+     "share_like_inside": {
+      "value": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "bootstrap_mean": 9e-05,
+      "draws_used": 2000
+     },
+     "bits_for_inside_over_space": {
+      "value": -1.5001595056634884,
+      "low": -1.6291866007279197,
+      "high": -1.3639199992557143,
+      "bootstrap_mean": -1.5008497957584632,
+      "draws_used": 2000
+     }
+    },
+    "line_end": {
+     "junctions": 990,
+     "pairs_nearer_inside": 302,
+     "share_like_inside": {
+      "value": 0.04,
+      "low": 0.0,
+      "high": 0.12,
+      "bootstrap_mean": 0.04329000000000001,
+      "draws_used": 2000
+     },
+     "bits_for_inside_over_space": {
+      "value": -1.5136919382312108,
+      "low": -1.736101303978487,
+      "high": -1.2773909629103912,
+      "bootstrap_mean": -1.5161405196038424,
+      "draws_used": 2000
+     }
+    },
+    "inside": {
+     "junctions": 32676,
+     "pairs_nearer_inside": 28899,
+     "share_like_inside": {
+      "value": 1.0,
+      "low": 1.0,
+      "high": 1.0,
+      "bootstrap_mean": 1.0,
+      "draws_used": 2000
+     },
+     "bits_for_inside_over_space": {
+      "value": 2.3518346553638985,
+      "low": 2.300129632615702,
+      "high": 2.4049280153413317,
+      "bootstrap_mean": 2.3521487174421947,
+      "draws_used": 2000
+     }
+    }
+   }
+  },
+  "Currier B": {
+   "lines": 2051,
+   "sheets": 16,
+   "link": {
+    "certain": {
+     "value": 0.20514010872767066,
+     "low": 0.18143019100363744,
+     "high": 0.2303368653127806,
+     "bootstrap_mean": 0.2043977175058692,
+     "draws_used": 2000,
+     "junctions": 15675,
+     "dropped_unreadable": 39,
+     "sheets": 16,
+     "plain_information": 0.22446294966028474,
+     "first_glyph_entropy": 3.016439763818233,
+     "largest_pairs": [
+      {
+       "pair": "y q",
+       "count": 2493,
+       "shuffled": 1453.5
+      },
+      {
+       "pair": "n o",
+       "count": 1052,
+       "shuffled": 666.8
+      },
+      {
+       "pair": "n c",
+       "count": 835,
+       "shuffled": 462.5
+      },
+      {
+       "pair": "y a",
+       "count": 75,
+       "shuffled": 378.4
+      },
+      {
+       "pair": "y s",
+       "count": 568,
+       "shuffled": 861.8
+      },
+      {
+       "pair": "r a",
+       "count": 471,
+       "shuffled": 203.2
+      },
+      {
+       "pair": "n q",
+       "count": 199,
+       "shuffled": 440.9
+      },
+      {
+       "pair": "y l",
+       "count": 640,
+       "shuffled": 421.8
+      }
+     ]
+    },
+    "uncertain": {
+     "value": 0.5931975916790427,
+     "low": 0.5316950279152294,
+     "high": 0.662231232274065,
+     "bootstrap_mean": 0.5980804701925776,
+     "draws_used": 2000,
+     "junctions": 1351,
+     "dropped_unreadable": 2,
+     "sheets": 16,
+     "plain_information": 0.6810694410413595,
+     "first_glyph_entropy": 3.285599903361392,
+     "largest_pairs": [
+      {
+       "pair": "r a",
+       "count": 178,
+       "shuffled": 21.9
+      },
+      {
+       "pair": "y o",
+       "count": 6,
+       "shuffled": 121.0
+      },
+      {
+       "pair": "l k",
+       "count": 116,
+       "shuffled": 10.3
+      },
+      {
+       "pair": "y q",
+       "count": 28,
+       "shuffled": 95.5
+      },
+      {
+       "pair": "s a",
+       "count": 61,
+       "shuffled": 4.8
+      },
+      {
+       "pair": "y c",
+       "count": 23,
+       "shuffled": 73.8
+      },
+      {
+       "pair": "l s",
+       "count": 74,
+       "shuffled": 24.6
+      },
+      {
+       "pair": "o l",
+       "count": 52,
+       "shuffled": 4.8
+      }
+     ]
+    },
+    "gap": {
+     "value": 0.020124535482614947,
+     "low": -0.2400447891371665,
+     "high": 0.09246135721978148,
+     "bootstrap_mean": -0.030202619783155648,
+     "draws_used": 2000,
+     "junctions": 195,
+     "dropped_unreadable": 1,
+     "sheets": 10,
+     "plain_information": 0.3651668222543217,
+     "first_glyph_entropy": 2.6840827899588966,
+     "largest_pairs": [
+      {
+       "pair": "y y",
+       "count": 24,
+       "shuffled": 7.6
+      },
+      {
+       "pair": "y d",
+       "count": 22,
+       "shuffled": 10.8
+      },
+      {
+       "pair": "y o",
+       "count": 27,
+       "shuffled": 20.0
+      },
+      {
+       "pair": "l o",
+       "count": 11,
+       "shuffled": 4.2
+      },
+      {
+       "pair": "y c",
+       "count": 8,
+       "shuffled": 14.5
+      },
+      {
+       "pair": "y q",
+       "count": 10,
+       "shuffled": 14.9
+      },
+      {
+       "pair": "y a",
+       "count": 2,
+       "shuffled": 5.8
+      },
+      {
+       "pair": "l y",
+       "count": 5,
+       "shuffled": 1.2
+      }
+     ]
+    },
+    "line_end": {
+     "value": -0.007946021066364037,
+     "low": -0.030248817219195076,
+     "high": 0.014308703996242194,
+     "bootstrap_mean": -0.008213904973890088,
+     "draws_used": 2000,
+     "junctions": 1635,
+     "dropped_unreadable": 11,
+     "sheets": 16,
+     "plain_information": 0.05709916625099763,
+     "first_glyph_entropy": 2.949801005492858,
+     "largest_pairs": [
+      {
+       "pair": "y c",
+       "count": 22,
+       "shuffled": 127.0
+      },
+      {
+       "pair": "y o",
+       "count": 78,
+       "shuffled": 168.7
+      },
+      {
+       "pair": "m s",
+       "count": 83,
+       "shuffled": 4.2
+      },
+      {
+       "pair": "y d",
+       "count": 130,
+       "shuffled": 56.5
+      },
+      {
+       "pair": "y y",
+       "count": 107,
+       "shuffled": 36.4
+      },
+      {
+       "pair": "m d",
+       "count": 62,
+       "shuffled": 2.9
+      },
+      {
+       "pair": "m y",
+       "count": 60,
+       "shuffled": 2.4
+      },
+      {
+       "pair": "n o",
+       "count": 20,
+       "shuffled": 64.3
+      }
+     ]
+    }
+   },
+   "certain_minus": {
+    "uncertain": {
+     "value": -0.3880574829513721,
+     "low": -0.460884161522292,
+     "high": -0.3243841146506072,
+     "bootstrap_mean": -0.39368275268670844,
+     "draws_used": 2000
+    },
+    "gap": {
+     "value": 0.18501557324505571,
+     "low": 0.10482387748211071,
+     "high": 0.4565806655954691,
+     "bootstrap_mean": 0.23460033728902482,
+     "draws_used": 2000
+    },
+    "line_end": {
+     "value": 0.21308612979403468,
+     "low": 0.18244295548960898,
+     "high": 0.24681024507584223,
+     "bootstrap_mean": 0.2126116224797593,
+     "draws_used": 2000
+    }
+   },
+   "matched": {
+    "uncertain": {
+     "of": 1351,
+     "matched": 1318,
+     "sheets": 16,
+     "this_kind": {
+      "value": 0.5583110545554415,
+      "low": 0.49109871420762574,
+      "high": 0.5992908094112716,
+      "bootstrap_mean": 0.5516938452844252,
+      "draws_used": 2000
+     },
+     "certain": {
+      "value": 0.221859739109641,
+      "low": 0.19115246426934007,
+      "high": 0.23970731967732165,
+      "bootstrap_mean": 0.2158283819498486,
+      "draws_used": 2000
+     },
+     "certain_minus_this_kind": {
+      "value": -0.33645131544580054,
+      "low": -0.38425679981601896,
+      "high": -0.2771191020146566,
+      "bootstrap_mean": -0.3358654633345767,
+      "draws_used": 2000
+     }
+    },
+    "gap": {
+     "of": 195,
+     "matched": 193,
+     "sheets": 10,
+     "this_kind": {
+      "value": 0.06719505565744838,
+      "low": -0.030444380926929422,
+      "high": 0.13299807386657664,
+      "bootstrap_mean": 0.057985985156586664,
+      "draws_used": 2000
+     },
+     "certain": {
+      "value": 0.07722628538348097,
+      "low": 0.02996966441462114,
+      "high": 0.11809309255812993,
+      "bootstrap_mean": 0.06930452296260939,
+      "draws_used": 2000
+     },
+     "certain_minus_this_kind": {
+      "value": 0.010031229726032598,
+      "low": -0.08432809726878986,
+      "high": 0.10391504679731929,
+      "bootstrap_mean": 0.011318537806022726,
+      "draws_used": 2000
+     }
+    },
+    "line_end": {
+     "of": 1635,
+     "matched": 1358,
+     "sheets": 16,
+     "this_kind": {
+      "value": 0.002164431657268713,
+      "low": -0.010920753484030295,
+      "high": 0.024020642438526696,
+      "bootstrap_mean": 0.004606682809284367,
+      "draws_used": 2000
+     },
+     "certain": {
+      "value": 0.19456636090627016,
+      "low": 0.1627512265151036,
+      "high": 0.2256643435409073,
+      "bootstrap_mean": 0.19143321249950404,
+      "draws_used": 2000
+     },
+     "certain_minus_this_kind": {
+      "value": 0.19240192924900146,
+      "low": 0.15276995635432997,
+      "high": 0.22613897365565577,
+      "bootstrap_mean": 0.18682652969021968,
+      "draws_used": 2000
+     }
+    }
+   },
+   "matched_by_main_label_of_the_sheet": {
+    "uncertain": {
+     "of": 1351,
+     "matched": 1322,
+     "sheets": 16,
+     "this_kind": {
+      "value": 0.557907102272803,
+      "low": 0.49181094060281594,
+      "high": 0.600441885410998,
+      "bootstrap_mean": 0.5516344628473137,
+      "draws_used": 2000
+     },
+     "certain": {
+      "value": 0.22143577438322865,
+      "low": 0.1929965087150546,
+      "high": 0.23918711252837588,
+      "bootstrap_mean": 0.21585991351313857,
+      "draws_used": 2000
+     },
+     "certain_minus_this_kind": {
+      "value": -0.3364713278895744,
+      "low": -0.38412707986329936,
+      "high": -0.2785721184301098,
+      "bootstrap_mean": -0.33577454933417505,
+      "draws_used": 2000
+     }
+    },
+    "gap": {
+     "of": 195,
+     "matched": 194,
+     "sheets": 10,
+     "this_kind": {
+      "value": 0.06422723794364238,
+      "low": -0.03755975962496815,
+      "high": 0.1312941577493831,
+      "bootstrap_mean": 0.05366657086133833,
+      "draws_used": 2000
+     },
+     "certain": {
+      "value": 0.06894818238401257,
+      "low": 0.03519727477169489,
+      "high": 0.08969492696535888,
+      "bootstrap_mean": 0.05995780944414817,
+      "draws_used": 2000
+     },
+     "certain_minus_this_kind": {
+      "value": 0.0047209444403701895,
+      "low": -0.08253995790768434,
+      "high": 0.0959746834300727,
+      "bootstrap_mean": 0.0062912385828098405,
+      "draws_used": 2000
+     }
+    },
+    "line_end": {
+     "of": 1635,
+     "matched": 1359,
+     "sheets": 16,
+     "this_kind": {
+      "value": 0.0011557826835906157,
+      "low": -0.011392413777194793,
+      "high": 0.02238826322444817,
+      "bootstrap_mean": 0.003409424103208203,
+      "draws_used": 2000
+     },
+     "certain": {
+      "value": 0.19550307628007565,
+      "low": 0.16736243903091155,
+      "high": 0.22236466722747553,
+      "bootstrap_mean": 0.192640898149379,
+      "draws_used": 2000
+     },
+     "certain_minus_this_kind": {
+      "value": 0.19434729359648503,
+      "low": 0.15839817080114266,
+      "high": 0.2225570469538553,
+      "bootstrap_mean": 0.1892314740461708,
+      "draws_used": 2000
+     }
+    }
+   },
+   "like_inside_a_word": {
+    "certain": {
+     "junctions": 15675,
+     "pairs_nearer_inside": 2447,
+     "share_like_inside": {
+      "value": 0.0,
+      "low": 0.0,
+      "high": 0.03,
+      "bootstrap_mean": 0.005584999999999999,
+      "draws_used": 2000
+     },
+     "bits_for_inside_over_space": {
+      "value": -1.800605530271419,
+      "low": -1.9819663511032848,
+      "high": -1.5898297045581724,
+      "bootstrap_mean": -1.794085584423036,
+      "draws_used": 2000
+     }
+    },
+    "uncertain": {
+     "junctions": 1351,
+     "pairs_nearer_inside": 631,
+     "share_like_inside": {
+      "value": 0.5700000000000001,
+      "low": 0.47000000000000003,
+      "high": 0.66,
+      "bootstrap_mean": 0.573795,
+      "draws_used": 2000
+     },
+     "bits_for_inside_over_space": {
+      "value": 0.09619822559054979,
+      "low": -0.11106436196318471,
+      "high": 0.2735322503531928,
+      "bootstrap_mean": 0.09623012965903782,
+      "draws_used": 2000
+     }
+    },
+    "gap": {
+     "junctions": 195,
+     "pairs_nearer_inside": 21,
+     "share_like_inside": {
+      "value": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "bootstrap_mean": 0.0,
+      "draws_used": 2000
+     },
+     "bits_for_inside_over_space": {
+      "value": -1.7888528003998923,
+      "low": -1.9047905621471737,
+      "high": -1.625105170537389,
+      "bootstrap_mean": -1.7817851447294435,
+      "draws_used": 2000
+     }
+    },
+    "line_end": {
+     "junctions": 1635,
+     "pairs_nearer_inside": 481,
+     "share_like_inside": {
+      "value": 0.17,
+      "low": 0.11,
+      "high": 0.25,
+      "bootstrap_mean": 0.175445,
+      "draws_used": 2000
+     },
+     "bits_for_inside_over_space": {
+      "value": -1.0905840775003357,
+      "low": -1.4049818241535437,
+      "high": -0.7359710025037755,
+      "bootstrap_mean": -1.0824058311427767,
+      "draws_used": 2000
+     }
+    },
+    "inside": {
+     "junctions": 78604,
+     "pairs_nearer_inside": 66789,
+     "share_like_inside": {
+      "value": 1.0,
+      "low": 1.0,
+      "high": 1.0,
+      "bootstrap_mean": 1.0,
+      "draws_used": 2000
+     },
+     "bits_for_inside_over_space": {
+      "value": 2.602315851613751,
+      "low": 2.5148689924294456,
+      "high": 2.6839836597748508,
+      "bootstrap_mean": 2.6000662978451374,
+      "draws_used": 2000
+     }
+    }
+   }
+  },
+  "hand 1": {
+   "lines": 1104,
+   "sheets": 20,
+   "link": {
+    "certain": {
+     "value": 0.08756067354280456,
+     "low": 0.07062978221881044,
+     "high": 0.10119524713686767,
+     "bootstrap_mean": 0.0860727344702122,
+     "draws_used": 2000,
+     "junctions": 5846,
+     "dropped_unreadable": 22,
+     "sheets": 20,
+     "plain_information": 0.1220522965856884,
+     "first_glyph_entropy": 2.8647467599741407,
+     "largest_pairs": [
+      {
+       "pair": "r c",
+       "count": 405,
+       "shuffled": 256.5
+      },
+      {
+       "pair": "y q",
+       "count": 312,
+       "shuffled": 200.8
+      },
+      {
+       "pair": "n c",
+       "count": 316,
+       "shuffled": 238.6
+      },
+      {
+       "pair": "l d",
+       "count": 251,
+       "shuffled": 174.8
+      },
+      {
+       "pair": "l c",
+       "count": 348,
+       "shuffled": 271.8
+      },
+      {
+       "pair": "y y",
+       "count": 66,
+       "shuffled": 130.0
+      },
+      {
+       "pair": "r o",
+       "count": 231,
+       "shuffled": 168.9
+      },
+      {
+       "pair": "y k",
+       "count": 147,
+       "shuffled": 95.6
+      }
+     ]
+    },
+    "uncertain": {
+     "value": 0.4951717774687171,
+     "low": 0.39340382464279927,
+     "high": 0.5869533486990913,
+     "bootstrap_mean": 0.49223642940615336,
+     "draws_used": 2000,
+     "junctions": 552,
+     "dropped_unreadable": 0,
+     "sheets": 20,
+     "plain_information": 0.680736145356738,
+     "first_glyph_entropy": 3.3452012595111915,
+     "largest_pairs": [
+      {
+       "pair": "l d",
+       "count": 45,
+       "shuffled": 15.3
+      },
+      {
+       "pair": "y o",
+       "count": 4,
+       "shuffled": 29.4
+      },
+      {
+       "pair": "y c",
+       "count": 15,
+       "shuffled": 40.2
+      },
+      {
+       "pair": "s a",
+       "count": 22,
+       "shuffled": 1.5
+      },
+      {
+       "pair": "o k",
+       "count": 22,
+       "shuffled": 3.1
+      },
+      {
+       "pair": "o r",
+       "count": 20,
+       "shuffled": 1.4
+      },
+      {
+       "pair": "y k",
+       "count": 29,
+       "shuffled": 11.8
+      },
+      {
+       "pair": "o l",
+       "count": 18,
+       "shuffled": 1.2
+      }
+     ]
+    },
+    "gap": {
+     "value": -0.05370313020069145,
+     "low": -0.16293931879477647,
+     "high": 0.025330069643160757,
+     "bootstrap_mean": -0.07473723383566996,
+     "draws_used": 2000,
+     "junctions": 411,
+     "dropped_unreadable": 2,
+     "sheets": 20,
+     "plain_information": 0.1701116026997226,
+     "first_glyph_entropy": 2.5736541061627696,
+     "largest_pairs": [
+      {
+       "pair": "y o",
+       "count": 36,
+       "shuffled": 20.0
+      },
+      {
+       "pair": "y s",
+       "count": 35,
+       "shuffled": 21.3
+      },
+      {
+       "pair": "y d",
+       "count": 37,
+       "shuffled": 24.3
+      },
+      {
+       "pair": "l c",
+       "count": 5,
+       "shuffled": 17.3
+      },
+      {
+       "pair": "y y",
+       "count": 19,
+       "shuffled": 8.2
+      },
+      {
+       "pair": "r c",
+       "count": 8,
+       "shuffled": 18.0
+      },
+      {
+       "pair": "y q",
+       "count": 4,
+       "shuffled": 12.4
+      },
+      {
+       "pair": "y c",
+       "count": 44,
+       "shuffled": 35.8
+      }
+     ]
+    },
+    "line_end": {
+     "value": -0.029636120212190045,
+     "low": -0.06750126483950022,
+     "high": 0.0028815459512966613,
+     "bootstrap_mean": -0.03394488163285398,
+     "draws_used": 2000,
+     "junctions": 918,
+     "dropped_unreadable": 8,
+     "sheets": 20,
+     "plain_information": 0.0860938461004904,
+     "first_glyph_entropy": 2.8404592523838623,
+     "largest_pairs": [
+      {
+       "pair": "y c",
+       "count": 23,
+       "shuffled": 80.6
+      },
+      {
+       "pair": "r c",
+       "count": 4,
+       "shuffled": 41.6
+      },
+      {
+       "pair": "l c",
+       "count": 3,
+       "shuffled": 40.4
+      },
+      {
+       "pair": "y y",
+       "count": 55,
+       "shuffled": 23.3
+      },
+      {
+       "pair": "n c",
+       "count": 7,
+       "shuffled": 37.9
+      },
+      {
+       "pair": "n q",
+       "count": 38,
+       "shuffled": 13.5
+      },
+      {
+       "pair": "m o",
+       "count": 29,
+       "shuffled": 5.3
+      },
+      {
+       "pair": "y q",
+       "count": 49,
+       "shuffled": 28.6
+      }
+     ]
+    }
+   },
+   "certain_minus": {
+    "uncertain": {
+     "value": -0.40761110392591254,
+     "low": -0.5019794038563167,
+     "high": -0.3043830674589139,
+     "bootstrap_mean": -0.4061636949359412,
+     "draws_used": 2000
+    },
+    "gap": {
+     "value": 0.141263803743496,
+     "low": 0.054963185056260855,
+     "high": 0.25224245423762753,
+     "bootstrap_mean": 0.16080996830588215,
+     "draws_used": 2000
+    },
+    "line_end": {
+     "value": 0.1171967937549946,
+     "low": 0.07356150623639411,
+     "high": 0.16173758605873856,
+     "bootstrap_mean": 0.12001761610306616,
+     "draws_used": 2000
+    }
+   }
+  },
+  "hand 2": {
+   "lines": 1097,
+   "sheets": 10,
+   "link": {
+    "certain": {
+     "value": 0.21541559858005102,
+     "low": 0.1748811383480832,
+     "high": 0.2579592856115438,
+     "bootstrap_mean": 0.21366672839793174,
+     "draws_used": 2000,
+     "junctions": 7868,
+     "dropped_unreadable": 12,
+     "sheets": 10,
+     "plain_information": 0.2457426513064854,
+     "first_glyph_entropy": 2.9988732729907435,
+     "largest_pairs": [
+      {
+       "pair": "y q",
+       "count": 1402,
+       "shuffled": 848.8
+      },
+      {
+       "pair": "y s",
+       "count": 351,
+       "shuffled": 536.8
+      },
+      {
+       "pair": "n o",
+       "count": 464,
+       "shuffled": 281.7
+      },
+      {
+       "pair": "n c",
+       "count": 339,
+       "shuffled": 182.6
+      },
+      {
+       "pair": "n q",
+       "count": 76,
+       "shuffled": 211.1
+      },
+      {
+       "pair": "l q",
+       "count": 102,
+       "shuffled": 237.0
+      },
+      {
+       "pair": "y a",
+       "count": 27,
+       "shuffled": 145.7
+      },
+      {
+       "pair": "r q",
+       "count": 57,
+       "shuffled": 169.6
+      }
+     ]
+    },
+    "uncertain": {
+     "value": 0.6128461488933926,
+     "low": 0.5479429189558773,
+     "high": 0.7184679525818524,
+     "bootstrap_mean": 0.6207155297897635,
+     "draws_used": 2000,
+     "junctions": 656,
+     "dropped_unreadable": 1,
+     "sheets": 10,
+     "plain_information": 0.7520343130854849,
+     "first_glyph_entropy": 3.3324644780285264,
+     "largest_pairs": [
+      {
+       "pair": "r a",
+       "count": 72,
+       "shuffled": 9.3
+      },
+      {
+       "pair": "y o",
+       "count": 4,
+       "shuffled": 61.8
+      },
+      {
+       "pair": "l k",
+       "count": 45,
+       "shuffled": 3.9
+      },
+      {
+       "pair": "y q",
+       "count": 14,
+       "shuffled": 54.3
+      },
+      {
+       "pair": "l s",
+       "count": 52,
+       "shuffled": 14.6
+      },
+      {
+       "pair": "s a",
+       "count": 40,
+       "shuffled": 2.7
+      },
+      {
+       "pair": "y c",
+       "count": 8,
+       "shuffled": 36.3
+      },
+      {
+       "pair": "l c",
+       "count": 42,
+       "shuffled": 14.8
+      }
+     ]
+    },
+    "gap": {
+     "value": 0.043646223559424546,
+     "low": -0.2334988668838953,
+     "high": 0.08658288180856635,
+     "bootstrap_mean": -0.010853735945786699,
+     "draws_used": 2000,
+     "junctions": 164,
+     "dropped_unreadable": 1,
+     "sheets": 9,
+     "plain_information": 0.43727789636735626,
+     "first_glyph_entropy": 2.7123782808693533,
+     "largest_pairs": [
+      {
+       "pair": "y y",
+       "count": 16,
+       "shuffled": 4.7
+      },
+      {
+       "pair": "y d",
+       "count": 18,
+       "shuffled": 10.1
+      },
+      {
+       "pair": "l o",
+       "count": 9,
+       "shuffled": 3.0
+      },
+      {
+       "pair": "y o",
+       "count": 22,
+       "shuffled": 16.2
+      },
+      {
+       "pair": "y c",
+       "count": 6,
+       "shuffled": 11.6
+      },
+      {
+       "pair": "y q",
+       "count": 8,
+       "shuffled": 12.6
+      },
+      {
+       "pair": "y s",
+       "count": 14,
+       "shuffled": 10.2
+      },
+      {
+       "pair": "d s",
+       "count": 4,
+       "shuffled": 0.3
+      }
+     ]
+    },
+    "line_end": {
+     "value": -0.006197145055769307,
+     "low": -0.03274139468182274,
+     "high": 0.03553594238282879,
+     "bootstrap_mean": -8.881811749129023e-05,
+     "draws_used": 2000,
+     "junctions": 929,
+     "dropped_unreadable": 7,
+     "sheets": 10,
+     "plain_information": 0.09276075133943723,
+     "first_glyph_entropy": 2.975579926243675,
+     "largest_pairs": [
+      {
+       "pair": "y c",
+       "count": 8,
+       "shuffled": 67.3
+      },
+      {
+       "pair": "y o",
+       "count": 40,
+       "shuffled": 97.0
+      },
+      {
+       "pair": "y y",
+       "count": 57,
+       "shuffled": 22.1
+      },
+      {
+       "pair": "y d",
+       "count": 74,
+       "shuffled": 40.4
+      },
+      {
+       "pair": "m s",
+       "count": 32,
+       "shuffled": 2.4
+      },
+      {
+       "pair": "y t",
+       "count": 40,
+       "shuffled": 11.7
+      },
+      {
+       "pair": "m y",
+       "count": 25,
+       "shuffled": 1.4
+      },
+      {
+       "pair": "m d",
+       "count": 25,
+       "shuffled": 1.8
+      }
+     ]
+    }
+   },
+   "certain_minus": {
+    "uncertain": {
+     "value": -0.3974305503133416,
+     "low": -0.5200349975438219,
+     "high": -0.32040106520875766,
+     "bootstrap_mean": -0.40704880139183175,
+     "draws_used": 2000
+    },
+    "gap": {
+     "value": 0.17176937502062647,
+     "low": 0.11308317869273456,
+     "high": 0.4686423347882465,
+     "bootstrap_mean": 0.22452046434371845,
+     "draws_used": 2000
+    },
+    "line_end": {
+     "value": 0.22161274363582034,
+     "low": 0.16619829103817796,
+     "high": 0.2700177569991697,
+     "bootstrap_mean": 0.21375554651542303,
+     "draws_used": 2000
+    }
+   }
+  },
+  "hand 3": {
+   "lines": 991,
+   "sheets": 6,
+   "link": {
+    "certain": {
+     "value": 0.1930108106595341,
+     "low": 0.15565385431758097,
+     "high": 0.21353665965107474,
+     "bootstrap_mean": 0.1893798734521936,
+     "draws_used": 2000,
+     "junctions": 8136,
+     "dropped_unreadable": 27,
+     "sheets": 6,
+     "plain_information": 0.2178117374966476,
+     "first_glyph_entropy": 2.9975576210283132,
+     "largest_pairs": [
+      {
+       "pair": "y q",
+       "count": 1103,
+       "shuffled": 615.4
+      },
+      {
+       "pair": "n c",
+       "count": 506,
+       "shuffled": 284.7
+      },
+      {
+       "pair": "n o",
+       "count": 598,
+       "shuffled": 392.3
+      },
+      {
+       "pair": "y a",
+       "count": 52,
+       "shuffled": 241.6
+      },
+      {
+       "pair": "r a",
+       "count": 300,
+       "shuffled": 132.2
+      },
+      {
+       "pair": "y l",
+       "count": 359,
+       "shuffled": 242.5
+      },
+      {
+       "pair": "y s",
+       "count": 228,
+       "shuffled": 335.1
+      },
+      {
+       "pair": "n q",
+       "count": 132,
+       "shuffled": 235.4
+      }
+     ]
+    },
+    "uncertain": {
+     "value": 0.5623196460445827,
+     "low": 0.41995248183963424,
+     "high": 0.6458445441527444,
+     "bootstrap_mean": 0.5510639389018275,
+     "draws_used": 2000,
+     "junctions": 734,
+     "dropped_unreadable": 1,
+     "sheets": 6,
+     "plain_information": 0.6925377407370924,
+     "first_glyph_entropy": 3.1594371412835898,
+     "largest_pairs": [
+      {
+       "pair": "r a",
+       "count": 119,
+       "shuffled": 16.1
+      },
+      {
+       "pair": "l k",
+       "count": 71,
+       "shuffled": 7.1
+      },
+      {
+       "pair": "y o",
+       "count": 3,
+       "shuffled": 60.9
+      },
+      {
+       "pair": "o l",
+       "count": 39,
+       "shuffled": 3.7
+      },
+      {
+       "pair": "y q",
+       "count": 14,
+       "shuffled": 42.1
+      },
+      {
+       "pair": "y a",
+       "count": 2,
+       "shuffled": 27.0
+      },
+      {
+       "pair": "y c",
+       "count": 15,
+       "shuffled": 38.2
+      },
+      {
+       "pair": "n o",
+       "count": 7,
+       "shuffled": 30.2
+      }
+     ]
+    },
+    "gap": {
+     "junctions": 6,
+     "dropped_unreadable": 0,
+     "sheets": 1,
+     "status": "no support"
+    },
+    "line_end": {
+     "value": -0.0173723184165155,
+     "low": -0.06496584863873421,
+     "high": 0.0038439522996271402,
+     "bootstrap_mean": -0.02551182595155223,
+     "draws_used": 2000,
+     "junctions": 744,
+     "dropped_unreadable": 5,
+     "sheets": 6,
+     "plain_information": 0.0901974730559843,
+     "first_glyph_entropy": 2.8053333513814955,
+     "largest_pairs": [
+      {
+       "pair": "m s",
+       "count": 55,
+       "shuffled": 2.5
+      },
+      {
+       "pair": "y c",
+       "count": 12,
+       "shuffled": 60.0
+      },
+      {
+       "pair": "y d",
+       "count": 58,
+       "shuffled": 17.0
+      },
+      {
+       "pair": "y y",
+       "count": 53,
+       "shuffled": 13.4
+      },
+      {
+       "pair": "m y",
+       "count": 40,
+       "shuffled": 1.2
+      },
+      {
+       "pair": "m d",
+       "count": 40,
+       "shuffled": 1.5
+      },
+      {
+       "pair": "y o",
+       "count": 41,
+       "shuffled": 71.6
+      },
+      {
+       "pair": "y a",
+       "count": 0,
+       "shuffled": 25.1
+      }
+     ]
+    }
+   },
+   "certain_minus": {
+    "uncertain": {
+     "value": -0.36930883538504866,
+     "low": -0.4453800107726482,
+     "high": -0.2467641225669526,
+     "bootstrap_mean": -0.3616840654496338,
+     "draws_used": 2000
+    },
+    "gap": {
+     "status": "no support"
+    },
+    "line_end": {
+     "value": 0.2103831290760496,
+     "low": 0.1638781790379583,
+     "high": 0.2693366175198692,
+     "bootstrap_mean": 0.21489169940374578,
+     "draws_used": 2000
+    }
+   }
+  },
+  "hand 4": {
+   "lines": 100,
+   "sheets": 3,
+   "link": {
+    "certain": {
+     "value": 0.07852297153436744,
+     "junctions": 420,
+     "dropped_unreadable": 0,
+     "sheets": 3,
+     "plain_information": 0.2969581271494365,
+     "first_glyph_entropy": 2.989868278528668,
+     "largest_pairs": [
+      {
+       "pair": "r c",
+       "count": 18,
+       "shuffled": 9.5
+      },
+      {
+       "pair": "y a",
+       "count": 1,
+       "shuffled": 9.0
+      },
+      {
+       "pair": "y q",
+       "count": 21,
+       "shuffled": 13.3
+      },
+      {
+       "pair": "r a",
+       "count": 16,
+       "shuffled": 8.6
+      },
+      {
+       "pair": "s o",
+       "count": 11,
+       "shuffled": 6.8
+      },
+      {
+       "pair": "n o",
+       "count": 19,
+       "shuffled": 14.9
+      },
+      {
+       "pair": "l o",
+       "count": 10,
+       "shuffled": 13.6
+      },
+      {
+       "pair": "r o",
+       "count": 17,
+       "shuffled": 13.8
+      }
+     ],
+     "status": "too few sheets"
+    },
+    "uncertain": {
+     "junctions": 20,
+     "dropped_unreadable": 0,
+     "sheets": 3,
+     "status": "no support"
+    },
+    "gap": {
+     "junctions": 4,
+     "dropped_unreadable": 0,
+     "sheets": 1,
+     "status": "no support"
+    },
+    "line_end": {
+     "junctions": 69,
+     "dropped_unreadable": 0,
+     "sheets": 3,
+     "status": "no support"
+    }
+   },
+   "certain_minus": {
+    "uncertain": {
+     "status": "no support"
+    },
+    "gap": {
+     "status": "no support"
+    },
+    "line_end": {
+     "status": "no support"
+    }
+   }
+  },
+  "hand 5": {
+   "lines": 38,
+   "sheets": 1,
+   "link": {
+    "certain": {
+     "value": 0.08021601358298758,
+     "junctions": 287,
+     "dropped_unreadable": 0,
+     "sheets": 1,
+     "plain_information": 0.3719230744947141,
+     "first_glyph_entropy": 3.0834098869586466,
+     "largest_pairs": [
+      {
+       "pair": "y q",
+       "count": 29,
+       "shuffled": 19.8
+      },
+      {
+       "pair": "y c",
+       "count": 34,
+       "shuffled": 26.8
+      },
+      {
+       "pair": "y y",
+       "count": 16,
+       "shuffled": 22.5
+      },
+      {
+       "pair": "y a",
+       "count": 2,
+       "shuffled": 8.2
+      },
+      {
+       "pair": "n o",
+       "count": 14,
+       "shuffled": 7.9
+      },
+      {
+       "pair": "l c",
+       "count": 10,
+       "shuffled": 5.9
+      },
+      {
+       "pair": "y k",
+       "count": 9,
+       "shuffled": 6.0
+      },
+      {
+       "pair": "y p",
+       "count": 1,
+       "shuffled": 3.8
+      }
+     ],
+     "status": "too few sheets"
+    },
+    "uncertain": {
+     "junctions": 23,
+     "dropped_unreadable": 0,
+     "sheets": 1,
+     "status": "no support"
+    },
+    "gap": {
+     "junctions": 31,
+     "dropped_unreadable": 0,
+     "sheets": 1,
+     "status": "no support"
+    },
+    "line_end": {
+     "junctions": 32,
+     "dropped_unreadable": 0,
+     "sheets": 1,
+     "status": "no support"
+    }
+   },
+   "certain_minus": {
+    "uncertain": {
+     "status": "no support"
+    },
+    "gap": {
+     "status": "no support"
+    },
+    "line_end": {
+     "status": "no support"
+    }
+   }
+  }
+ },
+ "certain_minus_if_the_rule_were_equal": {
+  "all": {
+   "uncertain": {
+    "mean": 3.143506817047226e-05,
+    "low": -0.03182904681085325,
+    "high": 0.02906782010670315,
+    "copies": 100
+   },
+   "gap": {
+    "mean": 0.006215714799382885,
+    "low": -0.051620060127088314,
+    "high": 0.05637485468970006,
+    "copies": 100
+   },
+   "line_end": {
+    "mean": 0.00045804628797570165,
+    "low": -0.028118157340832367,
+    "high": 0.029137487622260445,
+    "copies": 100
+   }
+  },
+  "Currier A": {
+   "uncertain": {
+    "mean": 0.0014156850269588183,
+    "low": -0.04827205098349724,
+    "high": 0.048599103701908654,
+    "copies": 100
+   },
+   "gap": {
+    "mean": -0.006163693951344062,
+    "low": -0.07169795967413452,
+    "high": 0.046404244031239876,
+    "copies": 100
+   },
+   "line_end": {
+    "mean": -0.001558462880859749,
+    "low": -0.043052276910624514,
+    "high": 0.035340496922482756,
+    "copies": 100
+   }
+  },
+  "Currier B": {
+   "uncertain": {
+    "mean": -0.0015800948089262027,
+    "low": -0.05456682226327008,
+    "high": 0.04179482582639887,
+    "copies": 100
+   },
+   "gap": {
+    "mean": 0.0010825594614454154,
+    "low": -0.12139474844498252,
+    "high": 0.11409453687899071,
+    "copies": 100
+   },
+   "line_end": {
+    "mean": -0.0004940737923721644,
+    "low": -0.04514866540535751,
+    "high": 0.04026737494128833,
+    "copies": 100
+   }
+  }
+ },
+ "edge_link_inside_line": {
+  "plain EVA": {
+   "all": {
+    "value": 0.18805877052326647,
+    "low": 0.1577860532813806,
+    "high": 0.21354187437534072,
+    "bootstrap_mean": 0.18702588414827506,
+    "draws_used": 2000,
+    "junctions": 25158,
+    "dropped_unreadable": 66,
+    "sheets": 39,
+    "plain_information": 0.2036707334270954,
+    "first_glyph_entropy": 3.1193062696617604,
+    "largest_pairs": [
+     {
+      "pair": "y q",
+      "count": 2911,
+      "shuffled": 1838.0
+     },
+     {
+      "pair": "r a",
+      "count": 765,
+      "shuffled": 285.8
+     },
+     {
+      "pair": "n c",
+      "count": 1195,
+      "shuffled": 789.3
+     },
+     {
+      "pair": "y a",
+      "count": 93,
+      "shuffled": 484.7
+     },
+     {
+      "pair": "y s",
+      "count": 936,
+      "shuffled": 1308.3
+     },
+     {
+      "pair": "n o",
+      "count": 1286,
+      "shuffled": 923.4
+     },
+     {
+      "pair": "n q",
+      "count": 297,
+      "shuffled": 590.4
+     },
+     {
+      "pair": "r q",
+      "count": 195,
+      "shuffled": 470.8
+     }
+    ]
+   },
+   "Currier A": {
+    "value": 0.11975247570305092,
+    "low": 0.10078166662167494,
+    "high": 0.1390888248324533,
+    "bootstrap_mean": 0.11974674406002311,
+    "draws_used": 2000,
+    "junctions": 7482,
+    "dropped_unreadable": 24,
+    "sheets": 21,
+    "plain_information": 0.1497320590650721,
+    "first_glyph_entropy": 2.977277947988141,
+    "largest_pairs": [
+     {
+      "pair": "r c",
+      "count": 468,
+      "shuffled": 322.6
+     },
+     {
+      "pair": "l d",
+      "count": 323,
+      "shuffled": 214.5
+     },
+     {
+      "pair": "y q",
+      "count": 360,
+      "shuffled": 256.5
+     },
+     {
+      "pair": "l c",
+      "count": 410,
+      "shuffled": 332.0
+     },
+     {
+      "pair": "y y",
+      "count": 99,
+      "shuffled": 170.3
+     },
+     {
+      "pair": "n c",
+      "count": 345,
+      "shuffled": 280.8
+     },
+     {
+      "pair": "y k",
+      "count": 183,
+      "shuffled": 118.9
+     },
+     {
+      "pair": "r d",
+      "count": 119,
+      "shuffled": 179.0
+     }
+    ]
+   },
+   "Currier B": {
+    "value": 0.24256040401458007,
+    "low": 0.21888551143094714,
+    "high": 0.2687973718625286,
+    "bootstrap_mean": 0.24268296921680338,
+    "draws_used": 2000,
+    "junctions": 17221,
+    "dropped_unreadable": 42,
+    "sheets": 16,
+    "plain_information": 0.2609809617936684,
+    "first_glyph_entropy": 3.092147690751707,
+    "largest_pairs": [
+     {
+      "pair": "y q",
+      "count": 2531,
+      "shuffled": 1563.9
+     },
+     {
+      "pair": "r a",
+      "count": 649,
+      "shuffled": 227.8
+     },
+     {
+      "pair": "n o",
+      "count": 1069,
+      "shuffled": 723.5
+     },
+     {
+      "pair": "y a",
+      "count": 81,
+      "shuffled": 426.2
+     },
+     {
+      "pair": "n c",
+      "count": 842,
+      "shuffled": 501.9
+     },
+     {
+      "pair": "y s",
+      "count": 605,
+      "shuffled": 939.9
+     },
+     {
+      "pair": "n q",
+      "count": 199,
+      "shuffled": 474.1
+     },
+     {
+      "pair": "l q",
+      "count": 212,
+      "shuffled": 437.9
+     }
+    ]
+   },
+   "merged": {
+    "value": 0.15458515192570052,
+    "low": 0.12519662482256916,
+    "high": 0.17962093757618208,
+    "bootstrap_mean": 0.15320948438392704,
+    "draws_used": 2000,
+    "junctions": 23173,
+    "dropped_unreadable": 64,
+    "sheets": 39,
+    "plain_information": 0.17066135449224437,
+    "first_glyph_entropy": 3.0475011757426347,
+    "largest_pairs": [
+     {
+      "pair": "y q",
+      "count": 2881,
+      "shuffled": 1871.2
+     },
+     {
+      "pair": "n c",
+      "count": 1190,
+      "shuffled": 795.9
+     },
+     {
+      "pair": "y s",
+      "count": 903,
+      "shuffled": 1266.6
+     },
+     {
+      "pair": "r a",
+      "count": 552,
+      "shuffled": 209.1
+     },
+     {
+      "pair": "n o",
+      "count": 1271,
+      "shuffled": 938.1
+     },
+     {
+      "pair": "n q",
+      "count": 297,
+      "shuffled": 607.4
+     },
+     {
+      "pair": "y a",
+      "count": 88,
+      "shuffled": 360.6
+     },
+     {
+      "pair": "r q",
+      "count": 193,
+      "shuffled": 443.8
+     }
+    ]
+   }
+  },
+  "composite glyphs": {
+   "all": {
+    "value": 0.1976145522564974,
+    "low": 0.1673716107379539,
+    "high": 0.2229263923950767,
+    "bootstrap_mean": 0.19649726480078816,
+    "draws_used": 2000,
+    "junctions": 25158,
+    "dropped_unreadable": 66,
+    "sheets": 39,
+    "plain_information": 0.22066927278401902,
+    "first_glyph_entropy": 3.370543630984536,
+    "largest_pairs": [
+     {
+      "pair": "y q",
+      "count": 2911,
+      "shuffled": 1838.0
+     },
+     {
+      "pair": "r a",
+      "count": 765,
+      "shuffled": 285.8
+     },
+     {
+      "pair": "y a",
+      "count": 93,
+      "shuffled": 484.7
+     },
+     {
+      "pair": "y S",
+      "count": 616,
+      "shuffled": 938.3
+     },
+     {
+      "pair": "r q",
+      "count": 195,
+      "shuffled": 470.8
+     },
+     {
+      "pair": "N o",
+      "count": 902,
+      "shuffled": 637.2
+     },
+     {
+      "pair": "l q",
+      "count": 327,
+      "shuffled": 583.0
+     },
+     {
+      "pair": "y C",
+      "count": 1256,
+      "shuffled": 1481.9
+     }
+    ]
+   },
+   "Currier A": {
+    "value": 0.13257135951118698,
+    "low": 0.11192117652369693,
+    "high": 0.14981505248956425,
+    "bootstrap_mean": 0.13148471626915892,
+    "draws_used": 2000,
+    "junctions": 7482,
+    "dropped_unreadable": 24,
+    "sheets": 21,
+    "plain_information": 0.17956207338632144,
+    "first_glyph_entropy": 3.4610380143486195,
+    "largest_pairs": [
+     {
+      "pair": "r C",
+      "count": 366,
+      "shuffled": 240.5
+     },
+     {
+      "pair": "l d",
+      "count": 323,
+      "shuffled": 214.5
+     },
+     {
+      "pair": "y q",
+      "count": 360,
+      "shuffled": 256.5
+     },
+     {
+      "pair": "l C",
+      "count": 326,
+      "shuffled": 243.7
+     },
+     {
+      "pair": "y y",
+      "count": 99,
+      "shuffled": 170.3
+     },
+     {
+      "pair": "y k",
+      "count": 183,
+      "shuffled": 118.9
+     },
+     {
+      "pair": "r S",
+      "count": 168,
+      "shuffled": 106.6
+     },
+     {
+      "pair": "r d",
+      "count": 119,
+      "shuffled": 179.0
+     }
+    ]
+   },
+   "Currier B": {
+    "value": 0.25200226979294377,
+    "low": 0.2279903229168426,
+    "high": 0.27612352172393906,
+    "bootstrap_mean": 0.251902302177354,
+    "draws_used": 2000,
+    "junctions": 17221,
+    "dropped_unreadable": 42,
+    "sheets": 16,
+    "plain_information": 0.27747786924392764,
+    "first_glyph_entropy": 3.211700847829623,
+    "largest_pairs": [
+     {
+      "pair": "y q",
+      "count": 2531,
+      "shuffled": 1563.9
+     },
+     {
+      "pair": "r a",
+      "count": 649,
+      "shuffled": 227.8
+     },
+     {
+      "pair": "y a",
+      "count": 81,
+      "shuffled": 426.2
+     },
+     {
+      "pair": "y S",
+      "count": 432,
+      "shuffled": 696.2
+     },
+     {
+      "pair": "N o",
+      "count": 719,
+      "shuffled": 473.2
+     },
+     {
+      "pair": "l q",
+      "count": 212,
+      "shuffled": 437.9
+     },
+     {
+      "pair": "r q",
+      "count": 125,
+      "shuffled": 348.7
+     },
+     {
+      "pair": "y l",
+      "count": 681,
+      "shuffled": 462.5
+     }
+    ]
+   },
+   "merged": {
+    "value": 0.16257076780295993,
+    "low": 0.13364267323930404,
+    "high": 0.18759175852678991,
+    "bootstrap_mean": 0.16117481417256385,
+    "draws_used": 2000,
+    "junctions": 23173,
+    "dropped_unreadable": 64,
+    "sheets": 39,
+    "plain_information": 0.18622091481911163,
+    "first_glyph_entropy": 3.3058389294019532,
+    "largest_pairs": [
+     {
+      "pair": "y q",
+      "count": 2881,
+      "shuffled": 1871.2
+     },
+     {
+      "pair": "r a",
+      "count": 552,
+      "shuffled": 209.1
+     },
+     {
+      "pair": "y S",
+      "count": 596,
+      "shuffled": 902.0
+     },
+     {
+      "pair": "y a",
+      "count": 88,
+      "shuffled": 360.6
+     },
+     {
+      "pair": "r q",
+      "count": 193,
+      "shuffled": 443.8
+     },
+     {
+      "pair": "N o",
+      "count": 890,
+      "shuffled": 645.7
+     },
+     {
+      "pair": "y C",
+      "count": 1219,
+      "shuffled": 1437.6
+     },
+     {
+      "pair": "l q",
+      "count": 323,
+      "shuffled": 535.1
+     }
+    ]
+   }
+  },
+  "published": {
+   "source": "Rozanova and Temerev, arXiv 2608.17096, section 3.2 and table 11",
+   "note": "a different sample (3,950 filtered paragraph lines) and, except in the last row, a different glyph set (ch, sh, cth, ckh, cph, cfh, iin, in, ee count as one glyph). Not a replication.",
+   "all": 0.197,
+   "weak spaces merged": 0.162,
+   "Currier A": 0.137,
+   "Currier B": 0.248,
+   "all, raw EVA": 0.188
+  }
+ },
+ "bits_per_symbol": {
+  "uncertain spaces kept": {
+   "beyond_the_grid": {
+    "inner_bits_per_symbol": {
+     "32 classes, strength 3": 2.092382684616432,
+     "64 classes, strength 3": 2.099197606668847,
+     "64 classes, strength 10": 2.0834246720130625
+    },
+    "chosen_setting_by_rounds": [
+     {
+      "rounds": 100,
+      "objective": -128868.5443227216,
+      "held_bits_per_symbol": 2.0735374806124325
+     },
+     {
+      "rounds": 200,
+      "objective": -127912.4297139478,
+      "held_bits_per_symbol": 2.0689353703579076
+     },
+     {
+      "rounds": 300,
+      "objective": -127671.1514442323,
+      "held_bits_per_symbol": 2.0663115107576506
+     }
+    ]
+   },
+   "line_starts": {
+    "order": 3,
+    "unit": "bits for each line",
+    "by_start": {
+     "continuation": {
+      "starts": 848,
+      "carry_minus_reset": {
+       "value": -0.026723866611630738,
+       "low": -0.04341907027544799,
+       "high": -0.005139375325610457,
+       "bootstrap_mean": -0.026539434251082832,
+       "draws_used": 2000
+      },
+      "blind_minus_reset": {
+       "value": 0.9083254891225983,
+       "low": 0.5827311217847284,
+       "high": 1.1347392793778885,
+       "bootstrap_mean": 0.8951398604639655,
+       "draws_used": 2000
+      }
+     },
+     "other start": {
+      "starts": 147,
+      "carry_minus_reset": {
+       "value": 0.18231714343479033,
+       "low": 0.06114535924724797,
+       "high": 0.2775865000929356,
+       "bootstrap_mean": 0.1741379222395438,
+       "draws_used": 2000
+      },
+      "blind_minus_reset": {
+       "value": 2.160023501519187,
+       "low": 1.1985547042231957,
+       "high": 2.5346846261559466,
+       "bootstrap_mean": 2.076674053339904,
+       "draws_used": 2000
+      }
+     },
+     "first of page": {
+      "starts": 46,
+      "carry_minus_reset": {
+       "value": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "bootstrap_mean": 0.0,
+       "draws_used": 2000
+      },
+      "blind_minus_reset": {
+       "value": 1.569560100645084,
+       "low": 0.8690723248711112,
+       "high": 2.168984432330232,
+       "bootstrap_mean": 1.583102174195179,
+       "draws_used": 2000
+      }
+     }
+    },
+    "blind_minus_reset_by_place": {
+     "1": {
+      "value": 0.5979816347759814,
+      "low": 0.38237569253694703,
+      "high": 0.8070793190934846,
+      "bootstrap_mean": 0.5889296961303723,
+      "draws_used": 2000
+     },
+     "2": {
+      "value": 0.3077722624031719,
+      "low": 0.26122055047364595,
+      "high": 0.3478578791120945,
+      "bootstrap_mean": 0.3069820652496447,
+      "draws_used": 2000
+     },
+     "3": {
+      "value": 0.0003434313032991991,
+      "low": 9.742106141080271e-05,
+      "high": 0.0005102501783778068,
+      "bootstrap_mean": 0.00033376751216418926,
+      "draws_used": 2000
+     },
+     "rest": {
+      "value": 0.20819972639646767,
+      "low": -0.026108686033497797,
+      "high": 0.3901903899050865,
+      "bootstrap_mean": 0.19715112788949987,
+      "draws_used": 2000
+     }
+    },
+    "blind_minus_reset_for_each_line": {
+     "value": 1.114297054878922,
+     "low": 0.7132777453282583,
+     "high": 1.4049761368647533,
+     "bootstrap_mean": 1.0933966567816829,
+     "draws_used": 2000
+    }
+   },
+   "chosen": {
+    "classes": 32,
+    "strength": 10.0,
+    "ngram_order": 3
+   },
+   "inner_sheets_held": [
+    "D2",
+    "F3",
+    "I1",
+    "M2",
+    "M5",
+    "T3",
+    "T5"
+   ],
+   "inner_bits_per_symbol": {
+    "hidden units": {
+     "1 classes, strength 10": 2.3603193741867288,
+     "1 classes, strength 100": 2.3358782664650333,
+     "1 classes, strength 1000": 2.3298932583689105,
+     "4 classes, strength 10": 2.220899884652178,
+     "4 classes, strength 100": 2.1925098194880106,
+     "4 classes, strength 1000": 2.214028328357314,
+     "8 classes, strength 10": 2.114631445033566,
+     "8 classes, strength 100": 2.0888937196445116,
+     "8 classes, strength 1000": 2.231068058655052,
+     "16 classes, strength 10": 2.0941372812839028,
+     "16 classes, strength 100": 2.0845189777932047,
+     "16 classes, strength 1000": 2.2323344499022357,
+     "32 classes, strength 10": 2.0735374806124325,
+     "32 classes, strength 100": 2.1036148473871554,
+     "32 classes, strength 1000": 2.128596812810205
+    },
+    "n-gram reset": {
+     "1": 4.032935977270472,
+     "2": 2.2099763060501028,
+     "3": 1.9702276016603053,
+     "4": 1.9835357797832207,
+     "5": 2.055031387153222
+    }
+   },
+   "restarts_bits_per_symbol": [
+    2.0199960243590906,
+    2.0322242099443297,
+    2.0115658647863404
+   ],
+   "fit": {
+    "lines": 2289,
+    "symbols": 115279,
+    "sheets": 28
+   },
+   "lines": 1041,
+   "symbols": 55468,
+   "glyphs": 46195,
+   "sheets": [
+    "A1",
+    "C2",
+    "D3",
+    "E1",
+    "E4",
+    "G2",
+    "G3",
+    "M1",
+    "O2",
+    "T4",
+    "T6"
+   ],
+   "symbols_by_sheet": [
+    3244.0,
+    1946.0,
+    1816.0,
+    2140.0,
+    1767.0,
+    2417.0,
+    2158.0,
+    8338.0,
+    5428.0,
+    12101.0,
+    14113.0
+   ],
+   "glyphs_by_sheet": [
+    2668.0,
+    1588.0,
+    1499.0,
+    1744.0,
+    1461.0,
+    1995.0,
+    1784.0,
+    6901.0,
+    4515.0,
+    10194.0,
+    11846.0
+   ],
+   "bits_by_sheet": {
+    "1-gram reset": [
+     13107.18,
+     7988.57,
+     7263.87,
+     8718.57,
+     7304.11,
+     9766.93,
+     8750.49,
+     33284.27,
+     21746.58,
+     48955.23,
+     56366.42
+    ],
+    "1-gram carry": [
+     13107.18,
+     7988.57,
+     7263.87,
+     8718.57,
+     7304.11,
+     9766.93,
+     8750.49,
+     33284.27,
+     21746.58,
+     48955.23,
+     56366.42
+    ],
+    "1-gram blind": [
+     13107.18,
+     7988.57,
+     7263.87,
+     8718.57,
+     7304.11,
+     9766.93,
+     8750.49,
+     33284.27,
+     21746.58,
+     48955.23,
+     56366.42
+    ],
+    "2-gram reset": [
+     8267.98,
+     4912.49,
+     4520.49,
+     4669.49,
+     4376.74,
+     5439.22,
+     5155.13,
+     16978.51,
+     12523.64,
+     26498.63,
+     29242.03
+    ],
+    "2-gram carry": [
+     8267.98,
+     4912.49,
+     4520.49,
+     4669.49,
+     4376.74,
+     5439.22,
+     5155.13,
+     16978.51,
+     12523.64,
+     26498.63,
+     29242.03
+    ],
+    "2-gram blind": [
+     8285.47,
+     4925.46,
+     4504.75,
+     4722.74,
+     4396.73,
+     5479.79,
+     5206.71,
+     17057.24,
+     12591.21,
+     26759.29,
+     29465.75
+    ],
+    "3-gram reset": [
+     7621.22,
+     4467.62,
+     4188.26,
+     4160.87,
+     3863.27,
+     4882.05,
+     4565.55,
+     14739.86,
+     11061.74,
+     23280.31,
+     25780.17
+    ],
+    "3-gram carry": [
+     7624.2,
+     4466.13,
+     4189.22,
+     4163.37,
+     3859.89,
+     4877.7,
+     4566.56,
+     14736.55,
+     11063.21,
+     23293.64,
+     25774.6
+    ],
+    "3-gram blind": [
+     7652.28,
+     4507.8,
+     4171.6,
+     4216.03,
+     3906.49,
+     4932.89,
+     4626.82,
+     14890.1,
+     11151.41,
+     23621.86,
+     26093.62
+    ],
+    "4-gram reset": [
+     7780.95,
+     4542.9,
+     4195.52,
+     4221.48,
+     3891.42,
+     4895.45,
+     4555.56,
+     14522.16,
+     11032.32,
+     23263.74,
+     25516.51
+    ],
+    "4-gram carry": [
+     7796.19,
+     4551.59,
+     4196.06,
+     4235.8,
+     3893.63,
+     4900.58,
+     4568.53,
+     14550.22,
+     11049.91,
+     23322.98,
+     25528.56
+    ],
+    "4-gram blind": [
+     7824.3,
+     4586.28,
+     4189.0,
+     4282.48,
+     3941.35,
+     4947.86,
+     4637.22,
+     14641.74,
+     11119.75,
+     23620.17,
+     25826.76
+    ],
+    "5-gram reset": [
+     8226.52,
+     4726.99,
+     4341.76,
+     4309.28,
+     4068.33,
+     5024.29,
+     4680.88,
+     14824.86,
+     11383.91,
+     23949.44,
+     26123.99
+    ],
+    "5-gram carry": [
+     8292.72,
+     4772.81,
+     4357.81,
+     4361.91,
+     4098.14,
+     5049.19,
+     4729.82,
+     14940.53,
+     11448.81,
+     24114.04,
+     26203.3
+    ],
+    "5-gram blind": [
+     8287.44,
+     4809.09,
+     4359.88,
+     4374.64,
+     4130.36,
+     5095.91,
+     4792.47,
+     14987.29,
+     11467.71,
+     24334.49,
+     26425.77
+    ],
+    "hidden units": [
+     7772.09,
+     4523.01,
+     4304.45,
+     4324.27,
+     4010.44,
+     5014.15,
+     4644.18,
+     14912.47,
+     11424.23,
+     24233.39,
+     26414.85
+    ]
+   },
+   "bits_per_symbol": {
+    "1-gram reset": {
+     "value": 4.024883068991294,
+     "low": 4.005666255349669,
+     "high": 4.0537833500216705,
+     "bootstrap_mean": 4.025937638372934,
+     "draws_used": 2000
+    },
+    "1-gram carry": {
+     "value": 4.024883068991294,
+     "low": 4.005666255349669,
+     "high": 4.0537833500216705,
+     "bootstrap_mean": 4.025937638372934,
+     "draws_used": 2000
+    },
+    "1-gram blind": {
+     "value": 4.024883068991294,
+     "low": 4.005666255349669,
+     "high": 4.0537833500216705,
+     "bootstrap_mean": 4.025937638372934,
+     "draws_used": 2000
+    },
+    "2-gram reset": {
+     "value": 2.2100015024056225,
+     "low": 2.128971712033126,
+     "high": 2.3594067164310517,
+     "bootstrap_mean": 2.2196427767036204,
+     "draws_used": 2000
+    },
+    "2-gram carry": {
+     "value": 2.2100015024056225,
+     "low": 2.128971712033126,
+     "high": 2.3594067164310517,
+     "bootstrap_mean": 2.2196427767036204,
+     "draws_used": 2000
+    },
+    "2-gram blind": {
+     "value": 2.224618532002153,
+     "low": 2.143738344476889,
+     "high": 2.3725960946981353,
+     "bootstrap_mean": 2.2339798591210793,
+     "draws_used": 2000
+    },
+    "3-gram reset": {
+     "value": 1.9580827996905918,
+     "low": 1.8764931925814836,
+     "high": 2.115880698389771,
+     "bootstrap_mean": 1.9684284830396417,
+     "draws_used": 2000
+    },
+    "3-gram carry": {
+     "value": 1.958157415346434,
+     "low": 1.8765229226356779,
+     "high": 2.1158918869446,
+     "bootstrap_mean": 1.9684837919817906,
+     "draws_used": 2000
+    },
+    "3-gram blind": {
+     "value": 1.9789954562516532,
+     "low": 1.8974925845219506,
+     "high": 2.134211510961921,
+     "bootstrap_mean": 1.9890204262343332,
+     "draws_used": 2000
+    },
+    "4-gram reset": {
+     "value": 1.9546045817056772,
+     "low": 1.8637441580967962,
+     "high": 2.1274493600584017,
+     "bootstrap_mean": 1.9658727688349624,
+     "draws_used": 2000
+    },
+    "4-gram carry": {
+     "value": 1.957778134971162,
+     "low": 1.866571789599054,
+     "high": 2.1311409000389334,
+     "bootstrap_mean": 1.969069263758217,
+     "draws_used": 2000
+    },
+    "4-gram blind": {
+     "value": 1.9762186623871938,
+     "low": 1.8833110900232606,
+     "high": 2.1487688911010445,
+     "bootstrap_mean": 1.9872661201349764,
+     "draws_used": 2000
+    },
+    "5-gram reset": {
+     "value": 2.013057012085538,
+     "low": 1.910355418932566,
+     "high": 2.2056184346371737,
+     "bootstrap_mean": 2.0254061839157504,
+     "draws_used": 2000
+    },
+    "5-gram carry": {
+     "value": 2.0258363861610222,
+     "low": 1.9217989020491713,
+     "high": 2.2239399126599824,
+     "bootstrap_mean": 2.038450900947711,
+     "draws_used": 2000
+    },
+    "5-gram blind": {
+     "value": 2.0383833107529856,
+     "low": 1.9341654878115073,
+     "high": 2.2328510200146265,
+     "bootstrap_mean": 2.0507969681155136,
+     "draws_used": 2000
+    },
+    "hidden units": {
+     "value": 2.0115658647863404,
+     "low": 1.9203425705465587,
+     "high": 2.1743373823499033,
+     "bootstrap_mean": 2.021555732880469,
+     "draws_used": 2000
+    }
+   },
+   "differences": {
+    "2-gram reset - 2-gram carry": {
+     "value": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "bootstrap_mean": 0.0,
+     "draws_used": 2000
+    },
+    "2-gram reset - 2-gram blind": {
+     "value": -0.01461702959652988,
+     "low": -0.01839017810023943,
+     "high": -0.009417948954760693,
+     "bootstrap_mean": -0.01433708241745919,
+     "draws_used": 2000
+    },
+    "3-gram reset - 3-gram carry": {
+     "value": -7.461565584217994e-05,
+     "low": -0.0006525277755891547,
+     "high": 0.00045795004367462364,
+     "bootstrap_mean": -5.53089421489798e-05,
+     "draws_used": 2000
+    },
+    "3-gram reset - 3-gram blind": {
+     "value": -0.020912656561061574,
+     "low": -0.02474111708888971,
+     "high": -0.015516080534107152,
+     "bootstrap_mean": -0.02059194319469157,
+     "draws_used": 2000
+    },
+    "4-gram reset - 4-gram carry": {
+     "value": -0.0031735532654847873,
+     "low": -0.004518529215405434,
+     "high": -0.0018581966446512793,
+     "bootstrap_mean": -0.003196494923254302,
+     "draws_used": 2000
+    },
+    "4-gram reset - 4-gram blind": {
+     "value": -0.02161408068151673,
+     "low": -0.026300803559669208,
+     "high": -0.016033660217811187,
+     "bootstrap_mean": -0.021393351300014095,
+     "draws_used": 2000
+    },
+    "5-gram reset - 5-gram carry": {
+     "value": -0.012779374075484603,
+     "low": -0.01731450964638188,
+     "high": -0.009230945050168938,
+     "bootstrap_mean": -0.013044717031960596,
+     "draws_used": 2000
+    },
+    "5-gram reset - 5-gram blind": {
+     "value": -0.025326298667448,
+     "low": -0.03139538426214954,
+     "high": -0.020580197656681936,
+     "bootstrap_mean": -0.025390784199762987,
+     "draws_used": 2000
+    },
+    "hidden units - 1-gram reset": {
+     "value": -2.0133172042049545,
+     "low": -2.091498691396274,
+     "high": -1.8704023337528455,
+     "bootstrap_mean": -2.004381905492465,
+     "draws_used": 2000
+    },
+    "hidden units - 2-gram reset": {
+     "value": -0.19843563761928248,
+     "low": -0.2179164061622835,
+     "high": -0.17914726907339854,
+     "bootstrap_mean": -0.19808704382315126,
+     "draws_used": 2000
+    },
+    "hidden units - 3-gram reset": {
+     "value": 0.05348306509574859,
+     "low": 0.037528738211149486,
+     "high": 0.06910076638405285,
+     "bootstrap_mean": 0.05312724984082732,
+     "draws_used": 2000
+    },
+    "hidden units - 4-gram reset": {
+     "value": 0.056961283080663276,
+     "low": 0.03690089904007155,
+     "high": 0.06793975170050837,
+     "bootstrap_mean": 0.05568296404550654,
+     "draws_used": 2000
+    },
+    "hidden units - 5-gram reset": {
+     "value": -0.0014911472991974409,
+     "low": -0.03867219155604538,
+     "high": 0.015182732645844316,
+     "bootstrap_mean": -0.003850451035281531,
+     "draws_used": 2000
+    }
+   },
+   "bits_per_glyph": {
+    "1-gram reset": {
+     "value": 4.832822038549824,
+     "low": 4.797156119893939,
+     "high": 4.9041621688594095,
+     "bootstrap_mean": 4.837795683449533,
+     "draws_used": 2000
+    },
+    "1-gram carry": {
+     "value": 4.832822038549824,
+     "low": 4.797156119893939,
+     "high": 4.9041621688594095,
+     "bootstrap_mean": 4.837795683449533,
+     "draws_used": 2000
+    },
+    "1-gram blind": {
+     "value": 4.832822038549824,
+     "low": 4.797156119893939,
+     "high": 4.9041621688594095,
+     "bootstrap_mean": 4.837795683449533,
+     "draws_used": 2000
+    },
+    "2-gram reset": {
+     "value": 2.6536283869560573,
+     "low": 2.552881278356562,
+     "high": 2.856136131230626,
+     "bootstrap_mean": 2.667399520566354,
+     "draws_used": 2000
+    },
+    "2-gram carry": {
+     "value": 2.6536283869560573,
+     "low": 2.552881278356562,
+     "high": 2.856136131230626,
+     "bootstrap_mean": 2.667399520566354,
+     "draws_used": 2000
+    },
+    "2-gram blind": {
+     "value": 2.671179580757559,
+     "low": 2.570171358987853,
+     "high": 2.8708722920523067,
+     "bootstrap_mean": 2.6846200757471634,
+     "draws_used": 2000
+    },
+    "3-gram reset": {
+     "value": 2.351140528915202,
+     "low": 2.2496702830075144,
+     "high": 2.5598732187082125,
+     "bootstrap_mean": 2.365538150640342,
+     "draws_used": 2000
+    },
+    "3-gram carry": {
+     "value": 2.35123012262011,
+     "low": 2.2495948705754287,
+     "high": 2.5604119607590423,
+     "bootstrap_mean": 2.3656041350701456,
+     "draws_used": 2000
+    },
+    "3-gram blind": {
+     "value": 2.3762511087210023,
+     "low": 2.2756186332584236,
+     "high": 2.582125806725603,
+     "bootstrap_mean": 2.390274546541602,
+     "draws_used": 2000
+    },
+    "4-gram reset": {
+     "value": 2.346964107328726,
+     "low": 2.2351805396141935,
+     "high": 2.5734529596564517,
+     "bootstrap_mean": 2.362483359109122,
+     "draws_used": 2000
+    },
+    "4-gram carry": {
+     "value": 2.350774707015487,
+     "low": 2.2385247303571405,
+     "high": 2.577971557417769,
+     "bootstrap_mean": 2.3663252331648312,
+     "draws_used": 2000
+    },
+    "4-gram blind": {
+     "value": 2.3729169123345137,
+     "low": 2.2607246412240816,
+     "high": 2.5975794120531823,
+     "bootstrap_mean": 2.388183340936523,
+     "draws_used": 2000
+    },
+    "5-gram reset": {
+     "value": 2.4171500453806822,
+     "low": 2.2931909930982814,
+     "high": 2.6674332094384305,
+     "bootstrap_mean": 2.434040478798426,
+     "draws_used": 2000
+    },
+    "5-gram carry": {
+     "value": 2.4324947000233705,
+     "low": 2.305480728060155,
+     "high": 2.687719081641504,
+     "bootstrap_mean": 2.449722599373613,
+     "draws_used": 2000
+    },
+    "5-gram blind": {
+     "value": 2.4475602442005977,
+     "low": 2.320872961259868,
+     "high": 2.698748133180303,
+     "bootstrap_mean": 2.4645500061598815,
+     "draws_used": 2000
+    },
+    "hidden units": {
+     "value": 2.415359571121739,
+     "low": 2.304434533991144,
+     "high": 2.6290818582907667,
+     "bootstrap_mean": 2.4293619974120073,
+     "draws_used": 2000
+    }
+   },
+   "differences_per_glyph": {
+    "2-gram reset - 2-gram carry": {
+     "value": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "bootstrap_mean": 0.0,
+     "draws_used": 2000
+    },
+    "2-gram reset - 2-gram blind": {
+     "value": -0.01755119380150058,
+     "low": -0.022056001243654488,
+     "high": -0.011399965739164868,
+     "bootstrap_mean": -0.017220555180809668,
+     "draws_used": 2000
+    },
+    "3-gram reset - 3-gram carry": {
+     "value": -8.959370490862727e-05,
+     "low": -0.0007832408804735558,
+     "high": 0.0005516496183771517,
+     "bootstrap_mean": -6.598442980434418e-05,
+     "draws_used": 2000
+    },
+    "3-gram reset - 3-gram blind": {
+     "value": -0.0251105798058007,
+     "low": -0.029611834022053012,
+     "high": -0.018781805470841257,
+     "bootstrap_mean": -0.024736395901260224,
+     "draws_used": 2000
+    },
+    "4-gram reset - 4-gram carry": {
+     "value": -0.0038105996867606926,
+     "low": -0.005421946021466056,
+     "high": -0.002232752521468713,
+     "bootstrap_mean": -0.0038418740557094057,
+     "draws_used": 2000
+    },
+    "4-gram reset - 4-gram blind": {
+     "value": -0.025952805005787852,
+     "low": -0.03148755005660021,
+     "high": -0.019334774302376692,
+     "bootstrap_mean": -0.02569998182740084,
+     "draws_used": 2000
+    },
+    "5-gram reset - 5-gram carry": {
+     "value": -0.015344654642688168,
+     "low": -0.020964535782979153,
+     "high": -0.01103343545267255,
+     "bootstrap_mean": -0.01568212057518683,
+     "draws_used": 2000
+    },
+    "5-gram reset - 5-gram blind": {
+     "value": -0.030410198819915697,
+     "low": -0.037757958440634704,
+     "high": -0.024844650246687198,
+     "bootstrap_mean": -0.030509527361454576,
+     "draws_used": 2000
+    },
+    "hidden units - 1-gram reset": {
+     "value": -2.4174624674280856,
+     "low": -2.513063066171204,
+     "high": -2.2591266857079457,
+     "bootstrap_mean": -2.408433686037526,
+     "draws_used": 2000
+    },
+    "hidden units - 2-gram reset": {
+     "value": -0.2382688158343189,
+     "low": -0.26302488070945257,
+     "high": -0.21564106490091123,
+     "bootstrap_mean": -0.23803752315434643,
+     "draws_used": 2000
+    },
+    "hidden units - 3-gram reset": {
+     "value": 0.06421904220653714,
+     "low": 0.045248546597558545,
+     "high": 0.08282087197833521,
+     "bootstrap_mean": 0.0638238467716661,
+     "draws_used": 2000
+    },
+    "hidden units - 4-gram reset": {
+     "value": 0.0683954637930129,
+     "low": 0.04472141391803633,
+     "high": 0.08134842952419358,
+     "bootstrap_mean": 0.06687863830288526,
+     "draws_used": 2000
+    },
+    "hidden units - 5-gram reset": {
+     "value": -0.0017904742589432547,
+     "low": -0.046879320147498495,
+     "high": 0.01811565467232578,
+     "bootstrap_mean": -0.004678481386418814,
+     "draws_used": 2000
+    }
+   }
+  },
+  "uncertain spaces removed": {
+   "beyond_the_grid": {
+    "inner_bits_per_symbol": {
+     "32 classes, strength 3": 2.0611800959177584,
+     "64 classes, strength 3": 2.0501112329733235,
+     "64 classes, strength 100": 2.018787020666786
+    },
+    "chosen_setting_by_rounds": [
+     {
+      "rounds": 100,
+      "objective": -155528.95610743598,
+      "held_bits_per_symbol": 2.0193605475777883
+     },
+     {
+      "rounds": 200,
+      "objective": -155311.6188644656,
+      "held_bits_per_symbol": 2.017595012062765
+     },
+     {
+      "rounds": 300,
+      "objective": -155264.8169052331,
+      "held_bits_per_symbol": 2.017564719089029
+     }
+    ]
+   },
+   "line_starts": {
+    "order": 3,
+    "unit": "bits for each line",
+    "by_start": {
+     "continuation": {
+      "starts": 848,
+      "carry_minus_reset": {
+       "value": -0.026671118066688593,
+       "low": -0.04337014696262576,
+       "high": -0.005085435101758934,
+       "bootstrap_mean": -0.02648641027440695,
+       "draws_used": 2000
+      },
+      "blind_minus_reset": {
+       "value": 0.9336417019913625,
+       "low": 0.6099258759585171,
+       "high": 1.1480370529785888,
+       "bootstrap_mean": 0.9194570181895155,
+       "draws_used": 2000
+      }
+     },
+     "other start": {
+      "starts": 147,
+      "carry_minus_reset": {
+       "value": 0.18235829739223874,
+       "low": 0.06118047985489605,
+       "high": 0.27763381598983045,
+       "bootstrap_mean": 0.17418133962829752,
+       "draws_used": 2000
+      },
+      "blind_minus_reset": {
+       "value": 2.1594465154996985,
+       "low": 1.1911365389841841,
+       "high": 2.5477794730773127,
+       "bootstrap_mean": 2.074314956180734,
+       "draws_used": 2000
+      }
+     },
+     "first of page": {
+      "starts": 46,
+      "carry_minus_reset": {
+       "value": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "bootstrap_mean": 0.0,
+       "draws_used": 2000
+      },
+      "blind_minus_reset": {
+       "value": 1.7216669188534748,
+       "low": 1.0120176865404427,
+       "high": 2.3211038739324747,
+       "bootstrap_mean": 1.7298473735971733,
+       "draws_used": 2000
+      }
+     }
+    },
+    "blind_minus_reset_by_place": {
+     "1": {
+      "value": 0.5980358226520853,
+      "low": 0.382438391821543,
+      "high": 0.8071334978636056,
+      "bootstrap_mean": 0.5889842353411163,
+      "draws_used": 2000
+     },
+     "2": {
+      "value": 0.3128845019251661,
+      "low": 0.265088315288852,
+      "high": 0.3609803750051642,
+      "bootstrap_mean": 0.3119841244118836,
+      "draws_used": 2000
+     },
+     "3": {
+      "value": 0.0003434313263586461,
+      "low": 9.742107376146051e-05,
+      "high": 0.0005102502125689572,
+      "bootstrap_mean": 0.00033376753515135585,
+      "draws_used": 2000
+     },
+     "rest": {
+      "value": 0.23029578236189305,
+      "low": -0.0036739688581647685,
+      "high": 0.4045382035989842,
+      "bootstrap_mean": 0.21876821689688863,
+      "draws_used": 2000
+     }
+    },
+    "blind_minus_reset_for_each_line": {
+     "value": 1.1415595382655046,
+     "low": 0.753853426865227,
+     "high": 1.4202019404066406,
+     "bootstrap_mean": 1.1200703441850415,
+     "draws_used": 2000
+    }
+   },
+   "chosen": {
+    "classes": 32,
+    "strength": 100.0,
+    "ngram_order": 3
+   },
+   "inner_sheets_held": [
+    "D2",
+    "F3",
+    "I1",
+    "M2",
+    "M5",
+    "T3",
+    "T5"
+   ],
+   "inner_bits_per_symbol": {
+    "hidden units": {
+     "1 classes, strength 10": 2.317369571708919,
+     "1 classes, strength 100": 2.2982960118478717,
+     "1 classes, strength 1000": 2.2958929504245007,
+     "4 classes, strength 10": 2.1642656734983974,
+     "4 classes, strength 100": 2.0809621242812706,
+     "4 classes, strength 1000": 2.198680231762452,
+     "8 classes, strength 10": 2.0638853866694586,
+     "8 classes, strength 100": 2.032745936785676,
+     "8 classes, strength 1000": 2.182543495008878,
+     "16 classes, strength 10": 2.058257163142055,
+     "16 classes, strength 100": 2.0384536658240413,
+     "16 classes, strength 1000": 2.2073875991882117,
+     "32 classes, strength 10": 2.042863318464574,
+     "32 classes, strength 100": 2.0193605475777883,
+     "32 classes, strength 1000": 2.2956828131761404
+    },
+    "n-gram reset": {
+     "1": 3.989894963560399,
+     "2": 2.180923671172293,
+     "3": 1.9427887097433458,
+     "4": 1.9562763346642924,
+     "5": 2.0264765006309244
+    }
+   },
+   "restarts_bits_per_symbol": [
+    1.997694296701328,
+    1.9706432258522197,
+    1.9797460347784526
+   ],
+   "fit": {
+    "lines": 2289,
+    "symbols": 113991,
+    "sheets": 28
+   },
+   "lines": 1041,
+   "symbols": 54769,
+   "glyphs": 46195,
+   "sheets": [
+    "A1",
+    "C2",
+    "D3",
+    "E1",
+    "E4",
+    "G2",
+    "G3",
+    "M1",
+    "O2",
+    "T4",
+    "T6"
+   ],
+   "symbols_by_sheet": [
+    3213.0,
+    1919.0,
+    1790.0,
+    2114.0,
+    1740.0,
+    2394.0,
+    2134.0,
+    8221.0,
+    5356.0,
+    11944.0,
+    13944.0
+   ],
+   "glyphs_by_sheet": [
+    2668.0,
+    1588.0,
+    1499.0,
+    1744.0,
+    1461.0,
+    1995.0,
+    1784.0,
+    6901.0,
+    4515.0,
+    10194.0,
+    11846.0
+   ],
+   "bits_by_sheet": {
+    "1-gram reset": [
+     12854.12,
+     7782.44,
+     7066.3,
+     8515.74,
+     7100.87,
+     9579.02,
+     8560.3,
+     32392.48,
+     21193.0,
+     47743.79,
+     55044.78
+    ],
+    "1-gram carry": [
+     12854.12,
+     7782.44,
+     7066.3,
+     8515.74,
+     7100.87,
+     9579.02,
+     8560.3,
+     32392.48,
+     21193.0,
+     47743.79,
+     55044.78
+    ],
+    "1-gram blind": [
+     12854.12,
+     7782.44,
+     7066.3,
+     8515.74,
+     7100.87,
+     9579.02,
+     8560.3,
+     32392.48,
+     21193.0,
+     47743.79,
+     55044.78
+    ],
+    "2-gram reset": [
+     8090.72,
+     4775.8,
+     4355.95,
+     4532.41,
+     4253.62,
+     5307.28,
+     5024.63,
+     16446.92,
+     12164.73,
+     25671.99,
+     28452.51
+    ],
+    "2-gram carry": [
+     8090.72,
+     4775.8,
+     4355.95,
+     4532.41,
+     4253.62,
+     5307.28,
+     5024.63,
+     16446.92,
+     12164.73,
+     25671.99,
+     28452.51
+    ],
+    "2-gram blind": [
+     8108.21,
+     4788.77,
+     4340.21,
+     4585.67,
+     4273.61,
+     5347.85,
+     5076.21,
+     16525.66,
+     12232.3,
+     25932.67,
+     28676.24
+    ],
+    "3-gram reset": [
+     7477.72,
+     4309.32,
+     4051.64,
+     4033.05,
+     3739.93,
+     4764.66,
+     4444.55,
+     14296.22,
+     10749.52,
+     22626.83,
+     25100.44
+    ],
+    "3-gram carry": [
+     7480.71,
+     4307.82,
+     4052.6,
+     4035.54,
+     3736.56,
+     4760.31,
+     4445.56,
+     14292.92,
+     10751.0,
+     22640.17,
+     25094.87
+    ],
+    "3-gram blind": [
+     7509.09,
+     4352.02,
+     4032.91,
+     4094.72,
+     3785.57,
+     4816.53,
+     4503.15,
+     14466.13,
+     10840.09,
+     22973.07,
+     25408.96
+    ],
+    "4-gram reset": [
+     7610.87,
+     4382.23,
+     4056.0,
+     4041.97,
+     3762.97,
+     4786.21,
+     4440.35,
+     14124.99,
+     10740.14,
+     22654.05,
+     24867.72
+    ],
+    "4-gram carry": [
+     7626.03,
+     4393.66,
+     4056.98,
+     4055.11,
+     3765.26,
+     4791.16,
+     4450.69,
+     14154.03,
+     10759.18,
+     22717.43,
+     24882.82
+    ],
+    "4-gram blind": [
+     7658.35,
+     4425.87,
+     4048.85,
+     4109.94,
+     3808.81,
+     4840.14,
+     4513.51,
+     14260.6,
+     10822.52,
+     23008.04,
+     25181.4
+    ],
+    "5-gram reset": [
+     8019.0,
+     4563.57,
+     4177.47,
+     4104.94,
+     3921.64,
+     4896.12,
+     4550.62,
+     14449.94,
+     11055.14,
+     23309.24,
+     25438.52
+    ],
+    "5-gram carry": [
+     8085.87,
+     4609.93,
+     4196.23,
+     4158.56,
+     3952.9,
+     4917.32,
+     4597.74,
+     14548.89,
+     11117.71,
+     23486.82,
+     25524.01
+    ],
+    "5-gram blind": [
+     8090.3,
+     4645.35,
+     4194.54,
+     4184.43,
+     3982.58,
+     4965.1,
+     4654.46,
+     14606.94,
+     11138.6,
+     23688.59,
+     25745.9
+    ],
+    "hidden units": [
+     7466.88,
+     4300.42,
+     4067.24,
+     4138.1,
+     3863.75,
+     4862.95,
+     4481.07,
+     14797.19,
+     10948.45,
+     23329.17,
+     25674.94
+    ]
+   },
+   "bits_per_symbol": {
+    "1-gram reset": {
+     "value": 3.9773019392786626,
+     "low": 3.9581016482475704,
+     "high": 4.0072436740443305,
+     "bootstrap_mean": 3.978408949011141,
+     "draws_used": 2000
+    },
+    "1-gram carry": {
+     "value": 3.9773019392786626,
+     "low": 3.9581016482475704,
+     "high": 4.0072436740443305,
+     "bootstrap_mean": 3.978408949011141,
+     "draws_used": 2000
+    },
+    "1-gram blind": {
+     "value": 3.9773019392786626,
+     "low": 3.9581016482475704,
+     "high": 4.0072436740443305,
+     "bootstrap_mean": 3.978408949011141,
+     "draws_used": 2000
+    },
+    "2-gram reset": {
+     "value": 2.1741598016524044,
+     "low": 2.0950406240585666,
+     "high": 2.322639051421576,
+     "bootstrap_mean": 2.1837899987862412,
+     "draws_used": 2000
+    },
+    "2-gram carry": {
+     "value": 2.1741598016524044,
+     "low": 2.0950406240585666,
+     "high": 2.322639051421576,
+     "bootstrap_mean": 2.1837899987862412,
+     "draws_used": 2000
+    },
+    "2-gram blind": {
+     "value": 2.1889644275089046,
+     "low": 2.1094030234958563,
+     "high": 2.3363724020847076,
+     "bootstrap_mean": 2.1983107743641104,
+     "draws_used": 2000
+    },
+    "3-gram reset": {
+     "value": 1.9279862956779554,
+     "low": 1.847954800422203,
+     "high": 2.082664328445127,
+     "bootstrap_mean": 1.9381023936590491,
+     "draws_used": 2000
+    },
+    "3-gram carry": {
+     "value": 1.92806279080469,
+     "low": 1.8479091117970485,
+     "high": 2.0824765208960345,
+     "bootstrap_mean": 1.9381593682678562,
+     "draws_used": 2000
+    },
+    "3-gram blind": {
+     "value": 1.9496840348978497,
+     "low": 1.8689096480039136,
+     "high": 2.101773693025066,
+     "bootstrap_mean": 1.9594858401976591,
+     "draws_used": 2000
+    },
+    "4-gram reset": {
+     "value": 1.9256787697950268,
+     "low": 1.8364066436341853,
+     "high": 2.093544796987578,
+     "bootstrap_mean": 1.936534153883363,
+     "draws_used": 2000
+    },
+    "4-gram carry": {
+     "value": 1.9290538169330702,
+     "low": 1.8393210742645565,
+     "high": 2.097262229572282,
+     "bootstrap_mean": 1.9399225991063922,
+     "draws_used": 2000
+    },
+    "4-gram blind": {
+     "value": 1.9477812848865124,
+     "low": 1.8569294542613983,
+     "high": 2.1147928506567433,
+     "bootstrap_mean": 1.9584005435593022,
+     "draws_used": 2000
+    },
+    "5-gram reset": {
+     "value": 1.9807956402390914,
+     "low": 1.883172764547198,
+     "high": 2.1639186060503373,
+     "bootstrap_mean": 1.9925292577797185,
+     "draws_used": 2000
+    },
+    "5-gram carry": {
+     "value": 1.9937554691126256,
+     "low": 1.8934132923315286,
+     "high": 2.1804392712733156,
+     "bootstrap_mean": 2.005724656783697,
+     "draws_used": 2000
+    },
+    "5-gram blind": {
+     "value": 2.00655102706008,
+     "low": 1.9057537251673173,
+     "high": 2.192371536151569,
+     "bootstrap_mean": 2.0183594843413255,
+     "draws_used": 2000
+    },
+    "hidden units": {
+     "value": 1.9706432258522204,
+     "low": 1.8929763523655345,
+     "high": 2.113569238459329,
+     "bootstrap_mean": 1.9797634630105687,
+     "draws_used": 2000
+    }
+   },
+   "differences": {
+    "2-gram reset - 2-gram carry": {
+     "value": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "bootstrap_mean": 0.0,
+     "draws_used": 2000
+    },
+    "2-gram reset - 2-gram blind": {
+     "value": -0.01480462585650062,
+     "low": -0.018624146614924605,
+     "high": -0.009544351446183643,
+     "bootstrap_mean": -0.014520775577869268,
+     "draws_used": 2000
+    },
+    "3-gram reset - 3-gram carry": {
+     "value": -7.649512673439654e-05,
+     "low": -0.0006613198175388602,
+     "high": 0.0004630983972974986,
+     "bootstrap_mean": -5.697460880756244e-05,
+     "draws_used": 2000
+    },
+    "3-gram reset - 3-gram blind": {
+     "value": -0.021697739219894156,
+     "low": -0.025573858296628522,
+     "high": -0.016317444484476334,
+     "bootstrap_mean": -0.0213834465386103,
+     "draws_used": 2000
+    },
+    "4-gram reset - 4-gram carry": {
+     "value": -0.003375047138043396,
+     "low": -0.004723741447010523,
+     "high": -0.0020401184951350584,
+     "bootstrap_mean": -0.0033884452230290895,
+     "draws_used": 2000
+    },
+    "4-gram reset - 4-gram blind": {
+     "value": -0.022102515091485187,
+     "low": -0.02652479072826675,
+     "high": -0.016812010031803742,
+     "bootstrap_mean": -0.021866389675939124,
+     "draws_used": 2000
+    },
+    "5-gram reset - 5-gram carry": {
+     "value": -0.012959828873534219,
+     "low": -0.017589656583593707,
+     "high": -0.009493561304712374,
+     "bootstrap_mean": -0.01319539900397853,
+     "draws_used": 2000
+    },
+    "5-gram reset - 5-gram blind": {
+     "value": -0.025755386820988945,
+     "low": -0.03171027058609768,
+     "high": -0.021121735396820353,
+     "bootstrap_mean": -0.02583022656160751,
+     "draws_used": 2000
+    },
+    "hidden units - 1-gram reset": {
+     "value": -2.0066587134264426,
+     "low": -2.0688613250752526,
+     "high": -1.882499810850799,
+     "bootstrap_mean": -1.9986454860005722,
+     "draws_used": 2000
+    },
+    "hidden units - 2-gram reset": {
+     "value": -0.2035165758001843,
+     "low": -0.21466593726673366,
+     "high": -0.19602382668248008,
+     "bootstrap_mean": -0.204026535775672,
+     "draws_used": 2000
+    },
+    "hidden units - 3-gram reset": {
+     "value": 0.04265693017426461,
+     "low": 0.026502759946322993,
+     "high": 0.05226926444321545,
+     "bootstrap_mean": 0.0416610693515199,
+     "draws_used": 2000
+    },
+    "hidden units - 4-gram reset": {
+     "value": 0.04496445605719316,
+     "low": 0.017309258671398684,
+     "high": 0.059549287836362555,
+     "bootstrap_mean": 0.043229309127205795,
+     "draws_used": 2000
+    },
+    "hidden units - 5-gram reset": {
+     "value": -0.010152414386871093,
+     "low": -0.054252653501880264,
+     "high": 0.01288268793200254,
+     "bootstrap_mean": -0.01276579476914952,
+     "draws_used": 2000
+    }
+   },
+   "bits_per_glyph": {
+    "1-gram reset": {
+     "value": 4.715507087614527,
+     "low": 4.681529665689393,
+     "high": 4.7853188067716514,
+     "bootstrap_mean": 4.720512003539894,
+     "draws_used": 2000
+    },
+    "1-gram carry": {
+     "value": 4.715507087614527,
+     "low": 4.681529665689393,
+     "high": 4.7853188067716514,
+     "bootstrap_mean": 4.720512003539894,
+     "draws_used": 2000
+    },
+    "1-gram blind": {
+     "value": 4.715507087614527,
+     "low": 4.681529665689393,
+     "high": 4.7853188067716514,
+     "bootstrap_mean": 4.720512003539894,
+     "draws_used": 2000
+    },
+    "2-gram reset": {
+     "value": 2.57769365032364,
+     "low": 2.4803239147807736,
+     "high": 2.7760138719557053,
+     "bootstrap_mean": 2.591292946391173,
+     "draws_used": 2000
+    },
+    "2-gram carry": {
+     "value": 2.57769365032364,
+     "low": 2.4803239147807736,
+     "high": 2.7760138719557053,
+     "bootstrap_mean": 2.591292946391173,
+     "draws_used": 2000
+    },
+    "2-gram blind": {
+     "value": 2.595246081399182,
+     "low": 2.497526778416575,
+     "high": 2.79134850232524,
+     "bootstrap_mean": 2.6085147704558764,
+     "draws_used": 2000
+    },
+    "3-gram reset": {
+     "value": 2.2858292332067527,
+     "low": 2.18681312633378,
+     "high": 2.490105856765063,
+     "bootstrap_mean": 2.2997863381721326,
+     "draws_used": 2000
+    },
+    "3-gram carry": {
+     "value": 2.28591992617344,
+     "low": 2.186664571537913,
+     "high": 2.489893364301627,
+     "bootstrap_mean": 2.2998534482303103,
+     "draws_used": 2000
+    },
+    "3-gram blind": {
+     "value": 2.311554170523224,
+     "low": 2.2132022611171998,
+     "high": 2.5103047441836255,
+     "bootstrap_mean": 2.3251513388395906,
+     "draws_used": 2000
+    },
+    "4-gram reset": {
+     "value": 2.283093420129967,
+     "low": 2.1745279949768346,
+     "high": 2.49998217476025,
+     "bootstrap_mean": 2.2979383130585016,
+     "draws_used": 2000
+    },
+    "4-gram carry": {
+     "value": 2.2870948912134934,
+     "low": 2.1777675222006967,
+     "high": 2.504654041960616,
+     "bootstrap_mean": 2.3019592701238127,
+     "draws_used": 2000
+    },
+    "4-gram blind": {
+     "value": 2.3092982615423616,
+     "low": 2.200788905881536,
+     "high": 2.5219686826577785,
+     "bootstrap_mean": 2.323876764151035,
+     "draws_used": 2000
+    },
+    "5-gram reset": {
+     "value": 2.348440229900526,
+     "low": 2.2281009065300568,
+     "high": 2.5849256190647036,
+     "bootstrap_mean": 2.364394778306234,
+     "draws_used": 2000
+    },
+    "5-gram carry": {
+     "value": 2.363805461366585,
+     "low": 2.2414022237989197,
+     "high": 2.605040686617854,
+     "bootstrap_mean": 2.380056908819005,
+     "draws_used": 2000
+    },
+    "5-gram blind": {
+     "value": 2.378975932483029,
+     "low": 2.2563807806064244,
+     "high": 2.618843379230329,
+     "bootstrap_mean": 2.3950424141470883,
+     "draws_used": 2000
+    },
+    "hidden units": {
+     "value": 2.3364034816906645,
+     "low": 2.2429062750043687,
+     "high": 2.5267562907136565,
+     "bootstrap_mean": 2.3492009065302106,
+     "draws_used": 2000
+    }
+   },
+   "differences_per_glyph": {
+    "2-gram reset - 2-gram carry": {
+     "value": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "bootstrap_mean": 0.0,
+     "draws_used": 2000
+    },
+    "2-gram reset - 2-gram blind": {
+     "value": -0.01755243107554243,
+     "low": -0.022057228435369433,
+     "high": -0.011401467761516562,
+     "bootstrap_mean": -0.017221824064703142,
+     "draws_used": 2000
+    },
+    "3-gram reset - 3-gram carry": {
+     "value": -9.069296668722078e-05,
+     "low": -0.0007844393860373029,
+     "high": 0.0005505611997290887,
+     "bootstrap_mean": -6.711005817771257e-05,
+     "draws_used": 2000
+    },
+    "3-gram reset - 3-gram blind": {
+     "value": -0.025724937316471113,
+     "low": -0.030202752319443554,
+     "high": -0.0194351591558824,
+     "bootstrap_mean": -0.02536500066745872,
+     "draws_used": 2000
+    },
+    "4-gram reset - 4-gram carry": {
+     "value": -0.004001471083526329,
+     "low": -0.005603858439519048,
+     "high": -0.0024148225045432944,
+     "bootstrap_mean": -0.0040209570653111605,
+     "draws_used": 2000
+    },
+    "4-gram reset - 4-gram blind": {
+     "value": -0.026204841412394247,
+     "low": -0.03140334325264049,
+     "high": -0.020081409988167178,
+     "bootstrap_mean": -0.025938451092533975,
+     "draws_used": 2000
+    },
+    "5-gram reset - 5-gram carry": {
+     "value": -0.015365231466059002,
+     "low": -0.0209607271088061,
+     "high": -0.011225850879428631,
+     "bootstrap_mean": -0.015662130512770753,
+     "draws_used": 2000
+    },
+    "5-gram reset - 5-gram blind": {
+     "value": -0.030535702582503377,
+     "low": -0.03772285081565493,
+     "high": -0.025109531228225238,
+     "bootstrap_mean": -0.030647635840854205,
+     "draws_used": 2000
+    },
+    "hidden units - 1-gram reset": {
+     "value": -2.379103605923863,
+     "low": -2.451885370731667,
+     "high": -2.2460486189079925,
+     "bootstrap_mean": -2.3713110970096833,
+     "draws_used": 2000
+    },
+    "hidden units - 2-gram reset": {
+     "value": -0.2412901686329753,
+     "low": -0.2559876639602762,
+     "high": -0.2324468491241371,
+     "bootstrap_mean": -0.2420920398609627,
+     "draws_used": 2000
+    },
+    "hidden units - 3-gram reset": {
+     "value": 0.05057424848391164,
+     "low": 0.03167132215087256,
+     "high": 0.06182608872615411,
+     "bootstrap_mean": 0.049414568358078254,
+     "draws_used": 2000
+    },
+    "hidden units - 4-gram reset": {
+     "value": 0.05331006156069731,
+     "low": 0.020729820600285522,
+     "high": 0.07057681674889434,
+     "bootstrap_mean": 0.05126259347170891,
+     "draws_used": 2000
+    },
+    "hidden units - 5-gram reset": {
+     "value": -0.012036748209861302,
+     "low": -0.06472164704565551,
+     "high": 0.015368587404478407,
+     "bootstrap_mean": -0.015193871776023538,
+     "draws_used": 2000
+    }
+   }
+  }
+ },
+ "not_compared": "STRING, HABIT and self-citation are simulators without a normalised probability."
+}

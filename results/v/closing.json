@@ -1,0 +1,421 @@
+{
+ "date": "2026-12-17",
+ "route": "V",
+ "status": "closed",
+ "report": "interim",
+ "opinion_of_the_other_model": "Fable (orchestrator), 17 December 2026: I recounted the layout totals from score-1b.json and the control signs of the last start pilot from the stored replies with code of my own. They agree with this record, apart from the four real strips, where I had counted 46 of 48 against another reference and accept 44. I agree with the layout conclusion within its stated limits and with the three closures. I did not look at the photographs of the 28 differing lines, so I have no opinion on that table.",
+ "mask": "control failed",
+ "mask_opinion_of_the_other_model": "not yet checked",
+ "layout": {
+  "status": "measured",
+  "opinion_of_the_other_model": "agree",
+  "original_opinion_of_the_other_model": "not yet checked",
+  "score": "results/v/score-1b.json",
+  "pages": 125,
+  "sheets": 35,
+  "recognised_pages": 7,
+  "controls": {
+   "rows": 136,
+   "returned_marks": 88,
+   "cross": 88,
+   "blank": 40,
+   "miss": 40
+  },
+  "correct_control_items": 168,
+  "offered_control_items": 168,
+  "repeat": {
+   "offered": 253,
+   "matched": 51,
+   "compared": 249,
+   "same_count": 249,
+   "reader_marks": 51,
+   "other_marks": 51,
+   "reader_lines": 41,
+   "other_lines": 41,
+   "both": 41,
+   "either": 41,
+   "skipped": 4
+  },
+  "repeat_pages": 13,
+  "ZL": {
+   "total": {
+    "offered": 2610,
+    "compared": 2596,
+    "same_count": 2568,
+    "reader_marks": 490,
+    "other_marks": 488,
+    "reader_lines": 399,
+    "other_lines": 401,
+    "both": 392,
+    "either": 408,
+    "skipped": 14
+   },
+   "sections": {
+    "H": {
+     "offered": 1137,
+     "compared": 1124,
+     "same_count": 1102,
+     "reader_marks": 470,
+     "other_marks": 464,
+     "reader_lines": 379,
+     "other_lines": 377,
+     "both": 373,
+     "either": 383,
+     "skipped": 13
+    },
+    "S": {
+     "offered": 985,
+     "compared": 985,
+     "same_count": 985,
+     "reader_marks": 0,
+     "other_marks": 0,
+     "reader_lines": 0,
+     "other_lines": 0,
+     "both": 0,
+     "either": 0
+    },
+    "T": {
+     "offered": 47,
+     "compared": 47,
+     "same_count": 47,
+     "reader_marks": 0,
+     "other_marks": 0,
+     "reader_lines": 0,
+     "other_lines": 0,
+     "both": 0,
+     "either": 0
+    },
+    "B": {
+     "offered": 388,
+     "compared": 388,
+     "same_count": 386,
+     "reader_marks": 13,
+     "other_marks": 13,
+     "reader_lines": 13,
+     "other_lines": 13,
+     "both": 12,
+     "either": 14
+    },
+    "P": {
+     "offered": 53,
+     "compared": 52,
+     "same_count": 48,
+     "reader_marks": 7,
+     "other_marks": 11,
+     "reader_lines": 7,
+     "other_lines": 11,
+     "both": 7,
+     "either": 11,
+     "skipped": 1
+    }
+   },
+   "incompatible": {}
+  },
+  "IT": {
+   "total": {
+    "offered": 2563,
+    "compared": 2549,
+    "same_count": 2516,
+    "reader_marks": 490,
+    "other_marks": 492,
+    "reader_lines": 399,
+    "other_lines": 396,
+    "both": 385,
+    "either": 410,
+    "skipped": 14
+   },
+   "sections": {
+    "H": {
+     "offered": 1137,
+     "compared": 1124,
+     "same_count": 1104,
+     "reader_marks": 470,
+     "other_marks": 472,
+     "reader_lines": 379,
+     "other_lines": 377,
+     "both": 372,
+     "either": 384,
+     "skipped": 13
+    },
+    "S": {
+     "offered": 938,
+     "compared": 938,
+     "same_count": 937,
+     "reader_marks": 0,
+     "other_marks": 2,
+     "reader_lines": 0,
+     "other_lines": 1,
+     "both": 0,
+     "either": 1
+    },
+    "T": {
+     "offered": 47,
+     "compared": 47,
+     "same_count": 47,
+     "reader_marks": 0,
+     "other_marks": 0,
+     "reader_lines": 0,
+     "other_lines": 0,
+     "both": 0,
+     "either": 0
+    },
+    "B": {
+     "offered": 388,
+     "compared": 388,
+     "same_count": 380,
+     "reader_marks": 13,
+     "other_marks": 7,
+     "reader_lines": 13,
+     "other_lines": 7,
+     "both": 6,
+     "either": 14
+    },
+    "P": {
+     "offered": 53,
+     "compared": 52,
+     "same_count": 48,
+     "reader_marks": 7,
+     "other_marks": 11,
+     "reader_lines": 7,
+     "other_lines": 11,
+     "both": 7,
+     "either": 11,
+     "skipped": 1
+    }
+   },
+   "incompatible": {
+    "f106r": 47
+   }
+  }
+ },
+ "differences": {
+  "table": "results/v/differences.md",
+  "opinion_of_the_other_model": "not yet checked"
+ },
+ "starts": {
+  "status": "closed after the only contract 2 pilot",
+  "opinion_of_the_other_model": "agree",
+  "reviewed": "2b9c18eff8978f576fd4401bf2545d671f65e9df",
+  "contract_1_correct": [
+   915,
+   458
+  ],
+  "main_ran": false,
+  "calls": 4,
+  "attempts": 8,
+  "valid_calls": 1,
+  "failed_calls": 3,
+  "valid_attempts": {
+   "DRWHTFPBDJ": 2
+  },
+  "valid_answer_all_unknown": true,
+  "rejection": "unclear true with named signs",
+  "instruction": "If unsure set unclear true.",
+  "format_rule": "unclear requires twelve question marks",
+  "required": 0.94,
+  "f1r_scored": false,
+  "strict": {
+   "pass": false,
+   "controls": {
+    "n": 88,
+    "lost": 65,
+    "unclear": 23,
+    "recognised": 0,
+    "correct_letters": 0,
+    "letters": 1056,
+    "joined": 0
+   },
+   "format": {
+    "n": 4,
+    "lost": 4,
+    "unclear": 0,
+    "recognised": 0,
+    "joined": 0
+   }
+  },
+  "ignoring_unclear": [
+   {
+    "attempt": 1,
+    "controls": {
+     "correct": 567,
+     "unknown": 489,
+     "wrong": 0,
+     "total": 1056
+    },
+    "control_percent": 53.7,
+    "f1r": {
+     "correct": 44,
+     "unknown": 1,
+     "wrong": 3,
+     "total": 48
+    },
+    "f1r_correct_by_line": [
+     12,
+     12,
+     11,
+     9
+    ]
+   },
+   {
+    "attempt": 2,
+    "controls": {
+     "correct": 310,
+     "unknown": 671,
+     "wrong": 75,
+     "total": 1056
+    },
+    "control_percent": 29.4,
+    "f1r": {
+     "correct": 42,
+     "unknown": 3,
+     "wrong": 3,
+     "total": 48
+    },
+    "f1r_correct_by_line": [
+     10,
+     12,
+     10,
+     10
+    ]
+   }
+  ]
+ },
+ "test_2": {
+  "status": "stopped in design",
+  "opinion_of_the_other_model": "agree",
+  "original_opinion_of_the_other_model": "not yet checked",
+  "reason": "Too few reliable triples remained for the grouping test.",
+  "powered_of_joint_passes_at_97_percent": [
+   8590,
+   19412
+  ]
+ },
+ "test_3": {
+  "status": "closed before contract 2 calls",
+  "opinion_of_the_other_model": "agree",
+  "original_opinion_of_the_other_model": "not yet checked",
+  "reason": "alternative cue veto after final repair",
+  "contract_1_sites_found": [
+   8,
+   5
+  ],
+  "contract_2_calls": 0,
+  "veto": 0.75,
+  "basis": "declared left boxes per body, ties count half",
+  "note": "The pair scores use the declared left box widths per printed body height, with half credit for ties. The raster measure at grey below 200 and the 318 of 20,000 joint passes come from review p15r7 and are not rebuilt here.",
+  "inverse_orders": {
+   "pilot": [
+    6,
+    6
+   ],
+   "primary": [
+    50,
+    60
+   ],
+   "all": [
+    54,
+    64
+   ]
+  },
+  "simulation_at_97_percent": {
+   "seed": 155220,
+   "trials": 20000,
+   "original_joint_passes": 19203,
+   "original_percent": 96.0,
+   "review": {
+    "source": "p15r7, finding 1 of the second Codex review (report unavailable)",
+    "report_sha256": "803e7d602611f15759742b39a7581e7ecb0e9ce84db8fac404447d247306e156",
+    "measure": "left sign width at grey below 200 divided by printed body height",
+    "joint_passes_with_measure": 318,
+    "joint_percent": 1.6
+   }
+  }
+ },
+ "sha256": {
+  "data/open/text/IT2a-n.txt": "690e785c765f51426d74fe14d6d9c3c20c8a9da392bc67e6bad0c791f23d8893",
+  "data/open/text/ZL3b-n.txt": "f8a1be3e4a46b0b646013dd1020eeb9d9f998e5521b1bed4e8ff5c2caaa4d9fb",
+  "data/sheets.csv": "72c1194cc54350bb8b63d499de284440f6805e15e03d4b6b69a8482c1cd26c26",
+  "data/yale-manifest.json": "317d58fd9ea90392a83d9858a91eada3d0b41416a3c835857dc0154bd123a309",
+  "results/v/bands.json": "64b76f61233ee28d2e1e86264a17d496fdfef788d8861918984c36011a84fb42",
+  "results/v/changes.md": "9f999a1cee4da74336cfb764ec2c3a8f2e68d4af4c6bbae7f32c4a9212080a51",
+  "results/v/contract-2.md": "ccad44231dc5e94d5da50fef16d527007a222ee13c72e8f7ae798c7fbdf7ab48",
+  "results/v/contract.md": "b18129cfda38c45f8f9ca490147647749c2dfa5ff60ac8b5ec099b870da5c0be",
+  "results/v/design.json": "0c8500cc0a532bb690a9dc13784e2708dc015def8736d815bb21bde71f6b2752",
+  "results/v/flank-pilot.json": "595619c768a8ab0230a31cc79aea34e1a71baabeabc12afb527f0b6be2fc1937",
+  "results/v/gap-locations.json": "18f21e04af25bdd7d60031d8ae37a5699621cf06f823e6330bddf5ff5c2168f7",
+  "results/v/gap-operating.json": "41d949eaae2ce352030ff6b2fe3e3bab74d36a7343e02afb99d705a04ab08a7f",
+  "results/v/gap-pilot.json": "2117ba59ed8e6be36406abb1fb228b357c06613333ae0000b89bf6f2a7d4b0ee",
+  "results/v/pilot-2-score.json": "b5157f4c66fbbc5c2268fc78ba9f37dc1f5d7d3b3ce7a65c6c2ae0a2af1b18ef",
+  "results/v/pilot-score.json": "4636b2482f52128d6764125f1fa527fa98711c85b4e29f0810ffcb057116af1e",
+  "results/v/reader-pilot-2-score.json": "b52f14a1623aec25efcc536e731db1ac5f5fe8cc6436bbe50f4169bb2c8efe2f",
+  "results/v/reader-pilot-2.json": "a4580c416025004fa08c4e4769182af07762e647b89ebcda115891eb6bcb0cbd",
+  "results/v/reader-pilot-2.lock.json": "2b28df9c5de381156f5ef3d10c43ce07ba9c98882fe2556be34e7a1cdf9d8f4c",
+  "results/v/reader-pilot-score.json": "751426af40cbafd79e5182d6b17a6178729604150e269904e043d0e668a6a152",
+  "results/v/reader.json": "8c112a6cca3d46b6e2a6e8744f7ab5b9d97154bbb38f2a1a11d42e90694de19f",
+  "results/v/reader.lock.json": "a320e43e494fb3712e8198532beaa7f7f3e035adb9f02a5cab01fcaec2fbd25f",
+  "results/v/runs/0/ADARGJULYH.grade.1.reply.txt": "4024b509720b38279193df9744f85740aa3d0fc9b350e88793419f2615b233fc",
+  "results/v/runs/0/BJGEEAGJUJ.locate.1.reply.txt": "31d0ecedeaaefca70fcb7694a0b856736a05edfe31330a9907496824a2c53e1f",
+  "results/v/runs/0/calls.jsonl": "4d5869f9d8f0a57ea8fb16f583101e98eface674bb2d562118c1578c40a62087",
+  "results/v/runs/0/KCJVDRWEPP.grade.1.reply.txt": "c26135e84338e5aa25bb987380fd31128048f0be2944448001e71f0f1d1260ca",
+  "results/v/runs/1/calls.jsonl": "5bacfed7f494e9844ecf39b2c3238b199d1e2adf0d6f009d174f9f1bb0860093",
+  "results/v/runs/1/CQNXYYMCBD.read.1.reply.txt": "e57835594960a3b2a04c06d5fa0bf4453133014450aa1f3f67272f4b4a9d1457",
+  "results/v/runs/1/CWVURJWDSD.read.1.reply.txt": "a7544d14fac21a739dafcb44cb2f5575dd9428cdcb93a807fa564d3168b4e419",
+  "results/v/runs/1/DVAWNKTQRN.read.1.reply.txt": "ca59248d026aa8ed03f5bad9ff4c4fc5f6fed032b1c35bd665f5fea5760b8a6c",
+  "results/v/runs/1/DWUXAKTNTH.read.1.reply.txt": "c5dfe79039a93a24ef38817a92c0eb7ce304540a818e3d66fb95ae4e6dde91e4",
+  "results/v/runs/1/DYBWEQESUM.read.1.reply.txt": "928086f11dc368def70ec727b0230786db1d4c5f5f918a24ecde19afe0bcae58",
+  "results/v/runs/1/EKUAUHKAKP.read.1.reply.txt": "b10a4a75a8039f522903dd24401ec5fb13a2be7273ab988e3d15cd4a8bf90f12",
+  "results/v/runs/1/ENWEGMGDKR.read.1.reply.txt": "a1f2793f4ece62a4d3193ea2b10377cc1ea989dd610057ac0171bc2fcf498ef9",
+  "results/v/runs/1/EVBUZPNLEW.read.1.reply.txt": "583ae6f342ad22c2ccd48cadc4a7d7796b69a2e55acf24fbe2ba175a4f660924",
+  "results/v/runs/1/GCKUQDGXKB.read.1.reply.txt": "5a93022febc9aca7491f80ad579536ecf823db6fadbfd9cabb3ea0e8795d0324",
+  "results/v/runs/1/JFFDUPDFUE.read.1.reply.txt": "abcb8493e6add136b075d980a67b2db1c9d966c0ce6b27703f460d581de9c58a",
+  "results/v/runs/1/KABYFLJHXF.read.1.reply.txt": "2cf9b06c01833ff706e322fe37202bd721fa90c6721e53fb0adfb9359286b909",
+  "results/v/runs/1/KJVAXWLBJL.read.1.reply.txt": "c62661a9a3e19e1b5e24c982c344ab191c4aafd6a2372a15e3d850640f20a410",
+  "results/v/runs/1/LJXBSPVSKH.read.1.reply.txt": "6fb3153310924686cf4d71490b065ec252b0417517239b25eef895343c16974c",
+  "results/v/runs/1/NJPPCGBTJB.read.1.reply.txt": "ff5566c9f9577dc2071b859234d2539acf1e7f487d6a0ee3ffd39d191cd43993",
+  "results/v/runs/1/NPTXARWZGR.read.1.reply.txt": "23d0f23b4dd7a4f5706a7bc1a91ad44804f9d6e95ba5bef3a7a426b7ee545947",
+  "results/v/runs/1/PMSUGVYGTF.read.1.reply.txt": "9e5ad2247b79f45fd3185fbd9ce4dd8211aeb6feaef77027f2890222baaa907b",
+  "results/v/runs/1/PNJXMLCNPZ.read.1.reply.txt": "375bd5b90fbb309bbb8550119f19567fd58e34107455028f649804103cc5cf2d",
+  "results/v/runs/1/UHECQWBGGS.read.1.reply.txt": "8bc77e7f4c7595897170627a327271e52c4c59c2a8cbacedb52e516ecc7c0d32",
+  "results/v/runs/1/VNUQZCCGPT.read.1.reply.txt": "168b30c8e9890deefe872f1fbcfdeaaa58da4e7f2c778d40a2a62bd7c3bad82a",
+  "results/v/runs/1/WVPHFKHKMH.read.1.reply.txt": "1c93da1ad63ca66f414f1446805ff97c0e68346392671ee90acb70211689a0d0",
+  "results/v/runs/1/YFDCYMGLZQ.read.1.reply.txt": "3bf38f78644bf0b7f49863c07851a439eb7a95a32b0bdab50483c0befe47f4a3",
+  "results/v/runs/1/YPDLWNBLHV.read.1.reply.txt": "4a23ab1ab0f292dca8fa7964f7bc1e9f8fe1cbb551fe43f51f0336dcd24374af",
+  "results/v/runs/1/ZXQYBWSNHR.read.1.reply.txt": "0e4b292571a0b2defd7f3e81818694feda9949758358eaae7c4311fe92ca93dd",
+  "results/v/runs/1/ZYZFKDCCAE.read.1.reply.txt": "2ca24c14dba1b0efcd02efda3c0883c31fabc4afe0dc456fbc733f4e45b2276b",
+  "results/v/runs/flank-pilot/calls.jsonl": "d4f821f465dcd0b32de1811fc61df2ac8184eed4a460b279772c7a5c0285b14e",
+  "results/v/runs/flank-pilot/DRWHTFPBDJ.flank.1.reply.txt": "08a11d8dbf3c4bd90a4054f1b96dc70a2224db1400e5ebf2ff361d869800719b",
+  "results/v/runs/flank-pilot/DRWHTFPBDJ.flank.1.request.txt": "b617e72370886846dbc3bc6326a25cc693ce61137289e8dd534df0d37e23bff6",
+  "results/v/runs/flank-pilot/DRWHTFPBDJ.flank.1.transcript.jsonl": "7a450cfbfc9572851f85febd66963b2154845ad6c113265fe3943560edf5dcac",
+  "results/v/runs/flank-pilot/DRWHTFPBDJ.flank.2.reply.txt": "604d06fd7448b2a4ba78f8e6b9ff975e1f20921b5f1e591970f5c2c97ea33a45",
+  "results/v/runs/flank-pilot/DRWHTFPBDJ.flank.2.request.txt": "b617e72370886846dbc3bc6326a25cc693ce61137289e8dd534df0d37e23bff6",
+  "results/v/runs/flank-pilot/DRWHTFPBDJ.flank.2.transcript.jsonl": "268bc128c466105b2cfdc28519386801770a7062e6be03c044e1f42fda2065d1",
+  "results/v/runs/flank-pilot/LNDRNMQMHM.flank.1.reply.txt": "ca2603191082309507ac7891b2d4d3d51b182528c230fffdfc1d1ca576eadbbf",
+  "results/v/runs/flank-pilot/LNDRNMQMHM.flank.1.request.txt": "342dcaf32492da17c548e23c1a291fe11df669fada038b2ee019589de6089c2c",
+  "results/v/runs/flank-pilot/LNDRNMQMHM.flank.1.transcript.jsonl": "cff777fba4ec463d41d394b6a8fb92bf5d969234ec41cfa748a5750b5f754840",
+  "results/v/runs/flank-pilot/LNDRNMQMHM.flank.2.reply.txt": "f7788bc24a6166adc82e147380f73c7580735971e74f0dab70b3dd2cde5b1179",
+  "results/v/runs/flank-pilot/LNDRNMQMHM.flank.2.request.txt": "342dcaf32492da17c548e23c1a291fe11df669fada038b2ee019589de6089c2c",
+  "results/v/runs/flank-pilot/LNDRNMQMHM.flank.2.transcript.jsonl": "ba377924d735cfac53277b2678146389819c8bc191da70f579ff67bc6d120b15",
+  "results/v/runs/flank-pilot/LTEECDFCVT.flank.1.reply.txt": "49dace6aa043d3060220cf05dff878830064ab5b1539ee82ce063e0b805a04f3",
+  "results/v/runs/flank-pilot/LTEECDFCVT.flank.1.request.txt": "1a10b0081e2520e395b27a7b6e3dd537d1d63ecbf4d14adc0c7ea39a58144dc6",
+  "results/v/runs/flank-pilot/LTEECDFCVT.flank.1.transcript.jsonl": "55c3b42abf2e86bfdc8950898cc18fbf5d0cafe994dee1ca765ecd7343322107",
+  "results/v/runs/flank-pilot/LTEECDFCVT.flank.2.reply.txt": "65b8538c1436b609f603ce520af94d5464b9a9bc3e25ca87852262886d2bb64c",
+  "results/v/runs/flank-pilot/LTEECDFCVT.flank.2.request.txt": "1a10b0081e2520e395b27a7b6e3dd537d1d63ecbf4d14adc0c7ea39a58144dc6",
+  "results/v/runs/flank-pilot/LTEECDFCVT.flank.2.transcript.jsonl": "27f11342f14f15e2b1389d0e1869ba320ad73b9de09705f3c0529061497accb9",
+  "results/v/runs/flank-pilot/RNETMUKMHP.flank.1.reply.txt": "ee61c37b2d3997fe2b5918cf8f0660c34300bf2d89c0801e084126cf4ab8a69c",
+  "results/v/runs/flank-pilot/RNETMUKMHP.flank.1.request.txt": "e42b9087d25dfcfaa68a50e6c31ace3befadfca9076eaa6dbb40721ffa81e0c7",
+  "results/v/runs/flank-pilot/RNETMUKMHP.flank.1.transcript.jsonl": "02d20e2772039cf01c27ff344f725cd3ffa8353c5d1647193a38ae2d62442289",
+  "results/v/runs/flank-pilot/RNETMUKMHP.flank.2.reply.txt": "63376410ba915931cb8e8fb126cb1055f4152003e190244b2965f25d280f376d",
+  "results/v/runs/flank-pilot/RNETMUKMHP.flank.2.request.txt": "e42b9087d25dfcfaa68a50e6c31ace3befadfca9076eaa6dbb40721ffa81e0c7",
+  "results/v/runs/flank-pilot/RNETMUKMHP.flank.2.transcript.jsonl": "c6c9e41eefedbfeb8c74461f8d3c3efbbe77f082568c73b0d60cf9c3762af12e",
+  "results/v/runs/pilot-2/calls.jsonl": "8f038095e0c5d33c2a36d1821096f4f806d6721f613e1c2a42ab9aef8e0c1254",
+  "results/v/runs/pilot-2/PKCVAJBKLK.grade.1.reply.txt": "0b2f4271eb80011de3a9b6419036f9223fd8c44191c010664d8de2091e9c4870",
+  "results/v/runs/pilot-2/UJYFVTTKCY.grade.1.reply.txt": "83d99ed4bbad5a69067a19092d7f83ffa6d6be857f736c768d5b644725204029",
+  "results/v/runs/pilot-2/WLHGLHUSFX.locate.1.reply.txt": "5b0debae9d9430bf5b5eedc3e8fe48a1682b5156d8640ddff6ba793c7394a389",
+  "results/v/runs/reader-pilot/calls.jsonl": "797218fa00772b1d37e6250db134b020d88c279d507893ba322e19aa9c860ecb",
+  "results/v/runs/reader-pilot/ULWPLDSEJS.read.1.reply.txt": "246a3c1fc5b6e8c1ac96978cd77bf59c298ab6a8941e57d6156724855203a92e",
+  "results/v/runs/reader-pilot-2/calls.jsonl": "8a9709123ce0c4b67488a5d8929eb2af9c8d9d7a68b2e9a6b50fe96e220ef530",
+  "results/v/runs/reader-pilot-2/LWQVVMBCSN.read.1.reply.txt": "aecb811bc0d03711cfa93d8a0ec023669d0f2ac69636d34839a72a5ac15e1f4c",
+  "results/v/score-1b.json": "26e2e892b4f6f45ef561fcf17cea855d759d827ae3a08e1062c9ca6bed0207b0",
+  "results/v/score-3.json": "2f62331e2ef41a23943ef3167105c183cf5fd9701330d7c222593aa6d5a2cfb9"
+ }
+}

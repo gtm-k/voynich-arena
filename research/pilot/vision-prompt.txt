@@ -1,0 +1,12 @@
+Transcribe handwritten text from five manuscript page images into the EVA (Extensible Voynich Alphabet) transcription system. The images are attached in the order P1_top, P1_bottom, P2_top, P2_bottom, and so on; the same files are in the working directory.
+Each page P1..P5 has two overlapping images, <page>_top.png and <page>_bottom.png (the overlap is about 8 percent of the page; do not transcribe a line twice).
+
+Rules:
+- Work ONLY from what you see in the images. Do not search the web, do not open any other file or folder, and do not recall a published transliteration. Do not try to identify the folio.
+- You may crop or enlarge the images if your tools allow it (read-only).
+- Basic EVA, lower case: a o e i n m r l s d y q g x k t p f, ch, sh, and benched gallows ckh cth cph cfh. Use ? for an unreadable glyph.
+- One manuscript line per output line, words separated by single spaces. A drawing that interrupts a line counts as a word space.
+- For P1, P2, P3: every line of text. For P4 and P5: only the first 12 lines.
+- After the text of each page add one key "picture" with at most 40 words: what is drawn, only what is visible.
+
+Final answer: ONLY a JSON object, no code fence: {"P1":{"lines":["..."],"picture":"..."},"P2":{...},...,"notes":"how you worked, any lines you are unsure of"}

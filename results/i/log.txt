@@ -1,0 +1,42 @@
+Step 1 | 2026-12-17T12:28:20.600+00:00 | Code, tests and two result-folder settings. All 27 tests passed. Ruff, mypy and arena verify passed.
+Built by Astra (gpt-6.3-astra)
+Base 013150b, branch feat/phase-12. No commits. Git could not create PROJECT/index.lock (Permission denied).
+Tests preceded implementation. Collection failed on three missing modules at 2026-12-17T12:18:17Z.
+Each row gives UTC modification time, SHA-256 of file bytes and path. The log omits itself.
+2026-12-17T12:25:17.956+00:00 d551074a30e2a306ad867cb4c0d0d1f4aa95e0df537bb3466a7d652ff6a100da .gitattributes
+2026-12-17T12:25:19.765+00:00 febc4a3f124919475e2b7c136cae093666f3be4b789e3558e905fd5d74f3b575 pyproject.toml
+2026-12-17T12:18:56.616+00:00 e1c79d027126b4bfcf737d3038da352e336a583908b039bd8313a132f6e32e07 routes/i/__init__.py
+2026-12-17T12:23:38.131+00:00 7775e54f7256a0f102da3c68dd365d8445c8d0f9cbe15b1f9b1e9a235b526ca0 routes/i/__main__.py
+2026-12-17T12:27:14.543+00:00 a998e35d2b0c7528f0bb8cb621c3e50ba93bf013040846a41048c3479621438a routes/i/checks.py
+2026-12-17T12:20:49.141+00:00 fe3be11214063059cbb323b3c3996576db0a89433a5a2c8c3ca033e1e04d3d36 routes/i/families.py
+2026-12-17T12:22:17.195+00:00 4f250b0ad724d0796f5bdc41c2030601957859e8d5de71578ed4774e0bec8e09 routes/i/lines.py
+2026-12-17T12:27:16.028+00:00 7309811b7ddf1152c65cdbc6168b0a195f697bd66cb12d5e843bed1609621a8c routes/i/report.py
+2026-12-17T12:25:14.928+00:00 80e458c14a61e26d0437083cf51353a5c1ec432885a9cb2a7f407ec0f2e7d75c routes/i/run.py
+2026-12-17T12:19:37.734+00:00 b0859a88e87c119c652f0ed552dcf78c15be5678a87023786083297dcf862e7e routes/i/score.py
+2026-12-17T12:17:40.410+00:00 2d22e44ad5634a609c65eeaef7844ab1d08776a1e1249dda10cdcda76c4e2d3d routes/i/tests/test_checks.py
+2026-12-17T12:27:13.237+00:00 2a01d545b999d73994970f341531de1f7efae07c2ee633b3f6d56a8e372a9b12 routes/i/tests/test_families.py
+2026-12-17T12:25:16.162+00:00 29f0948653871fd2a0e77ff9bd2251cca31d13a1241006e3a1c9d57186217d87 routes/i/tests/test_measure.py
+2026-12-17T12:25:47.016+00:00 816aa848bf39db1a9eb80b27ba61cb8ba66936adebefe07addfc296d61965946 routes/i/tests/test_pipeline.py
+
+Step 2 | 2026-12-17T12:29:20.076+00:00 | Choices, seeds and reproduction instructions fixed before scoring the manuscript.
+Built by Astra (gpt-6.3-astra)
+2026-12-17T12:29:13.878+00:00 ccf7a2d00477c22de0ee94985120dd1b854ce423f383da76e3ff17c2045d3fd9 results/i/README.md
+
+Step 3 | 2026-12-17T12:29:36.720+00:00 | The four reference checks passed through the production scoring path. No manuscript score yet.
+Built by Astra (gpt-6.3-astra)
+2026-12-17T12:29:30.373+00:00 779effd77f5bcb69de1c25a9227e8399357fd3fc69f169742808fad10c1bf0ff results/i/checks.json
+
+Step 4 | 2026-12-17T12:31:22.667+00:00 | One serial run for the families and manuscript. Started 2026-12-17T12:29:46Z. Finished 2026-12-17T12:31:12Z.
+Built by Astra (gpt-6.3-astra)
+2026-12-17T12:31:11.700+00:00 a684c2270ece816daba474b623da18da33866300062358a98365f458e4ab4530 results/i/draws.jsonl
+2026-12-17T12:31:12.217+00:00 b25c25d0b12d2dd0d9062426788073dc60bcc3ec15f28bbe329f43d43956e2e7 results/i/findings.md
+2026-12-17T12:31:12.215+00:00 53d2aefc4ffcdd085334d8bc8da94ea5b6c2318e816bd4cef756e809e39740e5 results/i/summary.json
+
+Step 4 display copy | 2026-12-17T12:33:43.414+00:00 | HTML from the stored tables. No new scoring.
+2026-12-17T12:33:25.623+00:00 59b2ecfb72b8007c61f7feb661e25b732c6806935d676ef397199961279bca5c results/i/findings.html
+Final verification | 2026-12-17T12:34:56.385+00:00
+ruff check . | All checks passed!
+mypy arena routes/i | Success: no issues found in 48 source files
+pytest -q routes/i | 27 passed in 1.38s
+python -m arena verify | 25 required files, 0 faults
+520 draw-form records. All 144 comparisons matched the stored scores. Each of 16 intervals had 2,000 valid draws.

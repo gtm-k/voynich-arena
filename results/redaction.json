@@ -1,0 +1,2977 @@
+{
+ "date": "2026-12-18",
+ "rules": {
+  "home": "Replace the user's home by HOME, ignoring case. Include drive and Git Bash forms, slashes, escaped backslashes and URL separators. Keep the URL scheme.",
+  "user": "Replace the remaining account name by USER, ignoring case.",
+  "project": "Replace the project path under Documents or a local Git worktree directory by PROJECT.",
+  "session": "Replace the local temporary path through the numbered Claude session and scratchpad by TEMP.",
+  "local": "Replace the remaining local application data folder through Local by LOCAL.",
+  "archive": "Replace the private archive and its entry, a session filename or the seal folder by ARCHIVE."
+ },
+ "files": {
+  "results/d1/calls.jsonl": {
+   "original_sha256": "93352ecc2ceb0ca5518d9bf028903d4582018a065d682a10b2246c42defa2c24",
+   "released_sha256": "63b17902a3dd59a07213066325dc314674b2f105bf9bec031850cf112f264b68",
+   "replacements": {
+    "home": 3,
+    "user": 0,
+    "project": 3,
+    "session": 0,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/d2/join-start.json": {
+   "original_sha256": "e8d3c9828b483686a62281923ead177631e51f5627063c142b652698fbc4db06",
+   "released_sha256": "47854a4d37c159ed363dd3943c4347c8f4827c9b091e36257602f9a1d6729e07",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 0,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/d2/log.txt": {
+   "original_sha256": "1ddd802fb0443f17a1e5cc26946dde61dcc1ff6622683cafc5d3a5f92c4d83a4",
+   "released_sha256": "a79934fdc65de2335686191fd868fbfe46769d06c0c21e91fe4950f7b6350725",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 1,
+    "session": 0,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/d2/map.json": {
+   "original_sha256": "80fe675fe482e7b76b4de18b98293889f507481471a453f852147fc22c5a6a50",
+   "released_sha256": "d5406a7f2d217c714adef9def50a3d26d9bdbf8f7596a788d40609e83b3230fb",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 0,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/d2/power.json": {
+   "original_sha256": "c9888c76c1eb428fdefcdaade79a1b251e076dbc0134a03d5c87f7787ba20db1",
+   "released_sha256": "b76c160ad695e7d0d69e5af3b02448004f79acb3bc797ae7bd03ea71bc6af08c",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 0,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/d2/pre_join.json": {
+   "original_sha256": "a71fab06403931239f392997497cdfbf7c344a16d01aa14a893d6dd0f5dc07ad",
+   "released_sha256": "bb09d08d5438664977ed2f9f1b24f7322561eacf6425e08feb0e6cf4d5d685f3",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 0,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/astra-2/01/f-astra-2-01-1.astra.1.request.txt": {
+   "original_sha256": "0549ed080b660934d52df484bb667b32a437dad1d9426cf2a6d81ded8ffafc2a",
+   "released_sha256": "113261640f8e3add1dbb2c7ec9d3f8416a833b6c722c7ff23db744f0f800de7b",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/astra-2/02/f-astra-2-02-1.astra.1.request.txt": {
+   "original_sha256": "647de81e3fb6d187ec6ebd0e590c3e086ff5f02f34252fd51220c4db1aa3a200",
+   "released_sha256": "ffd96337c323cee167e9bfa38123e5b38a91aa46f47e7bf9d8c259b3892f7df0",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/astra-2/03/f-astra-2-03-1.astra.1.request.txt": {
+   "original_sha256": "ab0b48706b1afb96b9fc7b5f470793e63609dbd32768e82b2ea52ce26ada51a6",
+   "released_sha256": "02f2c862d1a5fdd0ba9019a2ce7818622aa797ebe045d4471004db60319c437d",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/astra-2/04/f-astra-2-04-1.astra.1.request.txt": {
+   "original_sha256": "bb35ba9f1b088dfb97abf9b78854682200c69d0c4c13693f173fe0f41c46f900",
+   "released_sha256": "6169dbb8d6501fedfda723a40ca36f2b596f5295c75d3d07762deca947eff3c0",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/astra-2/05/f-astra-2-05-1.astra.1.request.txt": {
+   "original_sha256": "472a8a72a5859d77d96d1a8ead57715448c7a63e5175db53a61239cdc2422346",
+   "released_sha256": "25cddb38883516672559ab7548e78ff19d3cf3b3a73f999947dc477c80e2c0ea",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/astra-2/06/f-astra-2-06-1.astra.1.request.txt": {
+   "original_sha256": "60a43040567a3cd0f2e73eec31eed9d172cab92e872b12b4ecb16560b3b14708",
+   "released_sha256": "0cdc3f7824b47b3e1f361ef72d55ee552bffbc71e37e29ca204ada2676ba770b",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/astra-2/07/f-astra-2-07-1.astra.1.request.txt": {
+   "original_sha256": "bf35bc2082c7736a344bfd0b1edb42def7c874d53fe460b245ce446f8c228ad5",
+   "released_sha256": "2130a10388714f3da4892b683f0f017b2cef9aee5ad4a3e3010c646dc94a09cd",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/astra-2/08/f-astra-2-08-1.astra.1.request.txt": {
+   "original_sha256": "0473a889a97cb5da690af33a00c5714a23ecdc18c54ec99bdf6ea5e0cc2c7a8b",
+   "released_sha256": "3ac54dc01566a5c3a22e68fa26768b593fdc8637aefa7385b414d8afc5a024fc",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/astra-2/09/f-astra-2-09-1.astra.1.request.txt": {
+   "original_sha256": "21855e31350679d1c0be5156a8f616c957eeeccf2f1a6daf1e7b8ffb5ac46f93",
+   "released_sha256": "e69e954e338800cca574c211cda8ce518b846a081cbd4b26f88708d5c00839e9",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/astra-2/10/f-astra-2-10-1.astra.1.request.txt": {
+   "original_sha256": "b204bbb0d98c857936040b6b2db93503179cd2e9f45e431afabe34cd07497dcd",
+   "released_sha256": "651d1106952d100d2639fc7cb1ea5894c77e6f3dfa374f1011735dfde0ca8b43",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/astra-2/11/f-astra-2-11-1.astra.1.request.txt": {
+   "original_sha256": "45a7349261dd9d4d9ff4d50a939b0b8af001fc6353dddd6db90ba7ff21ed0ba6",
+   "released_sha256": "9d370a028d603d0be6b0018274788dfac459af9f5906816aab925ed9e5bc35f5",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/astra-2/12/f-astra-2-12-1.astra.1.request.txt": {
+   "original_sha256": "9dc4c7f32cb81d633eed2925997dfa1e3bf101b29a5468cdf68226f5bc344b16",
+   "released_sha256": "6be0c978e698aa31aeab202935276cbab35ef6f3fea1a07b6da2320e754ec24e",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/astra/01/f-astra-01-1.astra.1.request.txt": {
+   "original_sha256": "98fa612acc2c50e6302ba02548ff171c561dda7bda12900377e158664326b869",
+   "released_sha256": "18cba2e5ceb3db95299edde3c4b3055d3532576191c31eb4e71cc833a83d108f",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/astra/02/f-astra-02-1.astra.1.request.txt": {
+   "original_sha256": "b6cf9465514930efaf5ae3b4718029ba8da2d15a18c5aad4e7fb85905559d404",
+   "released_sha256": "3a19651303f351869b20c22a8ebe0931f0a491c6d93bc411f9a266dff2284d96",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/astra/03/f-astra-03-1.astra.1.request.txt": {
+   "original_sha256": "f03f79813d78832f26996e74bb85daf0262c9f96b6df7fe291b9d747ba4d84b9",
+   "released_sha256": "725cf7a06c297a3d1ebe727a658972178b7ebed3cdfba61848f8bf3e2b959dfe",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/astra/04/f-astra-04-1.astra.1.request.txt": {
+   "original_sha256": "8ed279275268b281e38d16d263e70921465b74f57a044d3611378044271b5eb1",
+   "released_sha256": "a4a978e4e32c862722e60b6ebd780769ae2b48497baff84ca9d1fc7c1d9f9fc2",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/astra/05/f-astra-05-1.astra.1.request.txt": {
+   "original_sha256": "6264b1944e7df7cf8e9c6afc4b371d4b2eda4e229cd57fc7c7fcc38050d3a330",
+   "released_sha256": "c1c4da5ac686f8d5a277e17bf8c5f4d173e0ec9b1692422b69efa38b9132ad36",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/astra/06/f-astra-06-1.astra.1.request.txt": {
+   "original_sha256": "99ecdd2e04a16fc3af3fc73a0afc194101c1065184335fab24c417f69362de54",
+   "released_sha256": "346916cbc03022a7045a931804b62b8b9a716f734f36b61f72bb2563898aa43f",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/astra/07/f-astra-07-1.astra.1.request.txt": {
+   "original_sha256": "b7545dde85fc40d09d62684f06945a9c24bd9280088eaaf3d0b97778b7cb98a1",
+   "released_sha256": "c07a2c4def2d6b03e26e29b584262613a006e4416c228d920ef4800b6e83146d",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/astra/08/f-astra-08-1.astra.1.request.txt": {
+   "original_sha256": "24d0a85f94270f3aac958b926c269e60efa5c8591e3e0b53ed5dda5f605f13d3",
+   "released_sha256": "068f748b9c11f016c44c892fa5251eb8db35327e09087cb867ceeb5d722199cd",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/astra/09/f-astra-09-1.astra.1.request.txt": {
+   "original_sha256": "f9d21dacf6d5ad55de2ccbd2e329062285bf6fc7b0876d0ca8f831ae21ce7d37",
+   "released_sha256": "1783e6384044fddec947f76f54b7d3ba00d2a1331a93704cd71b28f8a5df790f",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/astra/10/f-astra-10-1.astra.1.request.txt": {
+   "original_sha256": "c96b3497af45b4558e799e539d78b881e84b911fc3d3623a0a1ba357be8fcc6e",
+   "released_sha256": "ee0bae45d0b995148933019296459a72226684283f18b54e6d88b81ff734aefa",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/astra/11/f-astra-11-1.astra.1.request.txt": {
+   "original_sha256": "823986e73a5c3098c9e15b226a1624e8c3fdba5d9f627c5062d769792920580a",
+   "released_sha256": "9f1f9f05ad5670144df9ec6faba468d178b6a2cb64e585e7ad0e57fc18e74c18",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/astra/12/f-astra-12-1.astra.1.request.txt": {
+   "original_sha256": "c816eb03cfcf828b0941ab706ee70cca3ec8b654cc319e09d2ef71a9ab3b535b",
+   "released_sha256": "e9ef2c2fcb751b894f875f6dddedcd5069c6e19a401a2e0f677b8575be89a0fb",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/findings.md": {
+   "original_sha256": "452ba5764ce3277206023c576a7bf6670f9de91c0776cfdf2ae6c1a926e4eecf",
+   "released_sha256": "98bd50187f1ea60380b4ea4df4eb8cef7545067b79722ce660160ee529d0f3ba",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 0,
+    "local": 0,
+    "archive": 1
+   }
+  },
+  "results/f/packets.json": {
+   "original_sha256": "a3ca8ddb4f4828d5fc978ab3d95a7d5d93d2629786f5a917c0338791780b1d09",
+   "released_sha256": "b1dc65f1662c0bddd559ddfbb1714b0bd241674c710851b6794b056c231b3a54",
+   "replacements": {
+    "home": 24,
+    "user": 0,
+    "project": 0,
+    "session": 24,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/parked.json": {
+   "original_sha256": "183fc84a8e25cb099e47553101fcc56b05afa779a3173ba7854e47553522be91",
+   "released_sha256": "5427cd36d05dfc5b4140dd2d6b86e033cb8b264e82a527496e4270395c0ac15f",
+   "replacements": {
+    "home": 1,
+    "user": 0,
+    "project": 0,
+    "session": 0,
+    "local": 0,
+    "archive": 1
+   }
+  },
+  "results/f/pilot/1-01/pilot-01.astra.1.request.txt": {
+   "original_sha256": "00e65d4ba9de0ee26899ed3f1f91f201565dcbec4113bbc35114f5eb39f0d293",
+   "released_sha256": "1fede5ba7eb02c4a8f7ed0fd5f25ac63be1f7f0fd7cfeb43cbf26b1e7abcf63c",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/pilot/1-02/pilot-02.astra.1.request.txt": {
+   "original_sha256": "13c3bd88fa0eb7388e9f5583e08bd6d1ead150957bdfb4b92a651b11ad48e5de",
+   "released_sha256": "80a53afdd2c5711b84dc9f068a397198b3d5886ca2eb9b622c9b53cad1016782",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/pilot/2-01/pilot-2-01.astra.1.request.txt": {
+   "original_sha256": "e1cecd5ad72a06732e861f677160b3a3435317d54d448d2fbd83bb025d860ce5",
+   "released_sha256": "d83dc715cff5a6e51247bf89e479f560877a69eb1bd970382a672ece7f7b0e83",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/pilot/2-02/pilot-2-02.astra.1.request.txt": {
+   "original_sha256": "a0b141d10d91577d1815733d645c66566703b17ec18499ada7141d20217da6e3",
+   "released_sha256": "11da651665996d83b8587b70c51eaf1e5eeec6a7a2666fd34d793d46f7c9dace",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/pilot/3-01/pilot-3-01.astra.1.request.txt": {
+   "original_sha256": "03ec275a248dcacca327173e013585a9f9704d45fdc9ce102b1cc484cf125098",
+   "released_sha256": "0e87dd74cced0227262c2b408479e270f09feee1c64278bb9dbe44ee72cd3ba0",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/pilot/3-02/pilot-3-02.astra.1.request.txt": {
+   "original_sha256": "ca73c7ddb71971e6abf1658b0767a07742a616147b48182f40c0770c6940ba3b",
+   "released_sha256": "b0cc503caaf339a6b54f78299fafe5d7fb72034e422fe6eb0cc227e9ee229071",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/prompts/astra-01.txt": {
+   "original_sha256": "98fa612acc2c50e6302ba02548ff171c561dda7bda12900377e158664326b869",
+   "released_sha256": "18cba2e5ceb3db95299edde3c4b3055d3532576191c31eb4e71cc833a83d108f",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/prompts/astra-02.txt": {
+   "original_sha256": "b6cf9465514930efaf5ae3b4718029ba8da2d15a18c5aad4e7fb85905559d404",
+   "released_sha256": "3a19651303f351869b20c22a8ebe0931f0a491c6d93bc411f9a266dff2284d96",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/prompts/astra-03.txt": {
+   "original_sha256": "f03f79813d78832f26996e74bb85daf0262c9f96b6df7fe291b9d747ba4d84b9",
+   "released_sha256": "725cf7a06c297a3d1ebe727a658972178b7ebed3cdfba61848f8bf3e2b959dfe",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/prompts/astra-04.txt": {
+   "original_sha256": "8ed279275268b281e38d16d263e70921465b74f57a044d3611378044271b5eb1",
+   "released_sha256": "a4a978e4e32c862722e60b6ebd780769ae2b48497baff84ca9d1fc7c1d9f9fc2",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/prompts/astra-05.txt": {
+   "original_sha256": "6264b1944e7df7cf8e9c6afc4b371d4b2eda4e229cd57fc7c7fcc38050d3a330",
+   "released_sha256": "c1c4da5ac686f8d5a277e17bf8c5f4d173e0ec9b1692422b69efa38b9132ad36",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/prompts/astra-06.txt": {
+   "original_sha256": "99ecdd2e04a16fc3af3fc73a0afc194101c1065184335fab24c417f69362de54",
+   "released_sha256": "346916cbc03022a7045a931804b62b8b9a716f734f36b61f72bb2563898aa43f",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/prompts/astra-07.txt": {
+   "original_sha256": "b7545dde85fc40d09d62684f06945a9c24bd9280088eaaf3d0b97778b7cb98a1",
+   "released_sha256": "c07a2c4def2d6b03e26e29b584262613a006e4416c228d920ef4800b6e83146d",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/prompts/astra-08.txt": {
+   "original_sha256": "24d0a85f94270f3aac958b926c269e60efa5c8591e3e0b53ed5dda5f605f13d3",
+   "released_sha256": "068f748b9c11f016c44c892fa5251eb8db35327e09087cb867ceeb5d722199cd",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/prompts/astra-09.txt": {
+   "original_sha256": "f9d21dacf6d5ad55de2ccbd2e329062285bf6fc7b0876d0ca8f831ae21ce7d37",
+   "released_sha256": "1783e6384044fddec947f76f54b7d3ba00d2a1331a93704cd71b28f8a5df790f",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/prompts/astra-10.txt": {
+   "original_sha256": "c96b3497af45b4558e799e539d78b881e84b911fc3d3623a0a1ba357be8fcc6e",
+   "released_sha256": "ee0bae45d0b995148933019296459a72226684283f18b54e6d88b81ff734aefa",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/prompts/astra-11.txt": {
+   "original_sha256": "823986e73a5c3098c9e15b226a1624e8c3fdba5d9f627c5062d769792920580a",
+   "released_sha256": "9f1f9f05ad5670144df9ec6faba468d178b6a2cb64e585e7ad0e57fc18e74c18",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/prompts/astra-12.txt": {
+   "original_sha256": "c816eb03cfcf828b0941ab706ee70cca3ec8b654cc319e09d2ef71a9ab3b535b",
+   "released_sha256": "e9ef2c2fcb751b894f875f6dddedcd5069c6e19a401a2e0f677b8575be89a0fb",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/prompts/fable-01.txt": {
+   "original_sha256": "9bb75d50fc8116703e8c4fba52b6ce0c0a20177079c6891892f8ad3209fd60a3",
+   "released_sha256": "39c83cbeb08a999f1a4d9fa86597eb97c0a412790daee94ab216dd601a0c54d7",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/prompts/fable-02.txt": {
+   "original_sha256": "636808ca2eb7379678d9cec7e1f4a4357d633df6627625c1681fb4ada73d6e45",
+   "released_sha256": "284b8f5090ab8b2e1686fdfca8fbd6c477d460c4d912de203cc760d94e31c8a1",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/prompts/fable-03.txt": {
+   "original_sha256": "2b7c5245cb2013a25817bcd2afa2302e397b57e6a3c533a321ffbc35c022940e",
+   "released_sha256": "13466c2660b02c50dee1c4da64b001cc8742bc84e2854b8d230135537024a197",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/prompts/fable-04.txt": {
+   "original_sha256": "b08ca8b58ef164a157396d32fa926db0fc690ed1cf751e2ced21a96ab43f8428",
+   "released_sha256": "2ed2976d41d221ae178e5d24c4975db9598b257e9f9d98296b02cad56d320556",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/prompts/fable-05.txt": {
+   "original_sha256": "340d4ac0ce8e760d89e2e60be7e833039a92ff028736369266abef502c38d33f",
+   "released_sha256": "e7774812735528094c33d9a417d558ad0578ee4b30ad38775cbcc6332b9313b0",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/prompts/fable-06.txt": {
+   "original_sha256": "99013852e691e8987b4c5fc643147d91f1be36f63fbcde41477fba108cd8a00f",
+   "released_sha256": "2f4b32d3bc588e4027bc3f6c21f5ff530119b4be528d4d573f4bf381c0e8868a",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/prompts/fable-07.txt": {
+   "original_sha256": "c656941568e3f1d59dcf142c81fed730a31d166f2d8bb9ac90c978cc94685206",
+   "released_sha256": "e9fae92d35028e492b5d9354f2c6140a54604cb144966774ea3a1091954b4b48",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/prompts/fable-08.txt": {
+   "original_sha256": "1705f31c5e583c0f06d198db71b0ced346027a131d249254eb28bc5a483cbc0f",
+   "released_sha256": "d93884c2c0a51dea5a380da65500ba7199ab4253cbdef70532f2b3cd9683711d",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/prompts/fable-09.txt": {
+   "original_sha256": "c9efd636d50fccda3218a27051ad8a0b2038161dd1d0b7e8ec641fd4229db7a3",
+   "released_sha256": "03a8b096867223267558b5cb124a4632625b7914ab7ab375696a8636856bbe12",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/prompts/fable-10.txt": {
+   "original_sha256": "73aad0931bafe333b1b67273d02e3fe6f1064d5dfa031abc9a02a856d2e7d2ed",
+   "released_sha256": "e3eb67241df0a883300f4ee280ef713768083381bbbed711ff15f8e4a2498200",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/prompts/fable-11.txt": {
+   "original_sha256": "f01ee03904e3c3b812898a7ab031819c2f4716d260473702cb668c695fbe4161",
+   "released_sha256": "9d9e0a221070c23bb07b2ec30755ca55d7df4ed0e60c951e7b3b9be38d38291c",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/f/prompts/fable-12.txt": {
+   "original_sha256": "c56b06b6abd47646ae93bab3a11cefc39b848a11df991f1d1f2bdf75d748285f",
+   "released_sha256": "b9db7365b54d52bdb4a185659c38a3fa57dbe6bedd2e13cfb19ed6264dac63dc",
+   "replacements": {
+    "home": 4,
+    "user": 0,
+    "project": 0,
+    "session": 4,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/README.md": {
+   "original_sha256": "7944a00bc0be95bc6f69e89d2f6aaaf0a0acbf27940c279690c0c4e4576533f6",
+   "released_sha256": "9e93e59c677b9678bf5123ce2a1238551ea0f001449a461c06dde154300aeb93",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 0,
+    "local": 0,
+    "archive": 4
+   }
+  },
+  "results/h/astra/frozen.json": {
+   "original_sha256": "527f96a9bff99a668baf9fa4a046590d34c08820de541a7fc9cd13ac1c03eac6",
+   "released_sha256": "9d450ef89d6638931cf502dfb035f7fc4536833b3303ae39e74e22c3a3af7867",
+   "replacements": {
+    "home": 1,
+    "user": 0,
+    "project": 0,
+    "session": 0,
+    "local": 0,
+    "archive": 1
+   }
+  },
+  "results/h/astra/logs/files-opened/1797495412551291200-6132.txt": {
+   "original_sha256": "046194b16283115248ed2f2d76202c88a8357122846c534b98bb446cc335bc3a",
+   "released_sha256": "2376cf376f3394a689fa3def81186db34c0dec7909a751e791093b68456df7fb",
+   "replacements": {
+    "home": 84,
+    "user": 0,
+    "project": 0,
+    "session": 84,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797495413779233700-17948.txt": {
+   "original_sha256": "9731b135ae3500a56e6cc08dba11770813d173f8563445bea52adabb3f13c26b",
+   "released_sha256": "2ff09f278a74bc1a0b8299418c56d2f2ec587904722f527a78499d76cf94804c",
+   "replacements": {
+    "home": 107,
+    "user": 0,
+    "project": 0,
+    "session": 107,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797495516409564500-47600.txt": {
+   "original_sha256": "dc79f98513961e3b806c11b789310c484eab03e84bdfe6ed0254ba70c68991ca",
+   "released_sha256": "11c3ca73d2b380f3b618a36c7bf66292d7d6894c5b26e348cdf4b8c4baf20184",
+   "replacements": {
+    "home": 28,
+    "user": 0,
+    "project": 0,
+    "session": 28,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797495595297676700-7044.txt": {
+   "original_sha256": "3facdc22303dd88c8c2c56b8e3762cbb9ca6d384fc9c191be20e0a3db7939f77",
+   "released_sha256": "c899a4c98211acd16e3c10651deb34bdb41615b337ea6c073f9da7c6d014be0a",
+   "replacements": {
+    "home": 34,
+    "user": 0,
+    "project": 0,
+    "session": 34,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797495612493533100-55204.txt": {
+   "original_sha256": "e4c40b4452b99c90bbb3210443e52a2d31d847f20804f8d3699753da0847bb63",
+   "released_sha256": "b49b80f4d9fb3fb90832dde65a09583e37a72ba511d72000aa7df439b50582d5",
+   "replacements": {
+    "home": 35,
+    "user": 0,
+    "project": 0,
+    "session": 35,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797495690932604500-3852.txt": {
+   "original_sha256": "bfb10dc5ee168d1749339be2a6d2845e2b1aa52dd9b6630c69e4c3a54037df5b",
+   "released_sha256": "75607e12ed0a8e62ccf6f72c340872eb4279c258283e3084f4d88d286bb8c88d",
+   "replacements": {
+    "home": 48,
+    "user": 0,
+    "project": 0,
+    "session": 48,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797495730981531200-70736.txt": {
+   "original_sha256": "ceb26f6f616ef11a15b9c816b7de923802c69ec3d147eb49f5063c8f0e607208",
+   "released_sha256": "71c09c626a75434956f9efc9e0ee57b6b601138c58d932269794a5412b6abac1",
+   "replacements": {
+    "home": 45,
+    "user": 0,
+    "project": 0,
+    "session": 45,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797495764386360700-64876.txt": {
+   "original_sha256": "380a27fa860870fa7ea8fd6b908f90d75a2269ec4c4a22ac7a13dedecbb0e4d2",
+   "released_sha256": "bc469251c0451723986d12bb172d06f1efd1ef88c84202423ca7eb68543b27d1",
+   "replacements": {
+    "home": 25,
+    "user": 0,
+    "project": 0,
+    "session": 25,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797495765093048800-64964.txt": {
+   "original_sha256": "fd58d8e0f2cfddc8e35608f1c45a087d56d368f4945fb41b559898dfacc6d43d",
+   "released_sha256": "3d667f76754b58934ea3b8ba1cba3d66ad50253092747eff8160f615076eedd1",
+   "replacements": {
+    "home": 26,
+    "user": 0,
+    "project": 0,
+    "session": 26,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797495795739678600-42316.txt": {
+   "original_sha256": "7b6398ae61104bfb7eb3ecc6622f5ef09e7aabf2ea4fd794829db8b7f373fdc4",
+   "released_sha256": "cd08139d27e11ff2ff0f6628d40aa4b05915f7d7bbe01b4f0d13a748fd1f672e",
+   "replacements": {
+    "home": 25,
+    "user": 0,
+    "project": 0,
+    "session": 25,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797495840442541200-42136.txt": {
+   "original_sha256": "39586f10a9c84c606e8cc4beeb27d0ed49371365e29eb5e880d1d0af15af07e8",
+   "released_sha256": "2377b8004dc2ad5b4da2388e56d036dfb147037925aa674edb32bd89b7945911",
+   "replacements": {
+    "home": 29,
+    "user": 0,
+    "project": 0,
+    "session": 29,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797495852500524400-30864.txt": {
+   "original_sha256": "7b6398ae61104bfb7eb3ecc6622f5ef09e7aabf2ea4fd794829db8b7f373fdc4",
+   "released_sha256": "cd08139d27e11ff2ff0f6628d40aa4b05915f7d7bbe01b4f0d13a748fd1f672e",
+   "replacements": {
+    "home": 25,
+    "user": 0,
+    "project": 0,
+    "session": 25,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797495905230228900-7900.txt": {
+   "original_sha256": "29b9189f06c410cbef08b5975768672aa778b60d34d911a0ab99f3140d5957fd",
+   "released_sha256": "fc1dd0bf5ac751b31842fb64525764d7f32a824fd2387f45a6b82909c4425651",
+   "replacements": {
+    "home": 93,
+    "user": 0,
+    "project": 0,
+    "session": 93,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797495939198213400-5860.txt": {
+   "original_sha256": "c02db3882bde011d84200baa044b80d82badeb2e84a1e07a5568ef2fc32fb714",
+   "released_sha256": "c48bdb6e7b38670bd8ae73d7ea8b2da13365d05d52441bd71aef4627cfe4674b",
+   "replacements": {
+    "home": 33,
+    "user": 0,
+    "project": 0,
+    "session": 33,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797495978458549500-49176.txt": {
+   "original_sha256": "d02c1ebd9abb7fd63c556407f9c6db6c33a7fe95f2faf0b5e4839565a6946347",
+   "released_sha256": "397d3e6f7debad20d4e1e553bc9ad97ed2274e625171534adba92243de6c2460",
+   "replacements": {
+    "home": 26,
+    "user": 0,
+    "project": 0,
+    "session": 26,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797496021873854800-26080.txt": {
+   "original_sha256": "ea6d0e708bcc5943a03dedcdbdc1aab05f1b8ac87b426a2c9dc525882c053be9",
+   "released_sha256": "4afae10e0c30d0864d3bc5edb220e9104caac7a50d2616f2b0c53932921c22ec",
+   "replacements": {
+    "home": 25,
+    "user": 0,
+    "project": 0,
+    "session": 25,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797496029447611100-69300.txt": {
+   "original_sha256": "862e56556c20098be967b9c80eb48784afe7b987c7cb61feea172eb70fd00ea3",
+   "released_sha256": "b7c9a3b2a71d2920e14b827d76ff41a79067cb1c6ea62807e149ab17ff2e20ad",
+   "replacements": {
+    "home": 31,
+    "user": 0,
+    "project": 0,
+    "session": 31,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797496162529072600-23712.txt": {
+   "original_sha256": "6f99719c0a3cf1826f96fcf1aaec855b7be2a2462b7e858609e966dfec13c145",
+   "released_sha256": "69517822ae69ce644b5bbadd779a9331b1df4176ceab97632d79af48fb39dc4b",
+   "replacements": {
+    "home": 26,
+    "user": 0,
+    "project": 0,
+    "session": 26,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797496228151827800-17488.txt": {
+   "original_sha256": "f5233b55f79562815d4375289178dd616125e942354f989512f37df44b322783",
+   "released_sha256": "f41913d866dd42f0c0bbfe759444cc37cfac45c1ec0d1923fda29941ecf91d76",
+   "replacements": {
+    "home": 41,
+    "user": 0,
+    "project": 0,
+    "session": 41,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797496275810183900-71192.txt": {
+   "original_sha256": "c690adda45e7c2e49cde9303b5082c900b4d7c14252188a5e7dd2f303064bf0d",
+   "released_sha256": "dcc5514b9f69810b2b1afd13660d07917280be504d1eb04a48d2c16e76c4e33d",
+   "replacements": {
+    "home": 28,
+    "user": 0,
+    "project": 0,
+    "session": 28,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797496368623078600-34676.txt": {
+   "original_sha256": "d4a767e4bfb6da7ce8e41cd4201f6456f2faa7c2d4b0bdf6cc639c8033840bb2",
+   "released_sha256": "e008c76d15c2e4f519112024cb061fc2d3d3c49c85f58f41da8174190628fdbb",
+   "replacements": {
+    "home": 35,
+    "user": 0,
+    "project": 0,
+    "session": 35,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797496389975646700-31668.txt": {
+   "original_sha256": "129440318d7afa768a82a61c7d5947dbe98b843691f4a26c6676c3a1c5c72e40",
+   "released_sha256": "3a85be09bafc16bf6aac916e4b6193d59b7d603cf350f1a08731b2a5c2bb8bb1",
+   "replacements": {
+    "home": 46,
+    "user": 0,
+    "project": 0,
+    "session": 46,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797496442671358000-31348.txt": {
+   "original_sha256": "5a914d8fa53152afcfd8d3036e835bdf4580632e5340c9bbcfe7729282d7583b",
+   "released_sha256": "f474be2c0cce9f1f3061ec938382e4ec6e7bd57c39810ab26d05c805341579a0",
+   "replacements": {
+    "home": 58,
+    "user": 0,
+    "project": 0,
+    "session": 58,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797496461235266500-70260.txt": {
+   "original_sha256": "38d621c366af584a780774b4d02addd48fccb17b8456c69af56121b44cdd3996",
+   "released_sha256": "397ca8b78ab6d24aec64656649784ee3cd8a054c2d98a2899b918a95d5ca66f8",
+   "replacements": {
+    "home": 32,
+    "user": 0,
+    "project": 0,
+    "session": 32,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797496482522558900-25208.txt": {
+   "original_sha256": "6d040c3abc63b91f4e82996133f0a8e92f63958a154c46abc028569919cf3548",
+   "released_sha256": "ae6da7a267534760c9383a41966d24aa77916693a23580217f8e4fd396ad2ccb",
+   "replacements": {
+    "home": 29,
+    "user": 0,
+    "project": 0,
+    "session": 29,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797496589993580700-69412.txt": {
+   "original_sha256": "0f2057e8daf5ba6df9583e3f854d5d36ccae72f9391785f6ec037ea3c87ed26a",
+   "released_sha256": "9955e464980fed0dc97c394596dd473f0bfb0f55dbbf8ee3c155f1533858a173",
+   "replacements": {
+    "home": 27,
+    "user": 0,
+    "project": 0,
+    "session": 27,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797496682485465600-39704.txt": {
+   "original_sha256": "795523b9f62f05a04abe4b8356edec781e79ba30d419ca6a71a5a0114cfac2b8",
+   "released_sha256": "21e167730ccde1e43311a7a6c3b8c87f430fd6abb9154140055d4fda9a2b4b2c",
+   "replacements": {
+    "home": 36,
+    "user": 0,
+    "project": 0,
+    "session": 36,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797496751814789500-71080.txt": {
+   "original_sha256": "0adaae951c07852ae75aae80a44021e953b9d2226a07de711869f2b5e62e65fe",
+   "released_sha256": "6094173072d7e55be50da149660caf7cc8f172e86f894a17b33b646c9fcf2b39",
+   "replacements": {
+    "home": 45,
+    "user": 0,
+    "project": 0,
+    "session": 45,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797496804919138900-26860.txt": {
+   "original_sha256": "91f8457c667670ec3d33f94a269cb9f4767ad5b1240d980463e3b4ccce0ffc16",
+   "released_sha256": "2d81f07ed377822863c81ce9b86d1a7f0a19c8127619e84ca32d064b75898f79",
+   "replacements": {
+    "home": 30,
+    "user": 0,
+    "project": 0,
+    "session": 30,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797496827092192700-68848.txt": {
+   "original_sha256": "3ebe6136327e328d19d4aafdf97ccdf042098b941ae4477a32b90a8cba1c3fa1",
+   "released_sha256": "5735b9114b7e4ffca0b0c9309a428545c0bd44f473e450efaf842db0415e65f0",
+   "replacements": {
+    "home": 48,
+    "user": 0,
+    "project": 0,
+    "session": 48,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797496944246419700-12384.txt": {
+   "original_sha256": "8edbd9dd3c1f8baadaa20b829afe3ec4dd6d428b7f1697e223dda0a3e5026131",
+   "released_sha256": "1b6f38daa460f5b9df49c3957c92ce870f2d49076d092d87df23b35697ccf6ce",
+   "replacements": {
+    "home": 37,
+    "user": 0,
+    "project": 0,
+    "session": 37,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797496970496071300-48044.txt": {
+   "original_sha256": "797c4023a15ad9641b90be69ce83e0a9f1f404363ee4f861f7c82711e6a67c46",
+   "released_sha256": "e55b34cfc2b1f114e076b2cc3fd592eff873301d81d985b2fa16bdab06b3adb4",
+   "replacements": {
+    "home": 39,
+    "user": 0,
+    "project": 0,
+    "session": 39,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797497007654541300-58856.txt": {
+   "original_sha256": "901f4adf078cc9dfcc3da0958fe518092ccd1dd82d988f59071f8f4bff9e8482",
+   "released_sha256": "edf9a0365c933836267fd48548bc4eebdcf7b32fd29ecfe26278f7d8a42fcfcf",
+   "replacements": {
+    "home": 38,
+    "user": 0,
+    "project": 0,
+    "session": 38,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797497062164892800-66332.txt": {
+   "original_sha256": "8cea0b9eb61916a17754c8b0e361aeb13e024b4fb0015592fee5c2c192ff03a5",
+   "released_sha256": "7d1d7a369a7ae17b9e595b1653b846722b21c3170c0c09c63f7ee6395656a8f1",
+   "replacements": {
+    "home": 38,
+    "user": 0,
+    "project": 0,
+    "session": 38,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797497095799607000-40284.txt": {
+   "original_sha256": "329d01bd0a1a4e4d65c2848edcf8e56c130d795ca7d67fe4df6a240c887719eb",
+   "released_sha256": "c4ac9394e706f65de1e30c4741481aa0d19cbf2fee3129ac06ee38ff6111fc7e",
+   "replacements": {
+    "home": 36,
+    "user": 0,
+    "project": 0,
+    "session": 36,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797497117781911700-39392.txt": {
+   "original_sha256": "fb4b23e2e80bd89bd8ef89cddb74ae6fe7104a846bee3d701015785c8e429dee",
+   "released_sha256": "ef6c7b4a61eaabfe68cbb9e5b5acb637a0c37ffa40fe1f00f6585ea08818526b",
+   "replacements": {
+    "home": 36,
+    "user": 0,
+    "project": 0,
+    "session": 36,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797497200485740100-69692.txt": {
+   "original_sha256": "a4fe45a68558f54698c3430b52101209f9b48b571d90ea6e70e0266aff6b99b7",
+   "released_sha256": "e35bff95eea19aa2c58cde3ce95ddc978fd6296a35bf65458a410561e0926efc",
+   "replacements": {
+    "home": 31,
+    "user": 0,
+    "project": 0,
+    "session": 31,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797497267257982100-59824.txt": {
+   "original_sha256": "3558deaea8239dc818c3b3acc8963f635b733634a9cd59d3af83e38ed56c28a5",
+   "released_sha256": "10e6887b4c4743af9ffe97024e16825b62ba24a84d7e582f9dec0e3272a550e8",
+   "replacements": {
+    "home": 39,
+    "user": 0,
+    "project": 0,
+    "session": 39,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797497289773296000-61028.txt": {
+   "original_sha256": "439928f952bf68a2c45c598cd2e224f0a334dd0841b1062430380324969def3c",
+   "released_sha256": "a1cee645d68aa1c91dab000033ef8d14bd49d390833f92a369346545bb060c14",
+   "replacements": {
+    "home": 38,
+    "user": 0,
+    "project": 0,
+    "session": 38,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797497307408682000-63852.txt": {
+   "original_sha256": "3bf6823e14b2eaa8cd9b0bee0b8f7970538d6e2df6af5e2f926f268681ea3c75",
+   "released_sha256": "c047525c8211e15f358cc6e7e263c36b0f6edcb59d42e86b208c48b28e477a16",
+   "replacements": {
+    "home": 39,
+    "user": 0,
+    "project": 0,
+    "session": 39,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797497324437543200-564.txt": {
+   "original_sha256": "49d6294ae10426dc717fc692f835db336d04ebfebde23e44e5cc1e139fc037eb",
+   "released_sha256": "0aca6880e5517745bb32c92f03bddf746c4b4102bad5eaf16b9c934bab3eac5a",
+   "replacements": {
+    "home": 36,
+    "user": 0,
+    "project": 0,
+    "session": 36,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797497344817396800-24868.txt": {
+   "original_sha256": "ac1d367a3ad0f74803ca8aa67523124f64348cf1b5f98751b6f3a10e5c10d806",
+   "released_sha256": "ab93b023ebbfa37eb49c6e32b2a901f4c596979b150afac112f6e8fd6dd1a991",
+   "replacements": {
+    "home": 36,
+    "user": 0,
+    "project": 0,
+    "session": 36,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797497386545665400-63580.txt": {
+   "original_sha256": "b280651443abe97751c0dc23a5685efabcb5010a62ff5edeec1ad30017954c2a",
+   "released_sha256": "16ec594a5e135853ecf31cd93a8f3571b6844c01586d4dfe50c06cbd2f9f1d39",
+   "replacements": {
+    "home": 31,
+    "user": 0,
+    "project": 0,
+    "session": 31,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797497455228148200-34008.txt": {
+   "original_sha256": "525af37e84afafa9ee6a0dd79e314b160c6e82d3265d4dead13c10ebf12a1fbe",
+   "released_sha256": "462cd1907992ce708aaf1516fbf8cf04a17bd1bf3f6137716ed9204df484d94b",
+   "replacements": {
+    "home": 36,
+    "user": 0,
+    "project": 0,
+    "session": 36,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797497520805931400-46660.txt": {
+   "original_sha256": "cc038a807962b7697fa1cd6b413e69a2f1a859df1e9804858c634348e700983a",
+   "released_sha256": "c320d9979007c62d46aa27315d210a446ec28aa19b07a801c542a86ed7e06c05",
+   "replacements": {
+    "home": 30,
+    "user": 0,
+    "project": 0,
+    "session": 30,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797497568687823900-25780.txt": {
+   "original_sha256": "1140e6285c0a204a831f908ffe52a0c107e15bd1257b4dd084e9b99d972ca6ea",
+   "released_sha256": "b238878de208b39428d11242532870ad07f443be73e47c23ef599a64c48c826b",
+   "replacements": {
+    "home": 35,
+    "user": 0,
+    "project": 0,
+    "session": 35,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797497611323116700-69136.txt": {
+   "original_sha256": "311a529c93c58a8f008db98f17e4ab14c4ce822c1df7f380342e4e28852fa39a",
+   "released_sha256": "b84420cbe6c784f2e3b92ab5ebbd420faf626723901bf5579d3ae55f15eade35",
+   "replacements": {
+    "home": 34,
+    "user": 0,
+    "project": 0,
+    "session": 34,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797497674006787100-63012.txt": {
+   "original_sha256": "a9ab294961327f90189f5bb944ab9a44d3134b0c21db685e3cd098297b4551e7",
+   "released_sha256": "d397ce382b1b95330838e852b466748936784176ee558dce8be4d49a3c619394",
+   "replacements": {
+    "home": 39,
+    "user": 0,
+    "project": 0,
+    "session": 39,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797497687269534600-51992.txt": {
+   "original_sha256": "70cc18a029ee2770ba5497167cd8dd487e3dd2f1b59bab2496fe89a89f65d436",
+   "released_sha256": "1e98cdebf635db88f5cad0ff41d0da3906dbe39580f144ad1555cb475ea8fe32",
+   "replacements": {
+    "home": 38,
+    "user": 0,
+    "project": 0,
+    "session": 38,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797497704094988300-29176.txt": {
+   "original_sha256": "effb3e80d372f92acbe0e481fde8a84323991be3f81234191fdbc3f4cd6b515f",
+   "released_sha256": "fb19357dac45b9c2a34994a837c1a4a6defa7041f4242149873a687f8d6d6c0b",
+   "replacements": {
+    "home": 38,
+    "user": 0,
+    "project": 0,
+    "session": 38,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797497736459914400-6324.txt": {
+   "original_sha256": "18db83236f2ca85ac30a2d7c145f8a97de4ec6728045b7a99fd932f732610716",
+   "released_sha256": "e76eb7fa6c9609075c28b4bc74ada5094486645073322e9342f7c03d19434a85",
+   "replacements": {
+    "home": 30,
+    "user": 0,
+    "project": 0,
+    "session": 30,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797497743611812400-18396.txt": {
+   "original_sha256": "43ffe5e0fac423038352850ddf3e4b92aeb2bf7bf7db3a70bf28a6527e639354",
+   "released_sha256": "e6b34c9b8b23cf911c16af5419a2239c8f03432265709d14ae0d14b5792a69b1",
+   "replacements": {
+    "home": 31,
+    "user": 0,
+    "project": 0,
+    "session": 31,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797497837469101100-38516.txt": {
+   "original_sha256": "d1e6a5a92e2789d164fd6079d637ae872bfbf5d4012786a7da6325a139b3876e",
+   "released_sha256": "bda1f6b384b5e27af45966bb3d97d291cb55dbdbd4ce5bf28f740f800a24cb17",
+   "replacements": {
+    "home": 32,
+    "user": 0,
+    "project": 0,
+    "session": 32,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797497893549053200-33636.txt": {
+   "original_sha256": "4b38b95f9936ce910816f1b5aead9bc65fc58254056a97e6aed776834686cacd",
+   "released_sha256": "69042382626ee44dded48556341c6b5510559f47b184987b478a5b93c02d41e2",
+   "replacements": {
+    "home": 30,
+    "user": 0,
+    "project": 0,
+    "session": 30,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797498009582707900-28524.txt": {
+   "original_sha256": "d3de3b5860c648fc73960fa425c26161fa97777a6730af4885a4aac170139d09",
+   "released_sha256": "41543b8a6ffb19479c9118707b7f55ead1b40cb2bb63e6dbe4e11ad07337b4fb",
+   "replacements": {
+    "home": 37,
+    "user": 0,
+    "project": 0,
+    "session": 37,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797498102729700300-67612.txt": {
+   "original_sha256": "0f6988a6cab9e6b41a147bb3ad2cae508dfb3cf6ce84a92a12f6685776121f54",
+   "released_sha256": "d3dbcdb66caad366f1553fe99fce6d3771a00f4002f66381bb25fc29cfa6ba09",
+   "replacements": {
+    "home": 32,
+    "user": 0,
+    "project": 0,
+    "session": 32,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797498138980005600-37736.txt": {
+   "original_sha256": "06d7fb5c507f9b61a3ba06e81ed27fc352c96dcea2e61523b834c7b9ae3b897e",
+   "released_sha256": "128e2277f986bac2d62134c73e1688888ea1ead550e0b09874c60df1ceb2cdc0",
+   "replacements": {
+    "home": 49,
+    "user": 0,
+    "project": 0,
+    "session": 49,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797498177191244300-22848.txt": {
+   "original_sha256": "af50d829cf54160de0348bf8c1f96651958b5fead4b885e752d0a11601b82400",
+   "released_sha256": "6b2966070c84e4970907449195a58955b3d104cff5a6d3ba6bf3b189425828d1",
+   "replacements": {
+    "home": 54,
+    "user": 0,
+    "project": 0,
+    "session": 54,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797498270026388500-68460.txt": {
+   "original_sha256": "37f1a5707de0a51989db2c7359f3cc0a9d01804d40214a4d19c431c57a955408",
+   "released_sha256": "f125a8aaa75e69fcfcf618594ec90982362a0f6a052e5ec8f2bc63b698823537",
+   "replacements": {
+    "home": 30,
+    "user": 0,
+    "project": 0,
+    "session": 30,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797498296347248700-53428.txt": {
+   "original_sha256": "37f1a5707de0a51989db2c7359f3cc0a9d01804d40214a4d19c431c57a955408",
+   "released_sha256": "f125a8aaa75e69fcfcf618594ec90982362a0f6a052e5ec8f2bc63b698823537",
+   "replacements": {
+    "home": 30,
+    "user": 0,
+    "project": 0,
+    "session": 30,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797498354263967200-11732.txt": {
+   "original_sha256": "fe447ce23b0ddceb2946f01159781bea402e9271b39db45ca51600bf406f41a8",
+   "released_sha256": "c657586ded30ac162338923be6c38106bb0cc528aba46ef617f09b8dd6a17e60",
+   "replacements": {
+    "home": 38,
+    "user": 0,
+    "project": 0,
+    "session": 38,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797498428417026000-29460.txt": {
+   "original_sha256": "d34f48fdc2ba7f1e096a2ba7819db435a94f9b5682c3e7c8c92538590a3fcf04",
+   "released_sha256": "4d4fe0e1954984b008e705c922c27caad3b97e4db9ae7da09b12ab969d101e9c",
+   "replacements": {
+    "home": 38,
+    "user": 0,
+    "project": 0,
+    "session": 38,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797498496927761600-35832.txt": {
+   "original_sha256": "0f0a4b620e7165bd29763a5ac32cc63313185aacd48037ae82cd631aa854ff43",
+   "released_sha256": "96df6f12185a167753be0a9d0706ac54cd8917b15fc713f0adfe9e5e28711ed6",
+   "replacements": {
+    "home": 30,
+    "user": 0,
+    "project": 0,
+    "session": 30,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797498559802207900-43244.txt": {
+   "original_sha256": "b0d2dbd1efd3979c296d879c66f5104b749f624eaf4f99e6435ac301e89891d4",
+   "released_sha256": "b6467b628767968fc8fdae00bd03c0eded07eb58561e186a80e2984109a6e979",
+   "replacements": {
+    "home": 43,
+    "user": 0,
+    "project": 0,
+    "session": 43,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797498767312017800-12060.txt": {
+   "original_sha256": "374621ef29a4de833d765ecbe23846d33dccdfd4964c17e70a6d7a869c9ade27",
+   "released_sha256": "03b2911b2b1f1bc390a2a54f1191cc2947cf570b40c66f039619f9f787a881f5",
+   "replacements": {
+    "home": 28,
+    "user": 0,
+    "project": 0,
+    "session": 28,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797498768313692100-51976.txt": {
+   "original_sha256": "0f0a4b620e7165bd29763a5ac32cc63313185aacd48037ae82cd631aa854ff43",
+   "released_sha256": "96df6f12185a167753be0a9d0706ac54cd8917b15fc713f0adfe9e5e28711ed6",
+   "replacements": {
+    "home": 30,
+    "user": 0,
+    "project": 0,
+    "session": 30,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797498774636541000-59876.txt": {
+   "original_sha256": "14954c189968bbb6c494170559d1bea850dc2500dd98e2c39cfb1291844de3da",
+   "released_sha256": "d275736764757a1f4354a36e6f20d641940647d7acd0e3f5b84b4d8c7bbed6b2",
+   "replacements": {
+    "home": 29,
+    "user": 0,
+    "project": 0,
+    "session": 29,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797498829466792800-34048.txt": {
+   "original_sha256": "20b8b06ae4947ed1d03eb4474f4689022c5ec8e8d54968c8b49ab06bbda5913c",
+   "released_sha256": "dac130471033a5b7ee04daf9d67adff943cc1ccb7df4188df3033a977484d4c4",
+   "replacements": {
+    "home": 50,
+    "user": 0,
+    "project": 0,
+    "session": 50,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797498865625038500-60492.txt": {
+   "original_sha256": "ae08260dcdd748a510ca47f36e2b26fd8c52ad50f7b6184aef268a407306ca43",
+   "released_sha256": "eda36191fcf255e33432bbd95c4690c1889b48ac76aed1af000e8b7c13143b8b",
+   "replacements": {
+    "home": 26,
+    "user": 0,
+    "project": 0,
+    "session": 26,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797498945099926900-66068.txt": {
+   "original_sha256": "78be2ad59490fd076834164375fcfa7ead5f3a99143ab987896d3abfde3f632f",
+   "released_sha256": "b466234d0e3516e2c479e8b5e9409fba22dafe85e1dc5c30b524724faad974c9",
+   "replacements": {
+    "home": 37,
+    "user": 0,
+    "project": 0,
+    "session": 37,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797499060312123900-70008.txt": {
+   "original_sha256": "38d0b7912f6969579800e7c83e9ce3e2f45d2cffe631400b62c87cdb48e44ccc",
+   "released_sha256": "849d839ee3c4f16815cef375817a349f016742251b68ad290e8dfe28fcd0552b",
+   "replacements": {
+    "home": 91,
+    "user": 0,
+    "project": 0,
+    "session": 91,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797499126840442200-64196.txt": {
+   "original_sha256": "9ad629b337e6fbcd7d6d81a20fedc0d9fa7995188443eaffab3fb21a744c8625",
+   "released_sha256": "57b4ab9f3b9a45e2ae05b38d45686691376f3922e7463f801418639ef52fdaa7",
+   "replacements": {
+    "home": 30,
+    "user": 0,
+    "project": 0,
+    "session": 30,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797499175997165600-19988.txt": {
+   "original_sha256": "facda688465ee7df6200bf0e1b63277a0c73d38d79d95b99cd8ce82d7c130c27",
+   "released_sha256": "a8084190907e83a659c370ae7605749549f222ab41d78b19fc99a19bd892b314",
+   "replacements": {
+    "home": 35,
+    "user": 0,
+    "project": 0,
+    "session": 35,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797499235670682900-51920.txt": {
+   "original_sha256": "a2f52b56f38055d98e07f1549a624f5010870c9f7a381b9a1fe2f5c41f5dd2a2",
+   "released_sha256": "f2483ad92870ea6bbfc4a0c94b74e1f1bb0e0c893aa48a4941d1266fe42efa41",
+   "replacements": {
+    "home": 36,
+    "user": 0,
+    "project": 0,
+    "session": 36,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797499299809475700-53572.txt": {
+   "original_sha256": "4e280a3ace71ce9fb6bda6d9414d1cf7707f2c4959a09318799e85096196b52b",
+   "released_sha256": "a57a24873c6b0a915b4bf588adda5e860da58e8390224ed8b0e941e54e0940e1",
+   "replacements": {
+    "home": 40,
+    "user": 0,
+    "project": 0,
+    "session": 40,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797499353258601500-71480.txt": {
+   "original_sha256": "c6a6b4bbfa15845b14aadb681a47ba3a026b021c90b023a85d9fd5b421aacb20",
+   "released_sha256": "9f86e6c0b4ad134eb46f588bb874b9b323c9d5bbba42b692ae92d3ddc2eeca2d",
+   "replacements": {
+    "home": 36,
+    "user": 0,
+    "project": 0,
+    "session": 36,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797499435886755700-39832.txt": {
+   "original_sha256": "14c7d82213582c89671eade10e69b5afc11c2620b971d3f2c659d70466ea607b",
+   "released_sha256": "a94181f550ed2dfe091f908900e00e4ed0b2852860063a4ff9f92e800b8cb75f",
+   "replacements": {
+    "home": 33,
+    "user": 0,
+    "project": 0,
+    "session": 33,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797499447555358100-40168.txt": {
+   "original_sha256": "14c7d82213582c89671eade10e69b5afc11c2620b971d3f2c659d70466ea607b",
+   "released_sha256": "a94181f550ed2dfe091f908900e00e4ed0b2852860063a4ff9f92e800b8cb75f",
+   "replacements": {
+    "home": 33,
+    "user": 0,
+    "project": 0,
+    "session": 33,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797499459378937800-71660.txt": {
+   "original_sha256": "5218b6616af959eb898f810a741ce9546329edc4212b40d7b672c1f190691fd5",
+   "released_sha256": "c30569288623855dd7e9c218e28611021c046f36770d96ec7c853258753f9eb8",
+   "replacements": {
+    "home": 26,
+    "user": 0,
+    "project": 0,
+    "session": 26,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797499483159216900-65820.txt": {
+   "original_sha256": "48e6a12df0f227a23aeb33fe9e3a94ff73caaf2595d281544500b70f643cd299",
+   "released_sha256": "7d69466e49fb9d171558f86d99fe2525e7e8ff136373f9bd89546f7330809c5c",
+   "replacements": {
+    "home": 26,
+    "user": 0,
+    "project": 0,
+    "session": 26,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797499531388042500-30104.txt": {
+   "original_sha256": "c23d7bab169db04d2c633963cf6c4360644ab995b18b4eb9b707b609acd9b967",
+   "released_sha256": "ce2c98acbb4e69649456e46031e30ebb985f4ef2365cca0cf397a6de9aeaadad",
+   "replacements": {
+    "home": 37,
+    "user": 0,
+    "project": 0,
+    "session": 37,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797499595250032400-28916.txt": {
+   "original_sha256": "ab8d96ecd320be5e755f74e6b5ea1ce086c4fc4591aa7f9b8f0cb72e7fb95b43",
+   "released_sha256": "9d82059f5a986a53c5d72dc90c7d3b4734ea96cfac3e27687dbd76e12b792a23",
+   "replacements": {
+    "home": 34,
+    "user": 0,
+    "project": 0,
+    "session": 34,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797499618688868100-11512.txt": {
+   "original_sha256": "1bcbfe5132cf79d3298de2b6da13e90d7f26ad16e5aeb763c554aceaf2bf7553",
+   "released_sha256": "b9f152136e4a62dd6a5d12e55c4975df16f255dbf6c7a6102ae59f78381f007e",
+   "replacements": {
+    "home": 30,
+    "user": 0,
+    "project": 0,
+    "session": 30,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797499683617698000-40264.txt": {
+   "original_sha256": "fde5e0de16da93896605cef5d3618a44862b379f5ae7f931d6962c4512c667a9",
+   "released_sha256": "ddf9a0fc843a46ff89f39bba1af602b069374cc9e40e030a12583a879649f1d0",
+   "replacements": {
+    "home": 26,
+    "user": 0,
+    "project": 0,
+    "session": 26,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797499844603112700-43184.txt": {
+   "original_sha256": "f05c39dd1e732e943a5ed4e3aaf04ac5b63d740a5b12700dc95ad32217e35629",
+   "released_sha256": "68e6cfdab1739764d63162d4ea098c61747cbe3ab5a6497df20760745fec7d1e",
+   "replacements": {
+    "home": 28,
+    "user": 0,
+    "project": 0,
+    "session": 28,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797499879853319100-66932.txt": {
+   "original_sha256": "f05c39dd1e732e943a5ed4e3aaf04ac5b63d740a5b12700dc95ad32217e35629",
+   "released_sha256": "68e6cfdab1739764d63162d4ea098c61747cbe3ab5a6497df20760745fec7d1e",
+   "replacements": {
+    "home": 28,
+    "user": 0,
+    "project": 0,
+    "session": 28,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797499924465448800-61596.txt": {
+   "original_sha256": "634cd4d90d4587a949991e743d87d48c16f2efa691526a11830cebd33ccb6095",
+   "released_sha256": "9058e1c3ee0ca4c67a67a04618950addabe7f73ca21601f102b60b3fb862afab",
+   "replacements": {
+    "home": 39,
+    "user": 0,
+    "project": 0,
+    "session": 39,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797499955251770100-68256.txt": {
+   "original_sha256": "9f5e34221d176d05cd8310d4bf2374de0b95d3d69cdaf4b69ce018b9a03b7f18",
+   "released_sha256": "4e5efa591af581f4706f793dc4b4250fe4a4b325d524958574c6c04c30f0d300",
+   "replacements": {
+    "home": 31,
+    "user": 0,
+    "project": 0,
+    "session": 31,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797499996217699100-52372.txt": {
+   "original_sha256": "37ca21ec5610d5a93d5430b23eacf67f28d92ce98ace0a332dc9e34a08b79ba4",
+   "released_sha256": "f5f577ca72f0d434b0e0f8eeea07cd586b377714e0aa58b15f78f2d0f3c11946",
+   "replacements": {
+    "home": 26,
+    "user": 0,
+    "project": 0,
+    "session": 26,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/logs/files-opened/1797499998049032200-34584.txt": {
+   "original_sha256": "634cd4d90d4587a949991e743d87d48c16f2efa691526a11830cebd33ccb6095",
+   "released_sha256": "9058e1c3ee0ca4c67a67a04618950addabe7f73ca21601f102b60b3fb862afab",
+   "replacements": {
+    "home": 39,
+    "user": 0,
+    "project": 0,
+    "session": 39,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/request-1.txt": {
+   "original_sha256": "02b44479de62e81002e29eee6e7838e956fa877fe3b11b4faacd42df9fe65146",
+   "released_sha256": "796f17885ecd3eac369f3687d96578b6127c12aa1c76cf35ce879bf909237b0f",
+   "replacements": {
+    "home": 1,
+    "user": 0,
+    "project": 0,
+    "session": 1,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/astra/transcript-1.jsonl": {
+   "original_sha256": "58a4d2ab70f8368abe40953ea75de85a69377382926066ef80db40dede70f7df",
+   "released_sha256": "b5cee1b53e1be859cd4040d7ccbff6e0df195ce25cab9313baec987b21a7d337",
+   "replacements": {
+    "home": 319,
+    "user": 0,
+    "project": 0,
+    "session": 319,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/fable/frozen.json": {
+   "original_sha256": "7f6416c610e32999e373913e45aeabc5d8b543444ed29e05b38c71545f58d61a",
+   "released_sha256": "593017b14ba14fb10e9ea8aa90c150694681d0d747fe2a63b3f3904099f24346",
+   "replacements": {
+    "home": 1,
+    "user": 0,
+    "project": 0,
+    "session": 1,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/kit.json": {
+   "original_sha256": "a89f09833d767d81c861ab2192b7d03e5bbcb2fa81aee5ed130ed7a68427aabe",
+   "released_sha256": "569312ba810f1b4fdf8b973aaa189cc324031031f82f3801c8b29827c5232c6a",
+   "replacements": {
+    "home": 2,
+    "user": 0,
+    "project": 0,
+    "session": 2,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h/parked-astra.json": {
+   "original_sha256": "94957d1f93248d501b9fc6be3151ce6051713ff6989af44fbe8cc597364d665c",
+   "released_sha256": "6791be5c20bb4baa27f3ba9d915b2e9daeb518ef8a53a35626aa037b70cde14c",
+   "replacements": {
+    "home": 1,
+    "user": 0,
+    "project": 0,
+    "session": 0,
+    "local": 0,
+    "archive": 1
+   }
+  },
+  "results/h/parked.json": {
+   "original_sha256": "31b1a32e132e556b010187de2df04b8efe37f27865069b02cb3c90398545b46c",
+   "released_sha256": "5a26625ff63d35df3c184c9650db1967614654e82addeadb18051f1cb6b57b1f",
+   "replacements": {
+    "home": 1,
+    "user": 0,
+    "project": 0,
+    "session": 0,
+    "local": 0,
+    "archive": 1
+   }
+  },
+  "results/h2/README.md": {
+   "original_sha256": "d4948408a31893913d38ec2ec2a94fc2639a5e8afc6edcc2e3950e4de048f90d",
+   "released_sha256": "41165c144e463762c792f7ea6c9f7ec97664ab12bb9f6c4fb76598c5757c7421",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 0,
+    "local": 0,
+    "archive": 1
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797508244902707700-53228.txt": {
+   "original_sha256": "6f4e8770e5819d06a36e57d671f227a87a14392d0ed9b63e2cfd0631078d8033",
+   "released_sha256": "3b5674093e894d12fed179c9e1e0a5573a70154e020e6e602337252803d5381f",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 384,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797508343229219200-37896.txt": {
+   "original_sha256": "7df338a74aa1c084cb1acc1313c99b6f391d4edb781f9e7752adc928e317b4e2",
+   "released_sha256": "65ea6a120438b5dcbee60501efb3c186168e2906338992deb88a922575714826",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 63,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797508447856050300-21524.txt": {
+   "original_sha256": "d535985733e039f5837511aa6d51a1bbaab1cfa5f3a2dba89683c189881027eb",
+   "released_sha256": "7497762051d7da9d29924f9982ff48d891da973e90271956e9896502c082dd93",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 75,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797508473719749400-72236.txt": {
+   "original_sha256": "22c02fe2123fc0acf4a70594fc72de24d6adfc959a8231b21fc4de50110de217",
+   "released_sha256": "e522823793ad32d23f8ef407373dd08b5b6d7377e716569301f70f00c9bbddd6",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 68,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797508522004200500-70668.txt": {
+   "original_sha256": "07d2e233866467a8f4cd4b9b256181bb1ff3899ad420b92a8bfe097156c8b5ea",
+   "released_sha256": "876548593329480ce4fa627e763fad9836f3fa421456fc7aeb13c2b6d88530e4",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 103,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797508615751443700-12924.txt": {
+   "original_sha256": "06ad22987047bd44412b062d1e456f3f991f88ce1b32bef0bf4172f0dc25712f",
+   "released_sha256": "f3a1ae8e78b9919ea7e3d0ef1c930eb557d58f5955cbc9574da11de57cb7a662",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 107,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797508717547236700-69796.txt": {
+   "original_sha256": "54057bd847416ab4c2ea2f75ab40900139b73030520dbf5d995f3103851fc42b",
+   "released_sha256": "88c5720c131629ee96d4ea64d6699f3fc407162f72e8a3faf9acef642f0c00df",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 62,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797508729559346100-68120.txt": {
+   "original_sha256": "65ccfa4bec1ad1d9bcb039793d209547f9858924db2ca88bd2df06f1a938702d",
+   "released_sha256": "e7efff41139baeee746292c18cbdd9b075d80a562e59c9b1e5de7ea944c3ae10",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 89,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797508797165885900-69376.txt": {
+   "original_sha256": "2b6b2361e2ef9f7c10b9cc7d66c2f7f307a0cd115e91bc57aee3ab9bc408dc46",
+   "released_sha256": "2c3bda2753bcaac5a61ff718b1ad3381795507c594b140f9c49da73ced683216",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 79,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797508855994412700-35044.txt": {
+   "original_sha256": "cdc1e21fdb94718c8af2a3238b72e531e81721f7497871048cd46c454cc9c7b7",
+   "released_sha256": "3c0f4c9d4d28ed8de0bc5716f4c961167100999fcbe1df2ae90d9c6c9931f2a3",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 95,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797508915665361200-11524.txt": {
+   "original_sha256": "f42036773dba3f5528d3a438162c6e964311c5bda53d445f42d58c93ac1909d2",
+   "released_sha256": "412c019927e80c08cf7aa635b25a036668e0c65ee46d023c196c64f2dcf5cb13",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 60,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797508931245519000-53720.txt": {
+   "original_sha256": "2280c36ed1ffe1eaef58ade3df54bc5078227d9c12c9d119986511678cfc2cc8",
+   "released_sha256": "dde2a25466e80e4d0ebb0846f957b6e14dd6fbe8e15f83263e02145937ec3847",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 91,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797509001685629500-19096.txt": {
+   "original_sha256": "00014508e81242bfd78ccf48c9ead070f591851e49f8a1c11c2a8ac0aa808a67",
+   "released_sha256": "4397a7401127621d48cbd3436287bfe3e2557a048569d586f979b2e41f0359c3",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 105,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797509056591154800-35460.txt": {
+   "original_sha256": "a1e1ff9872837a986e86642b1f9e6ea6596c61ec96d13bdcc4ac524863670c3f",
+   "released_sha256": "72f0ab573e13b57080aa6cba0009d89bacac0bf524ef4969b6320d00a93b3135",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 97,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797509115523881400-62528.txt": {
+   "original_sha256": "0ce3c8bf298e21db59df3a1a0841e6d89039963831cd4a03e641158fe91cb8f9",
+   "released_sha256": "909a811c55ccc068e3cf0bfcaa69e567e2159e65f1a3d682e6cf49c56e066271",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 71,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797509244104703300-47088.txt": {
+   "original_sha256": "e928975a68a95c5e9bb3d6097e7a64bb6b184cdbe892d5eb2f022f1d009563ee",
+   "released_sha256": "eb7fcfb0ab8ddc5ae096f48a63b2395e52900d11a05ec4abfe71d751423f2262",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 62,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797509370527006300-61324.txt": {
+   "original_sha256": "83f66d404008376181fb7e9af13acfb134230d9a1b6298536243a596e8d47512",
+   "released_sha256": "08d51ba5ad257ca6f2a3741173280e77ff765b40ce70fdd9f300f02fb612840c",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 65,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797509449493230500-66280.txt": {
+   "original_sha256": "8ac2a0a354c7a1c9cb347909d8e0265b1e2c3c58eec96f5dec34cfd9140c49db",
+   "released_sha256": "4392c7983a470dc821d51756af77cf84324ad4fb2f4b32bf692f64fbe374c8d6",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 75,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797509525391916600-45212.txt": {
+   "original_sha256": "9ca75196e72844f4810e350951c3dbc3e5a032bded7860a84e85da659b2ba529",
+   "released_sha256": "5477faa2a8752e1e9ad615b2adbd1d5dc55414574ca7223b8ef44a9dd0fb9ca5",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 101,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797509557449540500-44412.txt": {
+   "original_sha256": "89e5c7e27b8ba76bdee5479431ac37b0743f9ae6fa0174400381f3463171e72c",
+   "released_sha256": "d09a70c2f3e1bcbe3dcf8a2221372ce5c2e9bc6dd7762ec2e9c4647e451b3b19",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 79,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797509617839622500-59152.txt": {
+   "original_sha256": "ba83ba59ccf97ee40de3b10d020f39d33157a570d5a746add610c9acf84b7807",
+   "released_sha256": "4d3c56a22dc9828d4895f3edf2bf4ff7c8b3e82b8b5d33f3455b81dd62442b4d",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 117,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797509653824235100-44292.txt": {
+   "original_sha256": "bc9397af328f5ad87c348c69f195fb10e73caf0dd953088a03e4deded3237941",
+   "released_sha256": "436d6128d5a80ab809eb71883f61f4c900926a906313e7b50d7bc73a7730b581",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 91,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797509686090138500-1212.txt": {
+   "original_sha256": "521fb0e19f512de799d8271cfa02a4cbe671c142d21c752df286249a666b251a",
+   "released_sha256": "3c3ffc66f032472d45fb63f5d88d4508ff83d6af157db2742f398ffcbe95bd08",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 85,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797509718891863400-51428.txt": {
+   "original_sha256": "477006498c862ac5f155dc49b44001f63d9a995a7e36072b8c02ba9cb15d1dcc",
+   "released_sha256": "713e503e2687c2d854ee1f3bade72d63c286ce2792e0e2776e36030a4882ee45",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 73,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797509784669115500-71400.txt": {
+   "original_sha256": "40defc2c522ddf83990f9885e001109e5a9c658c392c49049a49ded3e6977867",
+   "released_sha256": "2402c22039dad9c3c28d28b6634a00faf73bedf1c359e50809cde86273f2c788",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 170,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797509828718943600-61776.txt": {
+   "original_sha256": "17207242aa581a98bfd5b812e551a67f06fe2deeccaad796d5546cc7a01ae847",
+   "released_sha256": "4c4a659b65fa7b8dd8921e85c250c1a5b88633491df9675ea6d553a5a320ec77",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 64,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797509985669154300-25332.txt": {
+   "original_sha256": "ba0ada4965fc7fe671fbfcd5d15d584e233a0e1eac66b2d8fad2030f110d5cc1",
+   "released_sha256": "669d5a4508b5c342de36f58d6a5e2f0323068c7430d7ebc7abe9a8cb762aed79",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 63,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797510047540347500-23512.txt": {
+   "original_sha256": "acac4dc389b244422fab89f18ce4e142e61c25e7663d5c41fcaf4ee4bc730922",
+   "released_sha256": "7abb91b00c49dd00eea266301dc0768ea6903c6f883478e203bd107e0eeee191",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 83,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797510129637127600-68120.txt": {
+   "original_sha256": "4b1a020aa64edd3db4e9620f2040d8ef283b5ee8cdb5aec95f04ffd8b6d47f6a",
+   "released_sha256": "f99632148f7142c9c35d357e0a5c2bcb8cad6b6cc6777a2f6187646ffdb8f0ba",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 117,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797510198492415400-71064.txt": {
+   "original_sha256": "eba07dc0fc01bfe6c0350c63647aefdcc0ce5ea37d582af00127350d4fe10eda",
+   "released_sha256": "3b1d6c4b12d36a1f0eeb5b59d3c052f1d7972743d52151f9ab86f4f54c874da5",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 46,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797510304625835800-35480.txt": {
+   "original_sha256": "fcf2e7f0bf5c35d97f6fd328e8377249910605c0b5f6cdfe08a9bd418e62b215",
+   "released_sha256": "9b94d8fc07d202f8c7637bdd6db341aface5aaf03c036bf93fa518014f255545",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 65,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797510341230063400-57812.txt": {
+   "original_sha256": "49804bf91e311d9a33f433a3bd9802575574f99529d3e8abe2eb1f8204a2b44e",
+   "released_sha256": "b704b30044e184ae7307914f5f342b4ed36f98261d3e753702e8a25fc7730546",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 82,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797510357456326200-52912.txt": {
+   "original_sha256": "47b9eabb8bf6016c0b853a2913a2141e3a5e826ebd45f775d19f2e9d2b61b015",
+   "released_sha256": "2c0c5361dea5198f4ac7aa96b9f2f2a33d3e9951506c355a3735c5f6e8491947",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 73,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797510440122182000-50160.txt": {
+   "original_sha256": "554cd7f96909f180c247434ecb0de979199840cdb322b2c7b29c2f621a873195",
+   "released_sha256": "f16966986ca8f7c39e544e3d737f242e800676597554a9d832de427a013f91bc",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 132,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797510654656637100-30140.txt": {
+   "original_sha256": "90e72ad52f4c2bbac632e078c85528e64ca6c05f0f4eacf89a868a8aecd3244b",
+   "released_sha256": "87145b83ef3348f8978a47df9223eb61e1cf3c943c0972ea1c6940125b937657",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 141,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797510730841396200-26604.txt": {
+   "original_sha256": "c4e3ee8d7d905735469a18721e93c3a2ac17eaade2183351fe3819102b10e2ae",
+   "released_sha256": "1eb0482e7d8ff93dbac6f05a87b1ca07062fac189a462a63060910825fc027bb",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 64,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797510747751590400-32868.txt": {
+   "original_sha256": "490ee8db2bcd3d3efdfee3505e2770995dcc816bfd12a4c72bd9dfafc2a8ddc2",
+   "released_sha256": "655134fad5b0b5092e1aa6b05f1bf3232069ac7e5891ec51b13a87f6701d6687",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 60,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797510778120010600-69828.txt": {
+   "original_sha256": "25d33005b3e7c7f366e7314e0a9b7ec4ac032d1fb69eb80e91860ae642c7b970",
+   "released_sha256": "883ee800188cf4eea7d6f7f283ae60b5fb31cd2f7c595591aae7e26d67741897",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 230,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797510803120159100-22220.txt": {
+   "original_sha256": "9c7dc04306b1cf9291c9b794e51373a3f998a5c407f55bfa0a0d0ab9afbc3865",
+   "released_sha256": "873b9ba321235338f978fa4a29c00f63d1d4d9c0a3bff0e2f5f358e3e4627fa6",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 52,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797510862476532100-63768.txt": {
+   "original_sha256": "5f25608f1cbfa35e914922a0c3ab87e7be5f060d48ffb14e922a62edd6d787a1",
+   "released_sha256": "63745e53338eac5b11930c3f15c43f75ec2a2c1c1f5e251a37ab1dfb9db40c84",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 66,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797510871687824200-71912.txt": {
+   "original_sha256": "9b71615d0904f1fa87ca7a9f728b437054e09b79f6935afddaa7f732e96643ec",
+   "released_sha256": "5b712b11390f44f8da3dc485a06f2b981bc6e4914609451ccf4f8e706206c192",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 62,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797510873137730400-38544.txt": {
+   "original_sha256": "e08174d9bbc39ad89de1e9a053564f446bfad15386ce127828bab9b47915348e",
+   "released_sha256": "86cfe7bfa8c74e374c28cb95e30dadd24282e331299f1d42736bca741be7c403",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 154,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797511017227271400-29912.txt": {
+   "original_sha256": "97d677309cc5be7f37b4d6b79fb13130495f62206c36951b198ab0cefef4a688",
+   "released_sha256": "76899424b82edcf09a546a3bff0e4790062d9861995eb0c65a390dc2bc97512b",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 69,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797511029468539300-64876.txt": {
+   "original_sha256": "9afae9b45bba0378c48873401f9cfe9785941207c9a4e6afabee69e8f73508fd",
+   "released_sha256": "ff717a723a640313bd980ab7f9229d316f2c72b29e198683ab00f72d260bdf1e",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 101,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797511076679179400-28716.txt": {
+   "original_sha256": "d53fcc5ff127033525664984be395d2d81143785e24a712c8d3ac710a6111366",
+   "released_sha256": "95c82a629113eeaf6059da975ffe8709295e1c3bfe7eeb4096127a51457ca84a",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 76,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797511096840551200-34112.txt": {
+   "original_sha256": "cb7e062cacb8877d5f254154da98b390098903f3539b31619fb4744ee0ba4938",
+   "released_sha256": "5995e8be3cc2de228efb605c7151229ba481a6cc881147e587dbe01322c3a6a5",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 62,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797511111289568900-37120.txt": {
+   "original_sha256": "0e5164cb96e0930d80f1ebe3f68eb0445419f96194b8d0066a78784a012a5f78",
+   "released_sha256": "df8e34ffa1d55bbe20f124d96445f43b9a8bc23449bbe09c2c2acb9bd3d9ebe5",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 89,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797511233783299500-19088.txt": {
+   "original_sha256": "1fa444bab589a810efc7ced41acd1d542b5d36a5fb19123623f302eecb1fc79b",
+   "released_sha256": "00f54308e468981db18a08d7d8c51b56a44c4f055a3981c98510bc10aac808f2",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 103,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797511350758515100-19364.txt": {
+   "original_sha256": "f7c10224c8120c095ffbea58331502c3339fac8b25c13aff7c066fd30eac77f0",
+   "released_sha256": "4a16a4f96a6b189e69b1ca6b4eaf66e1e6784546044fcb17f82f65d9e2585fc6",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 113,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797511354351060100-16516.txt": {
+   "original_sha256": "6f6ae6146cef14a1acc973e7231cf2b165bb44d0a565e414bc2d7a9712e7f2fa",
+   "released_sha256": "c013106a5b0780524d4f29b7b1b79940267ef7de2ac345a4f9a14babfa996a5d",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 28,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797511446365043800-52500.txt": {
+   "original_sha256": "5fee9a4066a77ab3678cb0a7dc2c88d2635d03078d154d96c657baa7adeb0a03",
+   "released_sha256": "009c5a504591ae5b5d5a79572590846ecd4e3ac41f7b119c138025dc2d7b9489",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 75,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797511473444503800-55060.txt": {
+   "original_sha256": "2a698d73fd2a1738080a262c90c9c2e720489247ae2130300d8ec796f7ec27d2",
+   "released_sha256": "0b5d9da799b55e2c924530f0564ae41f08e8f663c39cf0133558b5b4bc0508b0",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 69,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797511520649562500-20712.txt": {
+   "original_sha256": "7ae6b340f6b8bb84fec06ffcadc3e4cfa27ec253c3fb39816efcc1b26ee426cb",
+   "released_sha256": "30d314905aaebfac60c20308bc53e9c18a57bd19166099592334c581e8bdcb7a",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 99,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797511594277936800-44444.txt": {
+   "original_sha256": "2fdb4144caf218c7eb635f2a0c513105e1d844882d6345386b267aa092cf87b9",
+   "released_sha256": "d391825414f9510bcd03f59233972932feae2a2d6ff22397500668c4413d8f9c",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 123,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797511674860435400-44188.txt": {
+   "original_sha256": "12b57b88cae996577eebb618032bbe0c040c34a15a321107312f13f02e9afd68",
+   "released_sha256": "87d6e4c675da63da8720047206f2bf87e86f01a06f460d591076c8fa9fa78822",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 40,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797511731852122400-69936.txt": {
+   "original_sha256": "3ca58e2aea8550f8f33e65abe29b5619582ae54a594e5f0adb5f69c064454671",
+   "released_sha256": "0aa1d39e52fc3724d35e0a6987d57d984c27d6e022d965ba9068bcf65c948ece",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 99,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797511795626539600-37944.txt": {
+   "original_sha256": "52c65f23304cc23b04cbc5a021b796c3cfb0483b6a28eda8608459cd2547118e",
+   "released_sha256": "f4b70d5fb38b5e78d03f0411baf1b27f31139239e18ab21a9cc488cd6d8e3d2e",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 93,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797511838800969500-41184.txt": {
+   "original_sha256": "2b6ab4f1d4396fc6a42eec0ed2950904ead0463acc9b101997b8d59d9686517e",
+   "released_sha256": "ccb4bd16bfda208c4e734bb48558e29d915c227a07186c98d9ac9cc871fb114a",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 115,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797511898796371200-49464.txt": {
+   "original_sha256": "fc1b358578f3863c01ac47b83da0d9ef6a56ff6f23526876200f60c5e3f6a895",
+   "released_sha256": "d061e6d96075f20e11e41ffac091e4cc03d1583ba5eb1251adbbec589bfd1847",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 50,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797511969302905900-69516.txt": {
+   "original_sha256": "f6e4a78470be56eaa9cf8944ca7d50308c43d8b805f54719d28be27aaecd2427",
+   "released_sha256": "e9c49feeaa802d250a051b5fcce232eb7ffeff7f3b0ec519c395235c917fc748",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 68,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797511975438543600-38644.txt": {
+   "original_sha256": "f6e4a78470be56eaa9cf8944ca7d50308c43d8b805f54719d28be27aaecd2427",
+   "released_sha256": "e9c49feeaa802d250a051b5fcce232eb7ffeff7f3b0ec519c395235c917fc748",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 68,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797511980584457900-38236.txt": {
+   "original_sha256": "d5eb9ab6a2d10e7d0d782dd2382ee5b7291352ef91ca4f9e3cd76763a3f891a2",
+   "released_sha256": "6f5d83450e2d46cf2b68b3a18ea10bf7717f6a3b80f08cee6240bdd8867e4cf2",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 62,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797512071363913400-65912.txt": {
+   "original_sha256": "cf05711fcd6abb48536358fd1d7a3e48d82cf79dc68883676cd0d29281d4ab5e",
+   "released_sha256": "c878b492c5c34a974cd736bd0847089f738a53c6fd773c08651b53e6e0f52a5f",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 67,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797512084867383200-71292.txt": {
+   "original_sha256": "be71fe0bd38006d9893f44db1e1edc66f53346c154f0ee43fc77a4e641d09a8f",
+   "released_sha256": "00a146754bdda521cccfd08670875d52d2c2b241cb2bc2cc1600fe11e8172ff0",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 61,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797512124038680100-67540.txt": {
+   "original_sha256": "be10d71e4fb5d396903db5c7bec486d07eb60878aab8d81e176aac773b4f919e",
+   "released_sha256": "ce8fe060e04636340f37eafa8fc4ec66983a072e2311c61c3ae7e5c3eb73fba5",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 76,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797512155229369300-41820.txt": {
+   "original_sha256": "27bad535374451cd84bf080a477b0956f5346d86fa0f18b29505b0aae546249f",
+   "released_sha256": "bf14511d5e0d94d5777f79e00e7337a9dd35f10793c804eedbaaadeab00aa348",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 50,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797512224327100900-37720.txt": {
+   "original_sha256": "865b421c6eec69333d7141fc83aebfd09d4d01a492f1c74408a32461b7927d6e",
+   "released_sha256": "a8db860dc4d231505b2a97e71ab894cf590350468089d3124c2acc29942b4265",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 91,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797512285186827100-20464.txt": {
+   "original_sha256": "8d41cd5b55a9133d35d1ebdc329262c72578809da6528a0e88869aaec1495c52",
+   "released_sha256": "7f4c25c9ebaec52dc107e4b0a16aa44b7c7ece2c1af24e422ae2ff3808deb696",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 93,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797512339125530800-38852.txt": {
+   "original_sha256": "dce9c9bb59e4cea0d11cb46e222675e8dfc068de18e639020d664754cbf53c9b",
+   "released_sha256": "bd745a21643415c656ae58065bcb44ffa78a9633ff81ec7c0d56881c54525cdf",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 95,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797512455362241900-53360.txt": {
+   "original_sha256": "87119fe5fd0b0610fd643f84a687d8191ba37175a35e78710e98805f170dc286",
+   "released_sha256": "4277fc7ea3701992c1841c3428e6526e66536c4b962b2f99cab49e8521496b04",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 97,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797512469637743400-19804.txt": {
+   "original_sha256": "d130e0e09e29aadf14e8a2800349af9c647713dbec7826b9d3614eaa305b2fcf",
+   "released_sha256": "da6781de64fee13f6e27e564843fd8dade61cb28686f24ffeaf03f958ae42ff6",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 162,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797512529241930500-42088.txt": {
+   "original_sha256": "4efe762fb620b12ca34b5d36cb5af8a04740ad5de53fcbf193b5789cbec53c6f",
+   "released_sha256": "cb5d081bbb380a58233999fa5f79052b055de934fd5ea565cdb10638b7e9ce58",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 178,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797512534404815700-68676.txt": {
+   "original_sha256": "8da6018d19212b98ed8185aa210030317e9eaccbcc966fab27f6ae7856f37bf6",
+   "released_sha256": "83f3b06202a8c9cc6bfb5743447896bb3751c215d792a74d7ae6c13de0788b07",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 48,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797512534786091600-39432.txt": {
+   "original_sha256": "6f6ae6146cef14a1acc973e7231cf2b165bb44d0a565e414bc2d7a9712e7f2fa",
+   "released_sha256": "c013106a5b0780524d4f29b7b1b79940267ef7de2ac345a4f9a14babfa996a5d",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 28,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797512599126108300-44576.txt": {
+   "original_sha256": "23610a4e1e20299c2842bbcded2ee9945b5f4eed80d2fbc910a6d8664cb7593e",
+   "released_sha256": "e908a55ac7c21c683849732df855864722d79fb115e0eb86ace17d113988ac60",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 10,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797512653867581800-61540.txt": {
+   "original_sha256": "5d7e257b966f4ef656146a1caba17232a605cedaac4f411a1492f70c790f218e",
+   "released_sha256": "88337c95cea18b420b8fd69526251d3085cd18858bf50b83cbf0a6f7bb2f2978",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 70,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797512688884861900-72264.txt": {
+   "original_sha256": "23610a4e1e20299c2842bbcded2ee9945b5f4eed80d2fbc910a6d8664cb7593e",
+   "released_sha256": "e908a55ac7c21c683849732df855864722d79fb115e0eb86ace17d113988ac60",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 10,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797512716997953200-40964.txt": {
+   "original_sha256": "ac207cb295bc7f0c1bf958fffdcbb4bb5b17f73cf66925f18a7738f2591de675",
+   "released_sha256": "fb68604f88a382e2c64962e4e31af91a82f59ea8200fb824f3f6efe2bc4f4ec5",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 80,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/logs/files-opened/1797512752729045200-64200.txt": {
+   "original_sha256": "ac207cb295bc7f0c1bf958fffdcbb4bb5b17f73cf66925f18a7738f2591de675",
+   "released_sha256": "fb68604f88a382e2c64962e4e31af91a82f59ea8200fb824f3f6efe2bc4f4ec5",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 80,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/astra/request-1.txt": {
+   "original_sha256": "bddfefa89aaca698f0a1f0741fe941c1530e648ce91a25e2ecbff67cfbb1b293",
+   "released_sha256": "364c60e975519d438f4c7ef9c310db27af6a74796b661a8a3c313a5dfb77e318",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 1,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/closing.json": {
+   "original_sha256": "24d2e630a031ecab1e6ab64172560458e2c00f7bbe181d2ecc0b01eca85ba95f",
+   "released_sha256": "f2464fae8dba01b1e2336d1295ec8fd775e7b9d1ae34470052127977b1b38fcf",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 0,
+    "local": 0,
+    "archive": 3
+   }
+  },
+  "results/h2/kit.json": {
+   "original_sha256": "db103efc50c2e9095a715d2ba3d55f7b09b949ac71b1e5469485e7ba0ed2d823",
+   "released_sha256": "e6a08664b292f2e5d7efee1aaa2a6f518dab548aa7069b9e43e1a42758538328",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 1,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/prompt-astra.md": {
+   "original_sha256": "bddfefa89aaca698f0a1f0741fe941c1530e648ce91a25e2ecbff67cfbb1b293",
+   "released_sha256": "364c60e975519d438f4c7ef9c310db27af6a74796b661a8a3c313a5dfb77e318",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 1,
+    "local": 0,
+    "archive": 0
+   }
+  },
+  "results/h2/reading-after-the-fact.json": {
+   "original_sha256": "23ccc49fea5288c8a1e7f91762defbf07c1fc69a032a69915177e5e072f08676",
+   "released_sha256": "704758e34766502b700129eec1d4f8bc9c2b9e45d4cbf1da876501df142772ef",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 0,
+    "session": 2,
+    "local": 2,
+    "archive": 0
+   }
+  },
+  "results/i/log.txt": {
+   "original_sha256": "e8be5d4c3960304142839a2daed96c75aec499393876cf99c8c6a389103a8d06",
+   "released_sha256": "5e88b5a36f7f43cbe01c095d81cdb47bc07246559fecba5924ddaa6e61856e19",
+   "replacements": {
+    "home": 0,
+    "user": 0,
+    "project": 1,
+    "session": 0,
+    "local": 0,
+    "archive": 0
+   }
+  }
+ }
+}

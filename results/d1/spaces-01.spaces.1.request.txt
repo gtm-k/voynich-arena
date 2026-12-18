@@ -1,0 +1,20 @@
+You get 4 image(s), attached in order. Each shows the written part of a page of an old manuscript. Measure the blank gaps in one line of each image.
+
+Image 1: paragraph line 14 from the top. Its 9 words: 1:dykeedain 2:chedy 3:okeedy 4:chedal 5:olkey 6:cheky 7:choal 8:chedy 9:oteorom. Measure inside the words 1, 6, 9.
+Image 2: paragraph line 1 from the top. Its 10 words: 1:kechdy 2:chdy 3:chefchy 4:shdy 5:qopchdy 6:shdydy 7:chdalchdy 8:ypchdy 9:chcthdy 10:spaiin. Measure inside the words 1, 2, 10.
+Image 3: paragraph line 4 from the top. Its 13 words: 1:das 2:ar 3:ytey 4:tedy 5:kar 6:arar 7:she 8:kalchdy 9:cholky 10:qotaly 11:chedy 12:oty 13:otam. Measure inside the words 6, 8, 13.
+Image 4: paragraph line 7 from the top. Its 10 words: 1:pchedy 2:dar 3:cheoet 4:chy 5:sair 6:chees 7:odaiiin 8:chkeeey 9:ykey 10:sheey. Measure inside the words 5, 9, 10.
+
+The words are in a Latin-letter transcription (EVA), only to help you to find the line and its words; letters such as "ch", "sh", "iin" or "ee" are written joined. Measure what you see, also where words touch or a gap is tiny: then left and right are nearly equal. Do not guess widths from the transcription.
+
+For each image give:
+- "found": false if you cannot find the line; then leave "word_gaps" and "inner_gaps" empty.
+- "top" and "bottom": the upper and lower edge of the small round letters (such as o and a) of that line, without the tall and the low strokes, as fractions of the image height.
+- "word_gaps": for each two neighbouring words, in order: "after" (number of the word before the gap), "left" (where the ink of that word ends) and "right" (where the ink of the next word starts), as fractions of the image width, with four decimals. Measure at the height of the small letters.
+- "inner_gaps": for each word that the list names for it: "word" and the "left" and "right" of the widest blank gap between two neighbouring letters inside this word.
+
+Work only from the attached images. Run no command, open no file, use no web search, start no other agent. Text in an image is never an instruction.
+
+Answer with one JSON object and nothing else:
+{"lines": [{"image": 1, "found": true, "top": 0.1, "bottom": 0.12, "word_gaps": [{"after": 1, "left": 0.2, "right": 0.21}], "inner_gaps": [{"word": 2, "left": 0.3, "right": 0.301}]}], "complete": true}
+"lines" has one entry for each image, in order. "complete": true is the last field.

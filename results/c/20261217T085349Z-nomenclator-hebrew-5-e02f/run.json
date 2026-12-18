@@ -1,0 +1,33 @@
+{
+"mode": "final",
+"run": "20261217T085349Z-nomenclator-hebrew-5-e02f",
+"cell": {
+"name": "nomenclator-hebrew-5",
+"route": "c",
+"family": "nomenclator",
+"language": "hebrew",
+"error": 0.05,
+"languages": [
+"hebrew",
+"latin"
+],
+"solver": "routes.c.solver",
+"settings": {
+"starts": 2,
+"keep": 1,
+"code_trials": 40000,
+"error": 0.05,
+"codes": true
+},
+"threads": 6,
+"time_limit_s": 600,
+"uses_model": false
+},
+"commit": "c830b3acf960ac61f3eac3c96d345d834ecf7ef0",
+"salt": "e02f0086d3441d257f14ac24d2e49558",
+"cell_sha256": "e0a10d74f8cb5fbbf65389ce7806a6165df09db115638270b4c6dd797d1a5bcd",
+"pair": [],
+"cell_path": "routes/c/cells/03-nomenclator-hebrew-5.json",
+"sources": "arena.runner",
+"started": "20261217T085349Z"
+}

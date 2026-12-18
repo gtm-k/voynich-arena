@@ -1,0 +1,37 @@
+{
+"mode": "final",
+"run": "20261217T094807Z-italian-5-free-6ec3",
+"cell": {
+"name": "italian-5-free",
+"route": "a",
+"family": "verbose_free",
+"language": "italian",
+"error": 0.05,
+"languages": [
+"latin",
+"italian"
+],
+"solver": "routes.a.solver",
+"settings": {
+"space_mode": "free",
+"losses": [
+6,
+14,
+30
+],
+"starts": 4
+},
+"threads": 10,
+"time_limit_s": 600,
+"uses_model": false
+},
+"commit": "9cd949d3f50eca85f47c4efc44f64f72536af54c",
+"salt": "6ec340cac8f861e46145e39b3d21700f",
+"cell_sha256": "145ffc1c123470816a51956c641b96dda1f443975b4dc295469d2599786de11b",
+"pair": [
+"20261217T094807Z-italian-5-hard-6ec3"
+],
+"cell_path": "routes/a/cells/italian-5-free.json",
+"sources": "arena.runner",
+"started": "20261217T094807Z"
+}

@@ -1,0 +1,4805 @@
+{
+"outcome": "done",
+"why": "",
+"solver_seed": 687142429,
+"input_sha256": "83dbe4be2d50ff86ad3704d6f808463fa8d2357c0efa09f5e49712da9ab95d1a",
+"solving_sha256": "48fd82cf6873ce559febefe0bda00a69477a03b1b9adf44b0182c8740b198cc5",
+"keys": {
+"latin": {
+"schema_version": 2,
+"space_mode": "hard",
+"language": "latin",
+"units": [
+{
+"glyphs": "Cedy",
+"out": "i",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Ceey",
+"out": "o",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Cey",
+"out": "a",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Sedy",
+"out": "e",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "aiin",
+"out": "d",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "daiin",
+"out": "u",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "ol",
+"out": "p",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokCdy",
+"out": "q",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokCedy",
+"out": "x",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokCey",
+"out": "y",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokCy",
+"out": "z",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokaiin",
+"out": "t",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokain",
+"out": "c",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokal",
+"out": "r",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokar",
+"out": "l",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokdy",
+"out": "k",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokeedy",
+"out": "s",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokeeedy",
+"out": "f",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokeey",
+"out": "m",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokey",
+"out": "n",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokol",
+"out": "g",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokor",
+"out": "h",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qoky",
+"out": "b",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Ceedy",
+"out": "o",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "al",
+"out": "u",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "ar",
+"out": "n",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "dal",
+"out": "i",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okCdy",
+"out": "p",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okCedy",
+"out": "q",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okCey",
+"out": "z",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okCy",
+"out": "x",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okaiin",
+"out": "r",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okain",
+"out": "c",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okal",
+"out": "m",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okar",
+"out": "l",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okdy",
+"out": "k",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okedy",
+"out": "s",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okeedy",
+"out": "a",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okeeedy",
+"out": "y",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okeey",
+"out": "b",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okey",
+"out": "g",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okol",
+"out": "h",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okor",
+"out": "f",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "oky",
+"out": "t",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "or",
+"out": "d",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokedy",
+"out": "e",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Sey",
+"out": "e",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "ain",
+"out": "i",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "dain",
+"out": "t",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "dar",
+"out": "o",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "lkaiin",
+"out": "n",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "lkain",
+"out": "g",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "otCdy",
+"out": "k",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "otCedy",
+"out": "y",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "otCey",
+"out": "x",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "otCy",
+"out": "p",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "otaiin",
+"out": "m",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "otain",
+"out": "l",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "otal",
+"out": "u",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "otar",
+"out": "f",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "otdy",
+"out": "h",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "oteedy",
+"out": "c",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "oteeedy",
+"out": "z",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "oteey",
+"out": "a",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "otey",
+"out": "b",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "otol",
+"out": "q",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "otor",
+"out": "d",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "oty",
+"out": "s",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qol",
+"out": "r",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Cdy",
+"out": "a",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Cor",
+"out": "b",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "SKy",
+"out": "d",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Saiin",
+"out": "y",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Sain",
+"out": "g",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Sal",
+"out": "k",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Sar",
+"out": "f",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "SeKy",
+"out": "s",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Seedy",
+"out": "e",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Seeey",
+"out": "x",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Seey",
+"out": "i",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Seody",
+"out": "q",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Seol",
+"out": "c",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Sody",
+"out": "h",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Sol",
+"out": "l",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Sor",
+"out": "z",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Sy",
+"out": "m",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "dy",
+"out": "r",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "otedy",
+"out": "u",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "saiin",
+"out": "t",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "sain",
+"out": "n",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "y",
+"out": "p",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "CKey",
+"out": "l",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "CKy",
+"out": "e",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Col",
+"out": "i",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "air",
+"out": "z",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "dair",
+"out": "t",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qotCdy",
+"out": "x",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qotCedy",
+"out": "g",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qotCey",
+"out": "y",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qotCy",
+"out": "p",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qotaiin",
+"out": "d",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qotain",
+"out": "n",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qotal",
+"out": "r",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qotar",
+"out": "o",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qotdy",
+"out": "h",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qoteedy",
+"out": "a",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qoteeedy",
+"out": "f",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qoteey",
+"out": "b",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qotey",
+"out": "c",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qotol",
+"out": "k",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qotor",
+"out": "q",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qoty",
+"out": "u",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "raiin",
+"out": "m",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "sar",
+"out": "s",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Ceol",
+"out": "e",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "am",
+"out": "f",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "dam",
+"out": "a",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "lCedy",
+"out": "u",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "lCey",
+"out": "s",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkCdy",
+"out": "q",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkCedy",
+"out": "c",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkCey",
+"out": "p",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkCy",
+"out": "k",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkaiin",
+"out": "b",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkain",
+"out": "l",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkal",
+"out": "y",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkar",
+"out": "o",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkdy",
+"out": "z",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkedy",
+"out": "t",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkeedy",
+"out": "n",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkeeedy",
+"out": "h",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkeey",
+"out": "r",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkey",
+"out": "x",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkol",
+"out": "g",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkor",
+"out": "d",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olky",
+"out": "m",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qotedy",
+"out": "i",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "C",
+"out": "e",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "x",
+"out": "m",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "S",
+"out": "i",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "SK",
+"out": "h",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "T",
+"out": "p",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "dC",
+"out": "l",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "dl",
+"out": "q",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "dol",
+"out": "z",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "k",
+"out": "r",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "l",
+"out": "t",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "lC",
+"out": "a",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "lk",
+"out": "c",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "lpC",
+"out": "x",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "o",
+"out": "y",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ols",
+"out": "f",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "opC",
+"out": "d",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ot",
+"out": "o",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qoK",
+"out": "g",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qok",
+"out": "s",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qotC",
+"out": "b",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "r",
+"out": "n",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ry",
+"out": "k",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "t",
+"out": "u",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "dal",
+"out": "b",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "daly",
+"out": "k",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "f",
+"out": "o",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "kC",
+"out": "m",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "lfC",
+"out": "z",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "lkC",
+"out": "x",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "of",
+"out": "y",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "oiin",
+"out": "q",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ok",
+"out": "e",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "olk",
+"out": "n",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "or",
+"out": "a",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "pC",
+"out": "t",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qokS",
+"out": "p",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qolC",
+"out": "d",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "rS",
+"out": "c",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "s",
+"out": "i",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "sok",
+"out": "f",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "solC",
+"out": "l",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "tC",
+"out": "r",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "tS",
+"out": "h",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "yk",
+"out": "s",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ypC",
+"out": "g",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "yt",
+"out": "u",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ST",
+"out": "t",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "aly",
+"out": "f",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "dary",
+"out": "z",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "do",
+"out": "e",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "dor",
+"out": "b",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "lt",
+"out": "p",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ly",
+"out": "y",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "od",
+"out": "a",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "okC",
+"out": "c",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ol",
+"out": "i",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "olC",
+"out": "s",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "olpC",
+"out": "k",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "om",
+"out": "q",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "otS",
+"out": "x",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "p",
+"out": "o",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qolk",
+"out": "n",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qopC",
+"out": "d",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qot",
+"out": "u",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "sC",
+"out": "l",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "sS",
+"out": "g",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "sar",
+"out": "m",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "sol",
+"out": "r",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "y",
+"out": "h",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "CT",
+"out": "i",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "aiiin",
+"out": "k",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ar",
+"out": "e",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "daiir",
+"out": "b",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "dar",
+"out": "a",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "dyk",
+"out": "c",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "es",
+"out": "z",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ls",
+"out": "x",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "oC",
+"out": "d",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "oS",
+"out": "y",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "oT",
+"out": "g",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ody",
+"out": "h",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ofC",
+"out": "q",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "oly",
+"out": "f",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "op",
+"out": "m",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "opS",
+"out": "n",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "orC",
+"out": "r",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qo",
+"out": "t",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qoC",
+"out": "o",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qolS",
+"out": "l",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "yC",
+"out": "s",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "yS",
+"out": "u",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ykC",
+"out": "p",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "CK",
+"out": "p",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "K",
+"out": "m",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "aiir",
+"out": "k",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "air",
+"out": "y",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "dS",
+"out": "t",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "da",
+"out": "e",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "dk",
+"out": "q",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ory",
+"out": "f",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "pS",
+"out": "b",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "q",
+"out": "r",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qofC",
+"out": "h",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qokC",
+"out": "a",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qol",
+"out": "u",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qop",
+"out": "d",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qor",
+"out": "x",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qotS",
+"out": "g",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "rC",
+"out": "s",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "sal",
+"out": "c",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "sk",
+"out": "o",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "so",
+"out": "i",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "solk",
+"out": "l",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "sy",
+"out": "z",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ytC",
+"out": "n",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "CP",
+"out": "r",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "Cx",
+"out": "h",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ail",
+"out": "k",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "al",
+"out": "i",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ary",
+"out": "f",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "d",
+"out": "t",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "dair",
+"out": "a",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "dyt",
+"out": "p",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "fC",
+"out": "d",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "kS",
+"out": "g",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "lS",
+"out": "m",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "oK",
+"out": "e",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "oiiin",
+"out": "q",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "okS",
+"out": "z",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "olS",
+"out": "u",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "olt",
+"out": "l",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "os",
+"out": "o",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "otC",
+"out": "c",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qoT",
+"out": "x",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "sair",
+"out": "y",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "soiin",
+"out": "b",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "sor",
+"out": "n",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "",
+"out": "s",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "aiin",
+"out": "s",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "al",
+"out": "t",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ar",
+"out": "m",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "dy",
+"out": "a",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eam",
+"out": "p",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "edar",
+"out": "g",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "edo",
+"out": "k",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "edor",
+"out": "h",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "edy",
+"out": "e",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eeaiin",
+"out": "z",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eedal",
+"out": "l",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eedy",
+"out": "i",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eeey",
+"out": "x",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eeody",
+"out": "f",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eey",
+"out": "o",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "es",
+"out": "d",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "h",
+"out": "q",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "iin",
+"out": "y",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "l",
+"out": "n",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ody",
+"out": "r",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "oin",
+"out": "b",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "or",
+"out": "c",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "y",
+"out": "u",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "als",
+"out": "a",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "am",
+"out": "t",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "as",
+"out": "o",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "d",
+"out": "n",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "daiin",
+"out": "l",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "edain",
+"out": "m",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eds",
+"out": "h",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eedaiin",
+"out": "f",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eeeos",
+"out": "q",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eeo",
+"out": "g",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eeos",
+"out": "c",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eo",
+"out": "d",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eody",
+"out": "u",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eol",
+"out": "i",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eols",
+"out": "k",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eory",
+"out": "z",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eos",
+"out": "s",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "er",
+"out": "y",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ey",
+"out": "e",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "iiin",
+"out": "x",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ory",
+"out": "b",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "r",
+"out": "r",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "sy",
+"out": "p",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "aiiin",
+"out": "m",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "air",
+"out": "s",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "daiiin",
+"out": "q",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "dain",
+"out": "o",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "dol",
+"out": "h",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eaiin",
+"out": "b",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eda",
+"out": "y",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "edaiiin",
+"out": "z",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "edaiin",
+"out": "l",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "edal",
+"out": "u",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "edol",
+"out": "f",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eeedy",
+"out": "a",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eeod",
+"out": "c",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eeol",
+"out": "i",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eor",
+"out": "n",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ery",
+"out": "d",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "oiin",
+"out": "r",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ol",
+"out": "e",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "osy",
+"out": "k",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "oy",
+"out": "p",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "s",
+"out": "t",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "saiin",
+"out": "g",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "sdy",
+"out": "x",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "C",
+"out": "k",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ady",
+"out": "b",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "aiir",
+"out": "l",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ain",
+"out": "s",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "do",
+"out": "z",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "e",
+"out": "h",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eal",
+"out": "m",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ed",
+"out": "a",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "edair",
+"out": "o",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "edam",
+"out": "y",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eeam",
+"out": "p",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eed",
+"out": "e",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eedar",
+"out": "r",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eeor",
+"out": "f",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eeoy",
+"out": "g",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ees",
+"out": "t",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eod",
+"out": "d",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eoy",
+"out": "q",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "o",
+"out": "i",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ols",
+"out": "n",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "oly",
+"out": "u",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "sd",
+"out": "x",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "yl",
+"out": "c",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "aiis",
+"out": "i",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ail",
+"out": "z",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "an",
+"out": "u",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ary",
+"out": "s",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "dair",
+"out": "b",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "dal",
+"out": "e",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "daly",
+"out": "q",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "dam",
+"out": "l",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "dl",
+"out": "d",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "dor",
+"out": "c",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ealy",
+"out": "m",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ear",
+"out": "t",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ee",
+"out": "p",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eedam",
+"out": "r",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eeed",
+"out": "g",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eeeody",
+"out": "x",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eees",
+"out": "k",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eel",
+"out": "h",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eoly",
+"out": "a",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "in",
+"out": "n",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "od",
+"out": "f",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ok",
+"out": "o",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ry",
+"out": "y",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "a",
+"out": "e",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "aim",
+"out": "q",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ais",
+"out": "y",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "alsy",
+"out": "b",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "aly",
+"out": "t",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "dar",
+"out": "u",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eain",
+"out": "l",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eeal",
+"out": "r",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eear",
+"out": "o",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eedain",
+"out": "n",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eedo",
+"out": "d",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eeeo",
+"out": "z",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eer",
+"out": "p",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eesy",
+"out": "a",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eom",
+"out": "f",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "esy",
+"out": "k",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "iir",
+"out": "s",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "m",
+"out": "m",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "oiiin",
+"out": "i",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "om",
+"out": "c",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "os",
+"out": "x",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "sairy",
+"out": "h",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "yr",
+"out": "g",
+"cost": 1,
+"pos": "end"
+}
+]
+},
+"italian": {
+"schema_version": 2,
+"space_mode": "hard",
+"language": "italian",
+"units": [
+{
+"glyphs": "Cedy",
+"out": "e",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Ceey",
+"out": "o",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Cey",
+"out": "p",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Sedy",
+"out": "i",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "aiin",
+"out": "s",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "daiin",
+"out": "u",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "ol",
+"out": "m",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokCdy",
+"out": "f",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokCey",
+"out": "z",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokCy",
+"out": "b",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokaiin",
+"out": "r",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokain",
+"out": "t",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokal",
+"out": "l",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokar",
+"out": "c",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokdy",
+"out": "x",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokeedy",
+"out": "a",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokeeedy",
+"out": "q",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokeey",
+"out": "n",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokey",
+"out": "d",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokol",
+"out": "h",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qoky",
+"out": "g",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Ceedy",
+"out": "c",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "ar",
+"out": "n",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "dal",
+"out": "e",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okCdy",
+"out": "m",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okCedy",
+"out": "x",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okCey",
+"out": "z",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okaiin",
+"out": "l",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okain",
+"out": "d",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okal",
+"out": "t",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okar",
+"out": "s",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okdy",
+"out": "q",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okedy",
+"out": "o",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okeedy",
+"out": "i",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okeeedy",
+"out": "b",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okeey",
+"out": "p",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okey",
+"out": "g",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okol",
+"out": "f",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "okor",
+"out": "h",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "oky",
+"out": "r",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "or",
+"out": "u",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qokedy",
+"out": "a",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Sey",
+"out": "e",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "ain",
+"out": "s",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "dain",
+"out": "a",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "dar",
+"out": "u",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "lkaiin",
+"out": "f",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "lkain",
+"out": "q",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "otCdy",
+"out": "x",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "otCey",
+"out": "b",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "otCy",
+"out": "g",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "otaiin",
+"out": "h",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "otain",
+"out": "n",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "otal",
+"out": "t",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "otar",
+"out": "r",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "otdy",
+"out": "z",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "oteedy",
+"out": "o",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "oteeedy",
+"out": "d",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "oteey",
+"out": "i",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "otey",
+"out": "c",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "otor",
+"out": "p",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "oty",
+"out": "m",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qol",
+"out": "l",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Cdy",
+"out": "t",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Cor",
+"out": "h",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "SKy",
+"out": "c",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Saiin",
+"out": "b",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Sain",
+"out": "x",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Sal",
+"out": "q",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Sar",
+"out": "f",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "SeKy",
+"out": "g",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Seedy",
+"out": "o",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Seeey",
+"out": "m",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Seey",
+"out": "e",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Seody",
+"out": "p",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Seol",
+"out": "n",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Sor",
+"out": "z",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Sy",
+"out": "d",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "dy",
+"out": "l",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "otedy",
+"out": "i",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "saiin",
+"out": "a",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "sain",
+"out": "s",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "y",
+"out": "r",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "CKy",
+"out": "i",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Col",
+"out": "n",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "air",
+"out": "q",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "dair",
+"out": "l",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qotCedy",
+"out": "x",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qotCey",
+"out": "f",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qotCy",
+"out": "m",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qotaiin",
+"out": "r",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qotain",
+"out": "u",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qotal",
+"out": "a",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qotar",
+"out": "d",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qotdy",
+"out": "z",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qoteedy",
+"out": "e",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qoteeedy",
+"out": "b",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qoteey",
+"out": "t",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qotey",
+"out": "g",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qotol",
+"out": "h",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qotor",
+"out": "p",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qoty",
+"out": "o",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "raiin",
+"out": "s",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "sar",
+"out": "c",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "Ceol",
+"out": "e",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "am",
+"out": "q",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "dam",
+"out": "r",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "lCedy",
+"out": "u",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "lCey",
+"out": "i",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkCdy",
+"out": "x",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkCedy",
+"out": "c",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkCey",
+"out": "d",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkCy",
+"out": "f",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkaiin",
+"out": "g",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkain",
+"out": "s",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkal",
+"out": "p",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkar",
+"out": "o",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkdy",
+"out": "b",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkeedy",
+"out": "t",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkeeedy",
+"out": "h",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkeey",
+"out": "n",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkey",
+"out": "m",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olkor",
+"out": "z",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "olky",
+"out": "l",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "qotedy",
+"out": "a",
+"cost": 1,
+"pos": "word"
+},
+{
+"glyphs": "C",
+"out": "e",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "x",
+"out": "f",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "S",
+"out": "i",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "SK",
+"out": "b",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "T",
+"out": "s",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "dC",
+"out": "c",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "dl",
+"out": "x",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "dol",
+"out": "m",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "k",
+"out": "u",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "l",
+"out": "r",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "lC",
+"out": "l",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "o",
+"out": "g",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ols",
+"out": "q",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "opC",
+"out": "p",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ot",
+"out": "n",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qoK",
+"out": "d",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qok",
+"out": "o",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qotC",
+"out": "h",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "r",
+"out": "t",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ry",
+"out": "z",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "t",
+"out": "a",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "dal",
+"out": "c",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "daly",
+"out": "x",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "kC",
+"out": "d",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "lfC",
+"out": "q",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "lkC",
+"out": "f",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "of",
+"out": "h",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "oiin",
+"out": "z",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ok",
+"out": "e",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "olk",
+"out": "g",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "or",
+"out": "a",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "pC",
+"out": "r",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qokS",
+"out": "s",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qolC",
+"out": "t",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "rS",
+"out": "n",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "s",
+"out": "o",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "sok",
+"out": "p",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "solC",
+"out": "b",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "tC",
+"out": "l",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "tS",
+"out": "m",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "yk",
+"out": "u",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "yt",
+"out": "i",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ST",
+"out": "d",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "aly",
+"out": "b",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "dary",
+"out": "h",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "do",
+"out": "o",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "dor",
+"out": "q",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "lt",
+"out": "p",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ly",
+"out": "x",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "od",
+"out": "a",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "okC",
+"out": "c",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ol",
+"out": "e",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "olC",
+"out": "u",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "olpC",
+"out": "f",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "om",
+"out": "z",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "otS",
+"out": "g",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qolk",
+"out": "r",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qopC",
+"out": "s",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qot",
+"out": "i",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "sC",
+"out": "n",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "sS",
+"out": "t",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "sar",
+"out": "l",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "sol",
+"out": "m",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "CT",
+"out": "t",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ar",
+"out": "o",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "daiir",
+"out": "q",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "dar",
+"out": "s",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "dyk",
+"out": "a",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ls",
+"out": "g",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "oC",
+"out": "m",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "oS",
+"out": "b",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "oT",
+"out": "p",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ody",
+"out": "x",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ofC",
+"out": "d",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "oly",
+"out": "z",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "op",
+"out": "n",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "opS",
+"out": "l",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "orC",
+"out": "r",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qo",
+"out": "i",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qoC",
+"out": "f",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qolS",
+"out": "c",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "yC",
+"out": "e",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "yS",
+"out": "u",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ykC",
+"out": "h",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "CK",
+"out": "t",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "K",
+"out": "h",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "aiir",
+"out": "z",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "air",
+"out": "b",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "dS",
+"out": "u",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "da",
+"out": "c",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "dk",
+"out": "x",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ory",
+"out": "q",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "pS",
+"out": "o",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "q",
+"out": "s",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qofC",
+"out": "m",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qol",
+"out": "l",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qop",
+"out": "p",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qor",
+"out": "e",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qotS",
+"out": "d",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "rC",
+"out": "i",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "sal",
+"out": "f",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "so",
+"out": "a",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "solk",
+"out": "n",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "sy",
+"out": "g",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ytC",
+"out": "r",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "CP",
+"out": "d",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "Cx",
+"out": "c",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ail",
+"out": "m",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "al",
+"out": "i",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "ary",
+"out": "z",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "d",
+"out": "o",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "dair",
+"out": "l",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "dyt",
+"out": "u",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "fC",
+"out": "g",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "kS",
+"out": "f",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "lS",
+"out": "r",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "oK",
+"out": "p",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "oiiin",
+"out": "h",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "okS",
+"out": "x",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "olS",
+"out": "a",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "olt",
+"out": "t",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "os",
+"out": "n",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "otC",
+"out": "e",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "qoT",
+"out": "b",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "soiin",
+"out": "q",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "sor",
+"out": "s",
+"cost": 1,
+"pos": "start"
+},
+{
+"glyphs": "aiin",
+"out": "l",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "al",
+"out": "n",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ar",
+"out": "s",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "dy",
+"out": "a",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "edar",
+"out": "m",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "edo",
+"out": "q",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "edor",
+"out": "g",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "edy",
+"out": "e",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eeaiin",
+"out": "x",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eedal",
+"out": "f",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eedy",
+"out": "o",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eeey",
+"out": "p",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eey",
+"out": "c",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "es",
+"out": "r",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "h",
+"out": "h",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "iin",
+"out": "z",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "l",
+"out": "d",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ody",
+"out": "t",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "oin",
+"out": "b",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "or",
+"out": "u",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "y",
+"out": "i",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "als",
+"out": "o",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "am",
+"out": "a",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "as",
+"out": "u",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "daiin",
+"out": "s",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "edain",
+"out": "d",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eds",
+"out": "f",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eedaiin",
+"out": "p",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eeeos",
+"out": "z",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eeos",
+"out": "m",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eo",
+"out": "l",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eody",
+"out": "r",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eol",
+"out": "c",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eols",
+"out": "x",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eory",
+"out": "b",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eos",
+"out": "g",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "er",
+"out": "q",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ey",
+"out": "i",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "iiin",
+"out": "e",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ory",
+"out": "t",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "r",
+"out": "n",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "sy",
+"out": "h",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "aiiin",
+"out": "d",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "air",
+"out": "r",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "daiiin",
+"out": "x",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "dain",
+"out": "m",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "dol",
+"out": "i",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eaiin",
+"out": "q",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eda",
+"out": "z",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "edaiin",
+"out": "l",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "edal",
+"out": "n",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "edol",
+"out": "c",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eeedy",
+"out": "t",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eeod",
+"out": "g",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eeol",
+"out": "o",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eor",
+"out": "s",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ery",
+"out": "f",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ol",
+"out": "e",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "osy",
+"out": "b",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "oy",
+"out": "h",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "s",
+"out": "a",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "saiin",
+"out": "p",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "sdy",
+"out": "u",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "C",
+"out": "h",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ady",
+"out": "f",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "aiir",
+"out": "m",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ain",
+"out": "a",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "do",
+"out": "t",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "e",
+"out": "q",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eal",
+"out": "u",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ed",
+"out": "o",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "edair",
+"out": "g",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "edam",
+"out": "x",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eeam",
+"out": "z",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eed",
+"out": "n",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eedar",
+"out": "s",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eeor",
+"out": "l",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ees",
+"out": "r",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eod",
+"out": "d",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "o",
+"out": "i",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ols",
+"out": "e",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "oly",
+"out": "c",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "sd",
+"out": "b",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "yl",
+"out": "p",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "aiis",
+"out": "r",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ail",
+"out": "b",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "an",
+"out": "c",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ary",
+"out": "d",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "dair",
+"out": "x",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "dal",
+"out": "i",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "dam",
+"out": "p",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "dl",
+"out": "t",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "dor",
+"out": "l",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ealy",
+"out": "m",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ear",
+"out": "e",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ee",
+"out": "a",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eedam",
+"out": "q",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eeed",
+"out": "g",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eeeody",
+"out": "z",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eel",
+"out": "f",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eoly",
+"out": "n",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "in",
+"out": "u",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "od",
+"out": "s",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ok",
+"out": "o",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ry",
+"out": "h",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "a",
+"out": "u",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "aim",
+"out": "d",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "ais",
+"out": "h",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "alsy",
+"out": "f",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "aly",
+"out": "a",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "dar",
+"out": "p",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eain",
+"out": "x",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eeal",
+"out": "m",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eear",
+"out": "o",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eedain",
+"out": "s",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eeeo",
+"out": "g",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eer",
+"out": "c",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "eesy",
+"out": "l",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "esy",
+"out": "z",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "iir",
+"out": "e",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "m",
+"out": "n",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "oiiin",
+"out": "r",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "om",
+"out": "i",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "os",
+"out": "t",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "sairy",
+"out": "q",
+"cost": 1,
+"pos": "end"
+},
+{
+"glyphs": "yr",
+"out": "b",
+"cost": 1,
+"pos": "end"
+}
+]
+}
+},
+"signs": {
+"A": "a",
+"B": "S",
+"C": "o",
+"D": "q",
+"E": "",
+"F": "F",
+"G": "c",
+"H": "",
+"I": "t",
+"J": "",
+"K": "i",
+"L": "g",
+"M": "s",
+"N": "",
+"O": "C",
+"P": "",
+"Q": "m",
+"R": "p",
+"S": "P",
+"T": "n",
+"U": "e",
+"V": "r",
+"W": "",
+"X": "l",
+"Y": "d",
+"Z": "f",
+"a": "T",
+"b": "k",
+"c": "x",
+"d": "K",
+"e": "?",
+"f": "h",
+"g": "b",
+"h": "y"
+},
+"output_sha256": "0507b2776d074f0d240db040a006a4f4b0ff73c40e25ef33d5d57ddcce9d5fcb",
+"seconds_by_language": {
+"latin": 8.672000000020489,
+"italian": 7.170999999972992
+},
+"seconds": 15.84299999999348
+}

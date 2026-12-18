@@ -1,0 +1,33 @@
+{
+"mode": "final",
+"run": "20261217T084002Z-simple-hebrew-5-628a",
+"cell": {
+"name": "simple-hebrew-5",
+"route": "c",
+"family": "simple",
+"language": "hebrew",
+"error": 0.05,
+"languages": [
+"hebrew",
+"latin"
+],
+"solver": "routes.c.solver",
+"settings": {
+"starts": 2,
+"keep": 1,
+"code_trials": 40000,
+"error": 0.05,
+"codes": false
+},
+"threads": 6,
+"time_limit_s": 600,
+"uses_model": false
+},
+"commit": "c830b3acf960ac61f3eac3c96d345d834ecf7ef0",
+"salt": "628a1f6dfb33638a9cb717be940b84b6",
+"cell_sha256": "7c32c94aeefc88003cc7bd59c4fd6e05072bd974719b7765b0a2e831c269cf25",
+"pair": [],
+"cell_path": "routes/c/cells/01-simple-hebrew-5.json",
+"sources": "arena.runner",
+"started": "20261217T084002Z"
+}

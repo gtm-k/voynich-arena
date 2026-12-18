@@ -1,0 +1,65 @@
+{
+ "name": "hebrew",
+ "alphabet": "אבגדהוזחטיכלמנסעפצקרשת",
+ "marks": [
+  [
+   "(?<=[א-ת])[\"״”“'׳]+(?=[א-ת])",
+   ""
+  ]
+ ],
+ "letters": [
+  [
+   "ך",
+   "כ"
+  ],
+  [
+   "ם",
+   "מ"
+  ],
+  [
+   "ן",
+   "נ"
+  ],
+  [
+   "ף",
+   "פ"
+  ],
+  [
+   "ץ",
+   "צ"
+  ]
+ ],
+ "works": {
+  "model": [
+   {
+    "path": "hebrew/ohr_zarua",
+    "work": "Isaac of Vienna, Or Zarua",
+    "sha256": "71565b2b7baec06df73e0359985cbe61840654fdc8edc6480c4c337f4f3757c2"
+   },
+   {
+    "path": "hebrew/akeidat_yitzchak",
+    "work": "Arama, Akedat Yitzhak",
+    "sha256": "9722e2d982bbb8c28932bfbab149c1d1c998453754e32848f9732e020ef72370"
+   }
+  ],
+  "calibration": [
+   {
+    "path": "hebrew/sefer_yereim",
+    "work": "Eliezer of Metz, Sefer Yereim",
+    "sha256": "d62a62b73ef2966f1e7c161bcf377e27f846ab57c017f4b6698cb2810ff76dd9"
+   },
+   {
+    "path": "hebrew/moreh_nevuchim_ibn_tibbon",
+    "work": "Guide for the Perplexed, Ibn Tibbon",
+    "sha256": "7511fcd9c604b412426515d3b2505e0ffa7d7523bf5b6831622659230f3a8739"
+   }
+  ],
+  "controls": [
+   {
+    "path": "hebrew/menorat_hamaor",
+    "work": "Al-Nakawa, Menorat ha-Maor",
+    "sha256": "bf4e62660d58565dd48ee05d90867112dfa13635171caa8185785bb90ae04bf8"
+   }
+  ]
+ }
+}

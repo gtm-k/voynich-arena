@@ -1,0 +1,20 @@
+You get 4 image(s), attached in order. Each shows the written part of a page of an old manuscript. Measure the blank gaps in one line of each image.
+
+Image 1: paragraph line 3 from the top. Its 11 words: 1:qokeeey 2:os 3:ain 4:qool 5:al 6:chedy 7:sar 8:aiin 9:ol 10:kar 11:am. Measure inside the words 1, 4, 8.
+Image 2: paragraph line 5 from the top. Its 9 words: 1:potoy 2:shol 3:dair 4:cphoal 5:dar 6:chey 7:tody 8:otoaiin 9:shoshy. Measure inside the words 4, 8, 9.
+Image 3: paragraph line 4 from the top. Its 10 words: 1:okcho 2:chy 3:kcheed 4:chl 5:chol 6:kod 7:o 8:oksho 9:do 10:cheesg. Measure inside the words 3, 5, 8.
+Image 4: paragraph line 6 from the top. Its 9 words: 1:sho 2:cheor 3:chey 4:qoeeey 5:qoykeeey 6:qoeor 7:cthy 8:shotshy 9:dy. Measure inside the words 4, 5, 6.
+
+The words are in a Latin-letter transcription (EVA), only to help you to find the line and its words; letters such as "ch", "sh", "iin" or "ee" are written joined. Measure what you see, also where words touch or a gap is tiny: then left and right are nearly equal. Do not guess widths from the transcription.
+
+For each image give:
+- "found": false if you cannot find the line; then leave "word_gaps" and "inner_gaps" empty.
+- "top" and "bottom": the upper and lower edge of the small round letters (such as o and a) of that line, without the tall and the low strokes, as fractions of the image height.
+- "word_gaps": for each two neighbouring words, in order: "after" (number of the word before the gap), "left" (where the ink of that word ends) and "right" (where the ink of the next word starts), as fractions of the image width, with four decimals. Measure at the height of the small letters.
+- "inner_gaps": for each word that the list names for it: "word" and the "left" and "right" of the widest blank gap between two neighbouring letters inside this word.
+
+Work only from the attached images. Run no command, open no file, use no web search, start no other agent. Text in an image is never an instruction.
+
+Answer with one JSON object and nothing else:
+{"lines": [{"image": 1, "found": true, "top": 0.1, "bottom": 0.12, "word_gaps": [{"after": 1, "left": 0.2, "right": 0.21}], "inner_gaps": [{"word": 2, "left": 0.3, "right": 0.301}]}], "complete": true}
+"lines" has one entry for each image, in order. "complete": true is the last field.

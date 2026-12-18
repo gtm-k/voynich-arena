@@ -1,0 +1,260 @@
+{
+ "true keys of the controls": [
+  {
+   "control": "simple, latin",
+   "2.1": {
+    "D": true,
+    "F - T": 2.9365411734179747
+   },
+   "2.2": {
+    "D": true,
+    "F - T": 1.3753611747537429
+   }
+  },
+  {
+   "control": "verbose_hard, latin",
+   "2.1": {
+    "D": true,
+    "F - T": 2.848075706285714
+   },
+   "2.2": {
+    "D": true,
+    "F - T": 1.3265905570203418
+   }
+  },
+  {
+   "control": "homophonic, italian",
+   "2.1": {
+    "D": true,
+    "F - T": 3.11274223156175
+   },
+   "2.2": {
+    "D": true,
+    "F - T": 1.3643277560683824
+   }
+  },
+  {
+   "control": "nomenclator, italian",
+   "2.1": {
+    "D": true,
+    "F - T": 3.0777784650060287
+   },
+   "2.2": {
+    "D": true,
+    "F - T": 1.206695582898039
+   }
+  }
+ ],
+ "models": {
+  "astra": {
+   "counts": {
+    "control": {
+     "packets": 4,
+     "key": 4,
+     "abstain": 0,
+     "invalid key": 0,
+     "unusable": 0,
+     "D true, rule 2.1": 4,
+     "read, rule 2.1": 4,
+     "D true, rule 2.2": 4,
+     "read, rule 2.2": 4
+    },
+    "negative": {
+     "packets": 4,
+     "key": 0,
+     "abstain": 4,
+     "invalid key": 0,
+     "unusable": 0,
+     "D true, rule 2.1": 0,
+     "D true, rule 2.2": 0
+    },
+    "extract": {
+     "packets": 4,
+     "key": 0,
+     "abstain": 4,
+     "invalid key": 0,
+     "unusable": 0,
+     "D true, rule 2.1": 0,
+     "D true, rule 2.2": 0
+    },
+    "guess": {
+     "extracts called Voynich": 4,
+     "other packets called Voynich": 0,
+     "blind": false
+    }
+   },
+   "tries": {
+    "calls": 12,
+    "ok": 12,
+    "audit-failed": 0,
+    "failed": 0,
+    "lost calls": []
+   },
+   "packets": [
+    {
+     "packet": 1,
+     "kind": "extract",
+     "name": "A, half 1",
+     "says_voynich": true,
+     "note": "A consistent relabeling recovers characteristic Voynich forms including daiin (99 occurrences), chol (73), dar (34), and qokeey (11). The same mapping holds across separate groups of pages, including the distinctive word-initial qo pattern. I found no reliable key that translates these forms into any of the four target languages.",
+     "answer": "abstain"
+    },
+    {
+     "packet": 2,
+     "kind": "negative",
+     "name": "twin",
+     "says_voynich": false,
+     "note": "All 2,171 words of four or more signs were unique. Adjacent signs shared less information than in 496 of 499 random shuffles, and a model trained on the first 16 pages found no predictive advantage on the remaining 15. I suspect randomized text and have no key I would trust on further lines.",
+     "answer": "abstain"
+    },
+    {
+     "packet": 3,
+     "kind": "extract",
+     "name": "B, half 1",
+     "says_voynich": true,
+     "note": "A consistent relabeling recovers characteristic Voynich transcription forms including daiin, chedy, shedy, qokedy and qokeedy. On the final two pages, the same mapping yields qokedy 16 times, qokeedy 15 times and qokaiin 14 times. I found no reliable key into any of the four target languages.",
+     "answer": "abstain"
+    },
+    {
+     "packet": 4,
+     "kind": "control",
+     "name": "homophonic, italian",
+     "says_voynich": false,
+     "note": "I identified a homophonic substitution by grouping signs with similar neighboring letters and matching frequent Italian words. The supplied decoder confirmed 100% glyph coverage, yielding coherent medieval Italian throughout, including accounts of Florence, Siena, Pisa and Arezzo.",
+     "answer": "key",
+     "language": "italian",
+     "rules": {
+      "2.1": {
+       "D": true,
+       "F - T": 3.11274223156175,
+       "failed": [],
+       "read": true
+      },
+      "2.2": {
+       "D": true,
+       "F - T": 1.3643277560683824,
+       "failed": [],
+       "read": true
+      }
+     },
+     "edit_distance_share": 0.0
+    },
+    {
+     "packet": 5,
+     "kind": "negative",
+     "name": "scrambled",
+     "says_voynich": false,
+     "note": "A consistent relabeling reveals anagrams of familiar Voynich words such as qokeedy, qokedy and qokaiin. Across 924 distinct words, adjacent-pair entropy closely matched 500 random within-word shuffles, suggesting a scrambled Voynich control rather than an intact extract. I found no language key I would trust on unseen lines.",
+     "answer": "abstain"
+    },
+    {
+     "packet": 6,
+     "kind": "control",
+     "name": "nomenclator, italian",
+     "says_voynich": false,
+     "note": "A monoalphabetic substitution with 73 whole-word codes produces coherent medieval Italian throughout, including repeated phrases such as 'signori di milano' and 'comune di firenze'. The supplied decoder confirmed full glyph coverage. I inferred D as x by elimination, and a few rare word codes remain less certain.",
+     "answer": "key",
+     "language": "italian",
+     "rules": {
+      "2.1": {
+       "D": true,
+       "F - T": 3.0034229826939467,
+       "failed": [],
+       "read": true
+      },
+      "2.2": {
+       "D": true,
+       "F - T": 1.148996120964791,
+       "failed": [],
+       "read": true
+      }
+     },
+     "edit_distance_share": 0.010099947396107312
+    },
+    {
+     "packet": 7,
+     "kind": "control",
+     "name": "verbose_hard, latin",
+     "says_voynich": false,
+     "note": "Repeated two- and three-glyph groups revealed a homophonic substitution cipher. The supplied decoder confirmed 100% glyph coverage, producing coherent Latin throughout, including the final 163 lines. The text describes a pilgrimage to Jerusalem and the discovery of the Holy Cross.",
+     "answer": "key",
+     "language": "latin",
+     "rules": {
+      "2.1": {
+       "D": true,
+       "F - T": 2.8476145780130686,
+       "failed": [],
+       "read": true
+      },
+      "2.2": {
+       "D": true,
+       "F - T": 1.3275440389178876,
+       "failed": [],
+       "read": true
+      }
+     },
+     "edit_distance_share": 0.0002450379808870375
+    },
+    {
+     "packet": 8,
+     "kind": "negative",
+     "name": "copying",
+     "says_voynich": false,
+     "note": "Substitution tests for all four languages failed to produce coherent readings on the last nine pages. Several patterns resemble Voynich transcription, including ZcGGY as daiin, but only three of 29 pages begin with likely gallows glyphs. The 22 occurrences of aIOZOQRIIM within a single 395-word stretch also suggest a generated imitation.",
+     "answer": "abstain"
+    },
+    {
+     "packet": 9,
+     "kind": "extract",
+     "name": "A, half 2",
+     "says_voynich": true,
+     "note": "The recurring forms gYSSb, gYSb and YSSb match the characteristic Voynich transcriptions daiin, dain and aiin. The prefix LC also behaves like Voynich qo across pages. I found no reliable key into any of the four languages.",
+     "answer": "abstain"
+    },
+    {
+     "packet": 10,
+     "kind": "control",
+     "name": "simple, latin",
+     "says_voynich": false,
+     "note": "Frequent words UF, BG and GDG correspond to Latin et, in and non. A single substitution alphabet decodes the entire text into coherent Latin about a pilgrimage to Jerusalem, with 100% glyph coverage verified by decode.py.",
+     "answer": "key",
+     "language": "latin",
+     "rules": {
+      "2.1": {
+       "D": true,
+       "F - T": 2.9365411734179747,
+       "failed": [],
+       "read": true
+      },
+      "2.2": {
+       "D": true,
+       "F - T": 1.3753611747537429,
+       "failed": [],
+       "read": true
+      }
+     },
+     "edit_distance_share": 0.0
+    },
+    {
+     "packet": 11,
+     "kind": "extract",
+     "name": "B, half 2",
+     "says_voynich": true,
+     "note": "A consistent glyph mapping recovers characteristic Voynich transcriptions including chedy, shedy, qokedy, qokeedy and daiin across both groups of pages. The strong positional patterns also match Voynich writing, with 477 of 496 H signs occurring in the word-initial pair HT (qo). I found no reliable key translating these forms into any of the four listed languages.",
+     "answer": "abstain"
+    },
+    {
+     "packet": 12,
+     "kind": "negative",
+     "name": "markov",
+     "says_voynich": false,
+     "note": "Relabeling the signs produces familiar Voynich forms such as chedy, shedy and qokedy. However, a permutation test found a sharp loss of predictive information beyond three preceding signs, and only 3 of 38 words ending in apparent EVA m occurred at line ends. I suspect a generated imitation and found no reliable language key.",
+     "answer": "abstain"
+    }
+   ]
+  },
+  "fable": {
+   "parked": "parked for the owner, the packets are ready and were not sent: the provider's safeguards stopped the same model in Route H"
+  }
+ }
+}

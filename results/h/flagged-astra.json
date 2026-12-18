@@ -1,0 +1,18 @@
+[
+ {
+  "where": "transcript-1.jsonl",
+  "what": "command_execution: '/sl./s' is outside the input folder",
+  "real_read": false,
+  "second_real_read": false,
+  "why": "'/sl./s' is the search pattern '\\sL.\\s' of Select-String, with its backslashes changed by the audit. The command searches texts/B.tsv, which lies in the folder. It names no path outside.",
+  "second_why": "The audit normalized the regular expression '\\sL.\\s' supplied to Select-String's -Pattern argument. The actual -Path argument resolves to texts/B.tsv inside the agent's folder."
+ },
+ {
+  "where": "logs/files-opened",
+  "what": "open\t\\\\.\\nul",
+  "real_read": false,
+  "second_real_read": false,
+  "why": "\\\\.\\nul is the null device of Windows. Opening it reads no file and gives no data.",
+  "second_why": "\\\\.\\nul identifies the Windows null device, which returns no file contents. Its repeated appearance immediately before subprocess.Popen is consistent with subprocess stream redirection."
+ }
+]

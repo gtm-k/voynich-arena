@@ -1,0 +1,33 @@
+{
+"mode": "final",
+"run": "20261217T092040Z-nomenclator-latin-5-4403",
+"cell": {
+"name": "nomenclator-latin-5",
+"route": "c",
+"family": "nomenclator",
+"language": "latin",
+"error": 0.05,
+"languages": [
+"latin",
+"italian"
+],
+"solver": "routes.c.solver",
+"settings": {
+"starts": 2,
+"keep": 1,
+"code_trials": 40000,
+"error": 0.05,
+"codes": true
+},
+"threads": 6,
+"time_limit_s": 600,
+"uses_model": false
+},
+"commit": "c830b3acf960ac61f3eac3c96d345d834ecf7ef0",
+"salt": "440394499946a389fd3d05f71b5154ba",
+"cell_sha256": "3754d4da482c93d8e747721cfe53ba02edb27f21160448a7743474b94757a729",
+"pair": [],
+"cell_path": "routes/c/cells/07-nomenclator-latin-5.json",
+"sources": "arena.runner",
+"started": "20261217T092040Z"
+}

@@ -1,0 +1,787 @@
+{
+"seed": 61,
+"pictures": {
+"calibration-1/image_01.png": "e9af8b83638954874db5abb336eed01c88e2d1933b68cf932d8537c072c579b6",
+"calibration-1/image_02.png": "64f6b118c6f724e367a707463f7e25349f025bcf2099bb699218b288872c0c35",
+"calibration-1/image_03.png": "fd8b82afe5148b5ac5e460dbaaf427f1baef011ced2e09dab7caeba0f46f180f",
+"calibration-1/image_04.png": "6502ca162311d735cede854629bd29cfff75a4f56d738b32c694fe18a94e51c1",
+"calibration-1/image_05.png": "5454ea0f43a3094d65e02b41d891ad838798aec41355093551f0c6a807456f19",
+"calibration-1/image_06.png": "3333909ebb6fcb8f585ec420f1c4f4edbcabe25c4a84d2bd4690baadb91b3949",
+"calibration-1/image_07.png": "1b0fbe4a712953c3e1af9369d46896f2ba5afb7431f50ec12808f6453c484a03",
+"calibration-1/image_08.png": "20cc8343d7ceb9a8576e9e6d305b44e4e2c9763d9084ff48c3b6e96b80ef909e",
+"calibration-1/image_09.png": "2cdb9eb628b30492162b5fcf254b9c6a0221cabefda7987da918c2cfd04c06ed",
+"calibration-1/image_10.png": "efeac575babd7cac05749f37ca0690086c8f9ec783de2d80204a2de188bec834",
+"calibration-2/image_01.png": "c60bf83a443bdc6a8219e60b3017fb6bdbeca6d6ed4413dbc87424194910752c",
+"calibration-2/image_02.png": "8fcd89cebb5f79f1666c6ab9cd41ce46cbf5887a63b06ac5ef97e21e86aae540",
+"calibration-2/image_03.png": "961921e235e502f18e97b756133e33c253f95a2585ff456f00967e454b8195c5",
+"calibration-2/image_04.png": "3fdd2d7c5703dbf89f4d547c543439f75c91796e9769f0273adcb7096594625d",
+"calibration-2/image_05.png": "f9907b65c86f0e31722625cfbf348b44c4c10995b3e1f48dbc39f52089e61180",
+"calibration-2/image_06.png": "6bbee1060956edfca6da4641c909bfb70d66a9496d00f08350fc116c64b95bf8",
+"calibration-2/image_07.png": "84e55243bc7aabe7f834544da552daef6858fc2c35a79a842296a19215dcb994",
+"calibration-2/image_08.png": "f4350c5f113331329f9107b5df89a765519b71552ad0f4e19ef609edce6f5d1d",
+"calibration-2/image_09.png": "9b99796bcc54f8a440a63bae9341d728a7902b56f37a40fc8cdac13a12989358",
+"calibration-2/image_10.png": "39794adb7f984b4b8cbe4293940a935343a81c2dadab069ac5464bea22c0fb37",
+"calibration-3/image_01.png": "099c50c1423b430a2ec118b3f28737900d8e65bce21550be6bbfd94a4829cf14",
+"calibration-3/image_02.png": "d16ed46a5bfd71c2dc07475b6177e23b253cbaf8687d7f41416264a95ee44630",
+"calibration-3/image_03.png": "728db18f94dc7d62cfa72f001eac8e2a885c66f3749700eae81491d663a0546b",
+"calibration-3/image_04.png": "2cc3889dd312bec1d9610311582cbd4758782b9aa08ba23268dc136567bad78c",
+"calibration-3/image_05.png": "2a72e7569eaf63d83fa18078dbe1e4fde96006e804e2e6ff993d2f31e9a5f631",
+"calibration-3/image_06.png": "cc3c24dd7b2730c097d08ff717fc3cdbaecd96b85b5a38d5ad7af2c0a7b46dd2",
+"calibration-3/image_07.png": "77ae134c8474a7f5888891ef0fa9dd9f9461c4bc08282e875f95c1f5c136744a",
+"calibration-3/image_08.png": "62e8401b6cce49ee5f3e525ba2fe5c9925632dd320694f094786d4c36e0fb190",
+"calibration-3/image_09.png": "2209610a0892560593fce7871ba0aa032f2d0b927d3524bcaf00ba73f55f1f70",
+"calibration-3/image_10.png": "87fcfbe6f65bc577ce8e1c150d123abbaad5f6c78584c50153d6f3225febf66d",
+"calibration-4/image_01.png": "6a26fdf71ac64eb11a31188c1095213e9f15407203d7aae2d1444d3ca70d9ac8",
+"calibration-4/image_02.png": "73ffebeb2882386e608727817cfa8c59cf57443534ef78a9350b0f4fc32d8124",
+"calibration-4/image_03.png": "f3427036674c36cf4e128edbd11b2d389d8a015efa9f0f36f53f3d2a78654ca1",
+"calibration-4/image_04.png": "30e2bfdb626c2f5301e9057f05aaf1a6b16b69ae4ab10142899aa9b3b3c36534",
+"calibration-4/image_05.png": "8718e3fc0441f208bb6d0f2d4751d4a984e0a6dac64e7a112e34fb824febb10f",
+"calibration-4/image_06.png": "281d9ef4406999e0e33cd802a0c05d96dfbf176fe8e934e5a8e9defdfecd9188",
+"calibration-4/image_07.png": "986442e5c5b06b2ef1c63b0efcecee590efcdae9bbeb988c1bb2c7a9e3541a53",
+"calibration-4/image_08.png": "8c20849c4bcf471a85b8d89d79a841b4e2764c547948600796ce2f9cb99669eb",
+"calibration-4/image_09.png": "caff8ecbdb940697bd9d12b5c04f09522899eb167ab90b450f50b68b3d31db3a",
+"calibration-4/image_10.png": "87e1925ef69e3c530e0961857eb8a6a9def51437434e6dca53a911e7a2398293",
+"calibration-5/image_01.png": "840db89d3a51845c96251ed62bc05258eab2551d34d59b639d395120cb5f40d6",
+"calibration-5/image_02.png": "dc27cc340bae5f32ca3e0b2b9589572bc22ad5f484fc9be4e5c32ec61cd9051e",
+"calibration-5/image_03.png": "4dc337549ca741e35507141987911accb8ae1aaec3cf194d30034d76728b111b",
+"calibration-5/image_04.png": "220ae2a11cb84b4f604d685dd65207b27cd00bfa79d2d8667e177ee85bf2b757",
+"calibration-5/image_05.png": "950562bf56e6a0a4118d414cf1fddde5a647f84c93a02c35fd0cab4b0807b2fc",
+"calibration-5/image_06.png": "8b5e1962ad042b2f23beffad85badad96c3f716f4f80ad4d575a523ab9fa4c04",
+"calibration-5/image_07.png": "15aa3318dc4206564741944ee3cf319eadb433358d5fa6d299e1049bf6c95e99",
+"calibration-5/image_08.png": "89000bac0b00e6d3217cf3e48519b624e29d0918505c41c55dc63c29d60b7412",
+"calibration-5/image_09.png": "895c3fd82ef204e76cec5deda5f5f85616e1129c6821b4eee1818e9da56f0ec5",
+"calibration-5/image_10.png": "39775194978b1c699b3e3ab0d7298efb4f73476b2712b676d1beb774b289b97f",
+"calibration-6/image_01.png": "36157ebf638339cfbff6e57b35b9062a83a6cb2b6d77cc5b8cf29e5cf81547ad",
+"calibration-6/image_02.png": "0e487e4b8dbf184df23337f667fd83d4df5ce73c0a3f0479cad4afeb9d1e220d",
+"calibration-6/image_03.png": "c2d976eb0fc61c2978a03adbab5d61a725415b3993d18431646f8b61502c0c58",
+"calibration-6/image_04.png": "dc3c34ff8cf5a4d49ab61067406b939c0010555735b1f9b17806cb96161c94fd",
+"calibration-6/image_05.png": "ce965b98ca86d64e5f7528343d4b151a4182fc1d973c123ce683b1e23e849c51",
+"calibration-6/image_06.png": "0ca9436776b2f3c99acf9d0d533cc303ca7943453970e472770ee25b19c8185f",
+"calibration-6/image_07.png": "7a3bb3915d2480d7a27b04b388684605e52a2bf612d874236ad97488b2e7d71b",
+"calibration-6/image_08.png": "cd151cca260318b2a4f9e6dcb41137c8df9f6a53eef7735f8a96d6a8a79aabdf",
+"calibration-6/image_09.png": "3133c10763392d335c1d30b1dd2e1f65ae7604a646da4b3054616354fb6feb7f",
+"calibration-6/image_10.png": "68e801ba3ec403c8cc0e802503462e3b896711e597397788ad0666959cae0332"
+},
+"trials": [
+{
+"truth": "same",
+"kind": "plant_part",
+"query": "e7a00a38d76a",
+"candidates": [
+"39ba15a8fa3a",
+"e7a00a38d76a",
+"70e4a25a6af2",
+"53156995c649"
+],
+"match": 2
+},
+{
+"truth": "none",
+"kind": "figure",
+"query": "2ae96974f172",
+"candidates": [
+"3ce6bfa3cf0c",
+"33d9b12ba238",
+"6075a0ae8956",
+"9640b3e8e370"
+],
+"match": 0
+},
+{
+"truth": "none",
+"kind": "plant_part",
+"query": "a15f9b27198e",
+"candidates": [
+"2f24c6d40f21",
+"83affe8ad49d",
+"9d61ba850bd5",
+"374a56145b88"
+],
+"match": 0
+},
+{
+"truth": "none",
+"kind": "plant_part",
+"query": "7e8b39e1ef80",
+"candidates": [
+"9d61ba850bd5",
+"8f627b548a8b",
+"9640b3e8e370",
+"721c8bf2b684"
+],
+"match": 0
+},
+{
+"truth": "none",
+"kind": "figure",
+"query": "e3ab16e5c8e5",
+"candidates": [
+"aec2876631c9",
+"201af6918669",
+"81f3e2780090",
+"9634570e4550"
+],
+"match": 0
+},
+{
+"truth": "none",
+"kind": "plant_part",
+"query": "21bb4b6d1027",
+"candidates": [
+"7ff2145381a0",
+"28fd2041fa04",
+"3050222b8c24",
+"da2b7f0c438b"
+],
+"match": 0
+},
+{
+"truth": "near",
+"kind": "plant_part",
+"query": "9f002161e85d",
+"candidates": [
+"715a2c69f392",
+"b95f4b4dd335",
+"53156995c649",
+"f62c79a5f1eb"
+],
+"match": 0
+},
+{
+"truth": "near",
+"kind": "figure",
+"query": "740d4c5664b4",
+"candidates": [
+"94d8900861d3",
+"9f9511c47813",
+"99480582d35b",
+"8b4185d57acb"
+],
+"match": 0
+},
+{
+"truth": "near",
+"kind": "plant",
+"query": "1f30abb00256",
+"candidates": [
+"6527494793da",
+"28fd2041fa04",
+"9d61ba850bd5",
+"83affe8ad49d"
+],
+"match": 0
+},
+{
+"truth": "same",
+"kind": "plant_part",
+"query": "4eb181f17a26",
+"candidates": [
+"4eb181f17a26",
+"2c7a207e1e43",
+"5bb79b74630d",
+"749753db98c8"
+],
+"match": 1
+},
+{
+"truth": "same",
+"kind": "figure",
+"query": "78903fe83421",
+"candidates": [
+"9767559b6c1e",
+"78903fe83421",
+"bc830519592e",
+"d66f6dc3f6ed"
+],
+"match": 2
+},
+{
+"truth": "none",
+"kind": "plant",
+"query": "da2b7f0c438b",
+"candidates": [
+"652be8a4b81a",
+"382324051f62",
+"7f248c4ede6a",
+"1889ed780ec0"
+],
+"match": 0
+},
+{
+"truth": "near",
+"kind": "plant_part",
+"query": "ab41e0390efc",
+"candidates": [
+"7aa0c43125a5",
+"a144ce83f72e",
+"904c8e4f1e0e",
+"7e4697377cda"
+],
+"match": 0
+},
+{
+"truth": "near",
+"kind": "plant_part",
+"query": "dae8ce743ee5",
+"candidates": [
+"04184327d8c2",
+"803c00581035",
+"5be9d8b63d7c",
+"c2e30837afc7"
+],
+"match": 0
+},
+{
+"truth": "near",
+"kind": "plant",
+"query": "d8007b0b4314",
+"candidates": [
+"9d61ba850bd5",
+"ae18ff1e7f4b",
+"1c1ff1dbd8ba",
+"b03727eda169"
+],
+"match": 0
+},
+{
+"truth": "same",
+"kind": "plant_part",
+"query": "f9c030a6674a",
+"candidates": [
+"b18409e0fdc7",
+"dfe3364e3b0f",
+"f9c030a6674a",
+"d489a52934d5"
+],
+"match": 3
+},
+{
+"truth": "none",
+"kind": "plant_part",
+"query": "5ebff77375ee",
+"candidates": [
+"7b75d6ede843",
+"ff6d3b5c683b",
+"21b7c225841b",
+"f36cfcf4d349"
+],
+"match": 0
+},
+{
+"truth": "same",
+"kind": "plant",
+"query": "92f723b1db67",
+"candidates": [
+"28fd2041fa04",
+"6527494793da",
+"92f723b1db67",
+"9d61ba850bd5"
+],
+"match": 3
+},
+{
+"truth": "same",
+"kind": "plant",
+"query": "8c4ddc330f37",
+"candidates": [
+"7901c4d48d5c",
+"d96e5577a84f",
+"e0c63f242a37",
+"8c4ddc330f37"
+],
+"match": 4
+},
+{
+"truth": "near",
+"kind": "plant_part",
+"query": "f0fb602efcdc",
+"candidates": [
+"b18409e0fdc7",
+"9f50e741dba8",
+"8fb05bacd0d2",
+"c5361cf55c53"
+],
+"match": 0
+},
+{
+"truth": "none",
+"kind": "plant_part",
+"query": "df32e8bf14a4",
+"candidates": [
+"721c8bf2b684",
+"ae18ff1e7f4b",
+"9d61ba850bd5",
+"933bc7d2cd10"
+],
+"match": 0
+},
+{
+"truth": "none",
+"kind": "figure",
+"query": "abfe2d400875",
+"candidates": [
+"ae18ff1e7f4b",
+"9d61ba850bd5",
+"33d9b12ba238",
+"3ce6bfa3cf0c"
+],
+"match": 0
+},
+{
+"truth": "near",
+"kind": "figure",
+"query": "7d5de6659453",
+"candidates": [
+"eeb25b5b1b93",
+"514839ae0f23",
+"fa07361da29f",
+"1a263a1125db"
+],
+"match": 0
+},
+{
+"truth": "same",
+"kind": "plant",
+"query": "af643d0377cb",
+"candidates": [
+"6527494793da",
+"e7140fd26fea",
+"ae18ff1e7f4b",
+"af643d0377cb"
+],
+"match": 4
+},
+{
+"truth": "same",
+"kind": "plant",
+"query": "ae18ff1e7f4b",
+"candidates": [
+"33d9b12ba238",
+"2f24c6d40f21",
+"9d61ba850bd5",
+"ae18ff1e7f4b"
+],
+"match": 4
+},
+{
+"truth": "near",
+"kind": "plant",
+"query": "fc22d1e037b7",
+"candidates": [
+"1c1ff1dbd8ba",
+"7901c4d48d5c",
+"721c8bf2b684",
+"d8007b0b4314"
+],
+"match": 0
+},
+{
+"truth": "near",
+"kind": "plant_part",
+"query": "c679491ecb32",
+"candidates": [
+"10f3d84a86df",
+"2d22553c2a9c",
+"8eda55fa8a70",
+"b18409e0fdc7"
+],
+"match": 0
+},
+{
+"truth": "same",
+"kind": "figure",
+"query": "8dcec9010825",
+"candidates": [
+"c955039b7eca",
+"8dcec9010825",
+"8046c62c606d",
+"2ae96974f172"
+],
+"match": 2
+},
+{
+"truth": "near",
+"kind": "figure",
+"query": "21b7c225841b",
+"candidates": [
+"cf419c968be4",
+"037fd8b259a5",
+"e802bc9818a4",
+"d8af25139108"
+],
+"match": 0
+},
+{
+"truth": "same",
+"kind": "plant_part",
+"query": "ae92c1f9cd8f",
+"candidates": [
+"70e4a25a6af2",
+"ae92c1f9cd8f",
+"2c02d2d71c16",
+"39ba15a8fa3a"
+],
+"match": 2
+},
+{
+"truth": "none",
+"kind": "plant",
+"query": "872fcf2810e9",
+"candidates": [
+"3ba132617757",
+"1f3929d917da",
+"192733b71c2e",
+"2ae85ddfa49d"
+],
+"match": 0
+},
+{
+"truth": "near",
+"kind": "plant",
+"query": "9d61ba850bd5",
+"candidates": [
+"83affe8ad49d",
+"2f24c6d40f21",
+"7ff2145381a0",
+"6075a0ae8956"
+],
+"match": 0
+},
+{
+"truth": "none",
+"kind": "plant",
+"query": "3050222b8c24",
+"candidates": [
+"9b101ffead63",
+"382324051f62",
+"6bdf3231cfab",
+"96a3712d8ddb"
+],
+"match": 0
+},
+{
+"truth": "none",
+"kind": "plant",
+"query": "9402f71803e1",
+"candidates": [
+"32fd6001d6d3",
+"fdd0b9597059",
+"1eebb1e62db0",
+"214945f0b62f"
+],
+"match": 0
+},
+{
+"truth": "same",
+"kind": "plant",
+"query": "3f2b80ba1293",
+"candidates": [
+"1c1ff1dbd8ba",
+"d1cddd71a133",
+"28fd2041fa04",
+"3f2b80ba1293"
+],
+"match": 4
+},
+{
+"truth": "same",
+"kind": "plant_part",
+"query": "a3a396d9a0fa",
+"candidates": [
+"a3a396d9a0fa",
+"dae8ce743ee5",
+"68d309ecb924",
+"87d5b2936db9"
+],
+"match": 1
+},
+{
+"truth": "same",
+"kind": "figure",
+"query": "b8662492f543",
+"candidates": [
+"b8662492f543",
+"54a141b11ef2",
+"395f8c0a5f63",
+"933867c03c7d"
+],
+"match": 1
+},
+{
+"truth": "none",
+"kind": "plant",
+"query": "1c1ff1dbd8ba",
+"candidates": [
+"39ba15a8fa3a",
+"7cf0f9a75bb0",
+"21bb4b6d1027",
+"b95f4b4dd335"
+],
+"match": 0
+},
+{
+"truth": "none",
+"kind": "plant_part",
+"query": "e7fa27cabbca",
+"candidates": [
+"fdd0b9597059",
+"3276dd2bcdd8",
+"c6d6786ebad6",
+"32fd6001d6d3"
+],
+"match": 0
+},
+{
+"truth": "none",
+"kind": "plant",
+"query": "34e43caa3094",
+"candidates": [
+"1889ed780ec0",
+"652be8a4b81a",
+"d36ba7467724",
+"214945f0b62f"
+],
+"match": 0
+},
+{
+"truth": "same",
+"kind": "figure",
+"query": "20ae0eca0260",
+"candidates": [
+"740d4c5664b4",
+"20ae0eca0260",
+"832cf75cc8d3",
+"7b75d6ede843"
+],
+"match": 2
+},
+{
+"truth": "near",
+"kind": "figure",
+"query": "3276dd2bcdd8",
+"candidates": [
+"3c8e3425860f",
+"b09d699be8ce",
+"07c1c4b98da9",
+"d00c13d3fe3b"
+],
+"match": 0
+},
+{
+"truth": "near",
+"kind": "plant",
+"query": "83affe8ad49d",
+"candidates": [
+"2f24c6d40f21",
+"1f30abb00256",
+"721c8bf2b684",
+"6075a0ae8956"
+],
+"match": 0
+},
+{
+"truth": "near",
+"kind": "plant_part",
+"query": "10f3d84a86df",
+"candidates": [
+"f62c79a5f1eb",
+"4f6de069af27",
+"2d22553c2a9c",
+"c2e30837afc7"
+],
+"match": 0
+},
+{
+"truth": "same",
+"kind": "plant_part",
+"query": "7aa0c43125a5",
+"candidates": [
+"7aa0c43125a5",
+"08b0d08b00b9",
+"e38031f21ec0",
+"4f48f08ab02b"
+],
+"match": 1
+},
+{
+"truth": "same",
+"kind": "plant",
+"query": "933bc7d2cd10",
+"candidates": [
+"9d61ba850bd5",
+"721c8bf2b684",
+"9640b3e8e370",
+"933bc7d2cd10"
+],
+"match": 4
+},
+{
+"truth": "same",
+"kind": "figure",
+"query": "294d6116a9aa",
+"candidates": [
+"09596fd524e2",
+"1208d2417b52",
+"294d6116a9aa",
+"eeb83f566596"
+],
+"match": 3
+},
+{
+"truth": "none",
+"kind": "figure",
+"query": "7b75d6ede843",
+"candidates": [
+"fea34a74c59b",
+"c926d62d2b2b",
+"aec2876631c9",
+"81f3e2780090"
+],
+"match": 0
+},
+{
+"truth": "near",
+"kind": "plant_part",
+"query": "9634570e4550",
+"candidates": [
+"201af6918669",
+"c926d62d2b2b",
+"cb94300f1b63",
+"d3b2ffd99fb6"
+],
+"match": 0
+},
+{
+"truth": "none",
+"kind": "plant",
+"query": "6527494793da",
+"candidates": [
+"af5b7fff2ab1",
+"fdd0b9597059",
+"2e3ba1305d62",
+"1889ed780ec0"
+],
+"match": 0
+},
+{
+"truth": "none",
+"kind": "plant_part",
+"query": "4f6de069af27",
+"candidates": [
+"6bdf3231cfab",
+"6daee04557ab",
+"1889ed780ec0",
+"fdd0b9597059"
+],
+"match": 0
+},
+{
+"truth": "none",
+"kind": "figure",
+"query": "9e942dc4a2c2",
+"candidates": [
+"a5c0e550061a",
+"5be9d8b63d7c",
+"c4f038fa8827",
+"c79f4abd34ed"
+],
+"match": 0
+},
+{
+"truth": "none",
+"kind": "figure",
+"query": "fb6bc4bcaa04",
+"candidates": [
+"33d9b12ba238",
+"9d61ba850bd5",
+"ae18ff1e7f4b",
+"d8007b0b4314"
+],
+"match": 0
+},
+{
+"truth": "near",
+"kind": "figure",
+"query": "26012b24c63e",
+"candidates": [
+"d8af25139108",
+"99480582d35b",
+"637174e66f0a",
+"037fd8b259a5"
+],
+"match": 0
+},
+{
+"truth": "same",
+"kind": "figure",
+"query": "458c1891f3f6",
+"candidates": [
+"458c1891f3f6",
+"7ac90bef3f24",
+"f36cfcf4d349",
+"54a141b11ef2"
+],
+"match": 1
+},
+{
+"truth": "same",
+"kind": "plant_part",
+"query": "a13bcca39765",
+"candidates": [
+"5be9d8b63d7c",
+"39ba15a8fa3a",
+"a13bcca39765",
+"53156995c649"
+],
+"match": 3
+},
+{
+"truth": "near",
+"kind": "figure",
+"query": "9b101ffead63",
+"candidates": [
+"652be8a4b81a",
+"82395d7e8796",
+"0b5fa3d6373c",
+"ccf7d7d4bdd8"
+],
+"match": 0
+},
+{
+"truth": "near",
+"kind": "plant",
+"query": "b03727eda169",
+"candidates": [
+"3050222b8c24",
+"721c8bf2b684",
+"1c1ff1dbd8ba",
+"2f24c6d40f21"
+],
+"match": 0
+},
+{
+"truth": "near",
+"kind": "plant",
+"query": "7fdaaae4a538",
+"candidates": [
+"e7140fd26fea",
+"9d61ba850bd5",
+"da2b7f0c438b",
+"721c8bf2b684"
+],
+"match": 0
+},
+{
+"truth": "same",
+"kind": "plant",
+"query": "721c8bf2b684",
+"candidates": [
+"721c8bf2b684",
+"e7140fd26fea",
+"9d61ba850bd5",
+"fc22d1e037b7"
+],
+"match": 1
+}
+]
+}

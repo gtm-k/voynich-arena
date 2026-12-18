@@ -1,0 +1,826 @@
+{
+ "evidence": {
+  "reviewed": "e08229e99fdf814f8f9f033b5af0917a04fc7b71",
+  "inputs": {
+   "contract.md": "ddf1f6e9fe0833c2ab13646f1a07a193a2e758c88354921b356bde5094cf0b31",
+   "changes.md": "22d8a4820aa115d1b902abf75c6d1ad71eecade0f40051e6e324668d58c10676",
+   "bands.json": "64b76f61233ee28d2e1e86264a17d496fdfef788d8861918984c36011a84fb42",
+   "pilot.json": "c2d99d0bbcc2a4281445d1163ed4a9c0b9f74638307e9620c4612a2bee273223",
+   "pilot-2.json": "d341c5d310d5da789d1553db3ed703d408732b234731a9642544e1324f0535d3",
+   "reader-pilot-2.json": "a4580c416025004fa08c4e4769182af07762e647b89ebcda115891eb6bcb0cbd",
+   "reader-pilot.json": "cfd1c61e4e4189940419caa40fdb9428e8d17d8f38b4d7debf07829177059354",
+   "reader.json": "8c112a6cca3d46b6e2a6e8744f7ab5b9d97154bbb38f2a1a11d42e90694de19f",
+   "design.json": "0c8500cc0a532bb690a9dc13784e2708dc015def8736d815bb21bde71f6b2752",
+   "locations-2.json": "ecc721a45eba331066a6e795b2f4d147ac43c17ee0e6f078a7afb1a5b4b56e73",
+   "locations-3.json": "54cd40e5c535b10a6d655f55f031be94741354daa4576d8cda3a9d8ffbca3a6e",
+   "f90.md": "706e41bdd3937a5c8197bc15ae1c8d005b12504e04b2a73297dc04e49828353d"
+  },
+  "review_files": {
+   "LWQVVMBCSN.read.1.execution.json": "76ce4121ec444f4718c01ee4a42b3a581e2422b1757f81c37389e71f9a290327"
+  },
+  "records": "bf7e238b4e7248e275059578f0401239403e5bdde006fa70c78b86ae4678f250",
+  "modules": {
+   "arena/__init__.py": "b700c5dcd7daf61fcc293b44074dea6e4e322da3f41be49951ceb99664d520ef",
+   "arena/__main__.py": "97695fac0aff435232df377bfdfef6b55e9d14204459a7f7f4147175a67aa824",
+   "arena/audit.py": "a161d3cc6e5c4ad4e9bb62e93fa1d46de393671f5cd3e426351b1ab51e6ecf97",
+   "arena/controls/__init__.py": "87bb861922863ad8bea5d3aed49ae0e96c75b6182758943256312d294742389e",
+   "arena/controls/ciphers.py": "1afd216af75664afc760b21b629d21221a75e9a3048e5097a1f23a2ec1a7ce8e",
+   "arena/controls/compare.py": "926962c522f7e7cda7f849a81596a46c1afa589d740b46b0b5b37751f0550199",
+   "arena/controls/draw.py": "9f36ac5b4dff6370dce8dd46404a783b0e601d56429835d181a256d44a4b78da",
+   "arena/controls/make.py": "ed73bb07de75822e3b3820b1f2e635f4bd739c610dc643843bedb4fabeaaab82",
+   "arena/controls/negatives.py": "f50f9a144bb6929904aae3bba00fad03891bd63895faf6c9b43d3733fdc39530",
+   "arena/core/__init__.py": "169defcc7d1b5bab1739fc90ea59a2a05373d0ec05d16eb192f984fe7c97aa72",
+   "arena/core/files.py": "d351fa0660bb0e51626f394a1de98e3e68c473b99d0953b2cc46ed5a04a3a251",
+   "arena/core/images.py": "3947524b8f781f7a8529fe6df306f0d3d2614853b3419c4e5ecf2895c72d51c6",
+   "arena/core/ivtff.py": "938e41c784e4a6e9adcd095cd9d286aadaa4821fdc7b4e5039fb1462c0ff8a92",
+   "arena/core/manifest.py": "4d3fa944af9a46b7d234cc4943118212420e0d7b32fe39ef30f24ddeae2cdbf4",
+   "arena/core/openview.py": "60db3f7207a7f00bc70217a0670f3b38d2268cfb9c79c378448d76f48e1cdde3",
+   "arena/core/seal.py": "a574ee3383fafbb2cf54b84bb4506d53b3af16bfad8c7f29956e53f129b8ef40",
+   "arena/core/sheets.py": "be2f99d4014da0552e501be686ce642d3e3ca6573b1ca1743d9d415c72cf172a",
+   "arena/core/units.py": "8ae9107b2fccfa749bb84ff0d4f44d123a1c71384794ff7baeeee9523fc05821",
+   "arena/judge/__init__.py": "2a59b7f8b50d2d8c4aca6a50842c0fc7963cd100a25e4694738bad4a175a5ceb",
+   "arena/judge/attempt.py": "17871e0ff48c7f0c2da78ca759083e309b6e88ec8d9885d954b1a1096b026bb9",
+   "arena/judge/cell.py": "f0ee171a3dfe3832c201a83e85c37cec0e215f6e08e2e69af170c67faa21053c",
+   "arena/judge/decode.py": "43ab6f05c059f916d44934dcea31daa8824795f92f76bbfa40d8c3724dce1378",
+   "arena/judge/disguise.py": "b5748bf0715150bf0a8eeede0fe9f14057b8bb69770f0d28f43e2ad93363bb31",
+   "arena/judge/keys.py": "d2f1b9b984e2d626305461fb8b4f2927099052005f842b53010929c07767fee8",
+   "arena/judge/records.py": "5f10cf26250cb0a61e5277fed43eb1905994635797ab179711dd9b0a0ed058b0",
+   "arena/judge/rule.py": "3f902fbcd0bab042812f20808e82e11497278cb27f0d7a7e4017ca5f24541388",
+   "arena/judge/status.py": "781636b537293f00f1f2d51976816e8cfa039e7f13cd6129002576fd376eab6a",
+   "arena/lang/__init__.py": "ead2bedb23aeca846eb45fb622b17f71b162e9c52c4ce41ea3e0a73f60616b8f",
+   "arena/lang/build.py": "6f586c3d6214096927e98baf273c31aa5f7aaa1658a66c503ae00fb4dbabd462",
+   "arena/lang/check.py": "90a8d2bc1da3b2416cd96ded780ec787d1b83a79a317e03ba538a66e48f464ca",
+   "arena/lang/fold.py": "a376fb682cb7594c333ee31dc5d8be0ca5ccba598b11f999c2b284cd5a74c9c6",
+   "arena/lang/model.py": "9ef935d881cd825a3baf5111f778af6db30e2061caf194a160b710dd85a3b094",
+   "arena/lang/overlap.py": "d42b3c9b53f3a9ad3fbf60054192c09c2bb7f886ea01aaef7a554165fb7711fe",
+   "arena/models.py": "d09bb9d0a12085f53146224fc0bce19daee98af832172f43f84ea1b50c8e373b",
+   "arena/runner.py": "5849662ea66a8cc8e72af3686cdb2f173754010a10d3455709800badd1132482",
+   "arena/types.py": "b7b72a45f5fa7fb02f03b72d70fe73cca29bae9f41c47d005cd14b38aa9542ef",
+   "routes/v/__init__.py": "5e00a7969b220b25d297ec7fea34a60555d329e32d2c067066c7f7aebb1a1f14",
+   "routes/v/__main__.py": "75ffb0ec1bd4c1b18207aa1a8105fcf186b124f5ac251efba6b327b638938c72",
+   "routes/v/address.py": "fd8dd2180a4abdfe0a3059cfb187bc9ddadf3cd41d6e041dd73f3201a5547349",
+   "routes/v/bands.py": "fd0118afb11842303642de56af0eb6c188403669bde90d3cd9c1b5311e9f95c2",
+   "routes/v/build.py": "d4d54b0911ad9218152240d659fc2e8d4486bd2d4d8d92047bdb884a188efbe7",
+   "routes/v/calibration.py": "d219d52ac5a07f643930938bd464859d419415dff2585edfc1f2ced0907175fb",
+   "routes/v/design.py": "606a67c4ebcc58c08255812cbad72cd2e62cce0f94778f715ab927de45fe55c2",
+   "routes/v/grading.py": "559b0ce86d169d49af1bf101c76d9086032d92ac047b7bac5cabd76d62e3f73f",
+   "routes/v/operating.py": "45c4f422dc153a81e82e7623ad7dc2028612f84950676de7ed2e219e597ceb2e",
+   "routes/v/packets.py": "6843269a1d4160fc4996f845f967a9904c2ab4b5ab04a8912a2857263506e8c2",
+   "routes/v/pages.py": "366959c812cddaf86e7b6e5bc3799b99c6378c22e9bcee0cfba96efb408b4cba",
+   "routes/v/pictures.py": "10a06414adb8daf45c2c21d82eaa2b0a32bd2efadac53eee21035a20b2e957e4",
+   "routes/v/pilot.py": "a816635f88d5234b11f4d5bdf74767035894ae0c17967d6bdcf73d3262c63582",
+   "routes/v/pipeline.py": "d2cc7129f8ae6ffffad0664532e90e5f9d0387dd739242851f7deb6c04116f1a",
+   "routes/v/reader.py": "8446263d385e47bc31799dd01f5a6d31d8556d1602ec65a9e6a73c9510218977",
+   "routes/v/scoring.py": "2936d398fbe988a81ab4501c760f1f4003d59308e458ddfc9abf917f4cd0cc02",
+   "routes/v/sensitivity.py": "3c4a7f704070825d0ea46a173a84d0de34669560c7b4f56506d303e664208f63",
+   "routes/v/session.py": "3300e3684bb646764a6a6bfdfb18697ac7dad799492b4cd0830ebf02528ed6d9",
+   "routes/v/starts.py": "22d7f80f1b5686c803b1ac559deb1fa41ae7d4af1aea5afbf922560407128f9e",
+   "routes/v/stats.py": "3897c7bc590b0bacda22cfe2d51200ac5d7b9b70740f58b6e8d2c9e9b73c8759",
+   "routes/v/tests/attack_addresses.py": "53bb0288a0f40f55d8fdb485a58d7241facad89d347fdf53dc8ff24c5232c4a6",
+   "routes/v/tests/test_bands.py": "6647784bfc9de0049625cf0565ac1ac9cd7e311828766db0fb7fcbafc65a07c3",
+   "routes/v/tests/test_boundaries.py": "6c116c95f3c781a8809387c92dc9ce0777c4c67fc0be1795af2b30ced70bd9f9",
+   "routes/v/tests/test_calibration.py": "6e1948d7f77961e369156f268cbc127a4cc9aa475970fa08cfb285f928c1bc8f",
+   "routes/v/tests/test_design.py": "57e8edbe031010e56f75799297049f0e00df46a58b02ee370717e1b26548fbd9",
+   "routes/v/tests/test_donors.py": "762bc7f7cb2b621655cb11c75bb1bab5ed265bca414fc998c3574691aa327552",
+   "routes/v/tests/test_geometry.py": "9721775b7f618f28119603fb5e82fb86c06d9a261245485ba81781451f7e4cce",
+   "routes/v/tests/test_loss.py": "67670864691b5e562632603b547066a8edb4c8291acae0f2ea1ae88bf0e4c84b",
+   "routes/v/tests/test_packets.py": "d15fcde6efd1c23b7c708da4341895a502c9fe20a46e2dbed584a7e096e000a2",
+   "routes/v/tests/test_pilot.py": "39ea38a642d65b7f4cef1a39ccfa8350cbce0029fc36833d23875fc3922de1b5",
+   "routes/v/tests/test_pipeline.py": "0984363f4a6db835802512cb67eec859087109357f3ffe58353c012a87f6c561",
+   "routes/v/tests/test_reader.py": "228f4e9195e969ff94eaf7f137dd39620152b67c07d632435815903601eae380",
+   "routes/v/tests/test_reader_addresses.py": "4a55014bea3aee4969efbc8aa1ef470afa1da7289813ed24a5d8449b6bb1b12d",
+   "routes/v/tests/test_reader_gate.py": "22772b41552b35b4d9e155d23be3cbd3fb796fb8e74a2f01c5ac5a0dd2273475",
+   "routes/v/tests/test_repairs.py": "0d4187e5ffe181ebaf84eedb3363a47af6a7f9feec745bc4b5ce8ab71fef4e15",
+   "routes/v/tests/test_reporting.py": "0d9bdf131788ce03fdd97c327b7a00c5879ccbdeefaeede00140601f2933fb7d",
+   "routes/v/tests/test_retention.py": "339bae662ee822f70f8e2468cfb0ded28ff8e5517f4ccd50fed85c9167f9df33",
+   "routes/v/tests/test_round3.py": "bf49145d9cf500b9f74420d94da888a79cb550a4590fbb5c6da3a12711811d99",
+   "routes/v/tests/test_round4.py": "9cf8865bf9f53fac7ea8208d7277684185867b2285aed3e251f48a436e75d341",
+   "routes/v/tests/test_round5.py": "1ac326fb91ecf9fd2f3e42711066e0bd073657090072b79f571b23307409cddb",
+   "routes/v/tests/test_run.py": "fe2390dfea0e6519141dbfb8cdf686eec1c2bf42a360d8634dd5f842b4bebeb3",
+   "routes/d/inventory/__init__.py": "f4a542867cb344bf018d345f2fb40cea7b0d74338cb9a545183bbe17dae4b0cf",
+   "routes/d/inventory/__main__.py": "b75c2860185b65508f0e118756397465a01b13800b2f322ff12ef43088c5e308",
+   "routes/d/inventory/boxes.py": "2cbb9022501aef7663f1051665d5fc9fabdfd3a505449c09225c2d15b98a95c9",
+   "routes/d/inventory/calibrate.py": "b300346b3316d9d6b0b01f65880f50793dda2442072f362abecd36f086b645ce",
+   "routes/d/inventory/calls.py": "4550eef26d3484de01869ac9649d65ee20cdb677d830e1c272f85669ee62c19d",
+   "routes/d/inventory/counts.py": "e4c2c18cbb499e9734100fca6c025bab6effd2c9357894a3ec0a62b289a7a295",
+   "routes/d/inventory/crops.py": "32a3cdf3125fac9f3a2fa86663ee3a14e315f3b2c4a90e5aaaac0702524afea5",
+   "routes/d/inventory/detect.py": "38b6ed7458939a2918fd099f9200e7b55236cf9849b4fffb0a0a57794da22077",
+   "routes/d/inventory/identity.py": "0844e4d9885bcda5b86e2eca4f099b5e66fbea851625bbeb34facd746e737820",
+   "routes/d/inventory/mask.py": "4c9454cabd186b3eb2942482fb508fd610b9372743514944c2a6ec75cc169fa7",
+   "routes/d/inventory/maskcheck.py": "275edb5cb9f5ecd472819b04a3ddda9e5ed17a74488a5494b241b026decb689c",
+   "routes/d/inventory/measures.py": "af4d43feb40974c6f2bbc0a0bd62d6ac648a452a50e90454654f743d37449067",
+   "routes/d/inventory/photos.py": "ea80b7ec8adc4cb5b6a4c1f2c80c51e0d5a28309003ce19089c3779028cfddd9",
+   "routes/d/inventory/reads.py": "a08df58d18f7a87e5d45e1aaaf2c15b4457269924f34b505930f3b4047b89653",
+   "routes/d/inventory/repaint.py": "0a6dfda56772a377698c6ac18cf0af2f99ebe9be25c2fffb0119a889f8dca173",
+   "routes/d/inventory/spaces.py": "b8128206453c66ba71b9d3d7edbc8561284d20c01f18b9e90dba16dd8c830fe4",
+   "routes/d/inventory/steps.py": "26cbf39fe773299c9d717c7b0ede6cc6cd7744c367e0371907faf0c807eff700",
+   "routes/d/inventory/tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "routes/d/inventory/tests/test_calibration_spaces_counts.py": "06d07c92f9e16f40e81438f5c245f69616ee2019870faac5c3a25c6547b53d49",
+   "routes/d/inventory/tests/test_identity.py": "c642e68508648bb9c810641a14abf4a33d5faa06eb93ccb027ead1324d9c7a1d",
+   "routes/d/inventory/tests/test_mask_and_crops.py": "c2ae43e017f67e379c69e26e1ee7e3490104215a6698b6bcdbeabeb707f72b35",
+   "routes/d/inventory/tests/test_photos_and_boxes.py": "bf7c6611524f47f7dfbaecb948b3dd737369c741ab763d339dbfcc8baf877566",
+   "routes/d/inventory/tests/test_steps.py": "0e8255afec76884d8c3810864424d66525ae05f2626ac66be05d812afed60604",
+   "routes/d/inventory/tests/test_twice.py": "80fc7e9b99179e23a2b12dabced0f9e2c79ecb789426e9a19f574f1d88234711",
+   "routes/d/inventory/twice.py": "e0d3a75e768165274a0bd525a09790b74f46be97723421e1d1fc4103e365fa5a",
+   "routes/i/__init__.py": "e1c79d027126b4bfcf737d3038da352e336a583908b039bd8313a132f6e32e07",
+   "routes/i/__main__.py": "7775e54f7256a0f102da3c68dd365d8445c8d0f9cbe15b1f9b1e9a235b526ca0",
+   "routes/i/checks.py": "c78935eb75202412dba145d1c6d0f6a1f8b6adf84999567a7cd70fd0c6bd58c8",
+   "routes/i/families.py": "fe3be11214063059cbb323b3c3996576db0a89433a5a2c8c3ca033e1e04d3d36",
+   "routes/i/lines.py": "4f250b0ad724d0796f5bdc41c2030601957859e8d5de71578ed4774e0bec8e09",
+   "routes/i/report.py": "76b86513629863156ed6818e000e785dc4e168e80ae0d78b3a5d726aab7841ca",
+   "routes/i/run.py": "80e458c14a61e26d0437083cf51353a5c1ec432885a9cb2a7f407ec0f2e7d75c",
+   "routes/i/score.py": "b0859a88e87c119c652f0ed552dcf78c15be5678a87023786083297dcf862e7e",
+   "routes/i/tests/test_checks.py": "2d22e44ad5634a609c65eeaef7844ab1d08776a1e1249dda10cdcda76c4e2d3d",
+   "routes/i/tests/test_families.py": "f7a11983ab62989d5e4972b6269c64b0758446f5bb50e846e43e24cc6f2d85e3",
+   "routes/i/tests/test_measure.py": "29f0948653871fd2a0e77ff9bd2251cca31d13a1241006e3a1c9d57186217d87",
+   "routes/i/tests/test_pipeline.py": "9f06a20265afab84b8879ac8f6e64a3ec6c40b5ba059b9faf45babfa345c7bd2",
+   "routes/g/__init__.py": "5a89914cb8f1f0cab98d2a589b58c5008a66ac1f9539a8032dda24b455d64807",
+   "routes/g/__main__.py": "051e6d7bb88eb3c6ffc0fbb2c506de5ac1b81fc3b77b8264d3f15bf25d3ffbe5",
+   "routes/g/equal.py": "9c2cd2fb330ffb4f03b1f0a85176c1f9fbe17645e4b190a815243163f1cb8a3f",
+   "routes/g/link.py": "82eb7843d44a31466746803d2e0addadb29766d2198a913b26ff8f62f768af08",
+   "routes/g/models.py": "40f27aa650bb9ad24eba509eddd728706a4f26e7fc94057ae0703dcfb15a0cc2",
+   "routes/g/ngram.py": "62f2db962799af9b8c96cdbb2b8d6a08684bea1bff86a76d385ceda301c4aac7",
+   "routes/g/picture.py": "8ac9d5ba17346a8c841b6665a40988827b985418afb83ab03cb552011d141606",
+   "routes/g/picture_grade.py": "e2854fa8fdf2202a722debd227c0a2b0972bb7dc2a2ae4e20b64ff10ecca3091",
+   "routes/g/restart.py": "864920cf41545b9aa66e9314f2c5163015bbcbac0db6af9c8bc0bf7e11dba380",
+   "routes/g/restart_made.py": "901acd3c6f579bf19e257fffb80927db16de674db6ba8859d0c2766cff5e998a",
+   "routes/g/restart_run.py": "7b53a7e186477484a362ba8665731ad98825fd0c95916f2d25fc111fe158524f",
+   "routes/g/run.py": "297d150415bc8e3a33120c7b2e8d19a9451f040813276209ae8d3874a1b95f21",
+   "routes/g/segmental.py": "a34134129ba04f1b6a30fc40dda956ce45609ac0a52927dcbee55df6c2140a48",
+   "routes/g/tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "routes/g/tests/synth.py": "902b77396ef52bc76031736adb93ee55d3cf0e6b92a7e05b6a84b9bdb32e8e96",
+   "routes/g/tests/test_link.py": "daa3065fb128617c11615f6d479b8a691821e1e44e38ec0876b35eca6b07d21f",
+   "routes/g/tests/test_models.py": "295c03f324497e529daa4c90e31cd3ff9dea84b0048ac0784e5c1f7d82f94851",
+   "routes/g/tests/test_picture.py": "6c72b03a4719830f7335837852bce4164ec61eb3c75fb88e01384b4fb1fa5854",
+   "routes/g/tests/test_restart.py": "dbb97e8d888927ebcd6fea59bf9c5120b01e2fbae1c2a40564b4226afa9a9525",
+   "routes/g/tests/test_run.py": "88fdc1562d92f5fd06cab4814b895238a892fb3929a6be555a62ae8986c8fe67",
+   "routes/g/tests/test_text.py": "8b6826e37cb7d72ba0bea8580b83bbec84a3e51dc7c13a018017b5eaaca16645",
+   "routes/g/text.py": "8298d47cdda27d9dafd4d8b05c4af94a3c7b9c876b3e3ee7d193fa6abc97a83b"
+  }
+ },
+ "answers": {
+  "LHHEMFCDBK": {
+   "id": "LHHEMFCDBK",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 235,
+     "right": 265,
+     "before": "?oy?yy",
+     "after": "???ooo"
+    },
+    {
+     "line": 2,
+     "left": 541,
+     "right": 594,
+     "before": "?oy???",
+     "after": "?a?ya?"
+    },
+    {
+     "line": 4,
+     "left": 342,
+     "right": 391,
+     "before": "o?ayyo",
+     "after": "??????"
+    },
+    {
+     "line": 4,
+     "left": 587,
+     "right": 619,
+     "before": "?ayooy",
+     "after": "y???yy"
+    },
+    {
+     "line": 6,
+     "left": 343,
+     "right": 383,
+     "before": "o?y?ay",
+     "after": "o???a?"
+    },
+    {
+     "line": 6,
+     "left": 542,
+     "right": 571,
+     "before": "?a????",
+     "after": "?oy?a?"
+    },
+    {
+     "line": 11,
+     "left": 208,
+     "right": 258,
+     "before": "????oy",
+     "after": "o???o?"
+    },
+    {
+     "line": 11,
+     "left": 441,
+     "right": 496,
+     "before": "?y??oa",
+     "after": "yy??a?"
+    },
+    {
+     "line": 11,
+     "left": 608,
+     "right": 662,
+     "before": "yy??a?",
+     "after": "yya??a"
+    },
+    {
+     "line": 17,
+     "left": 373,
+     "right": 403,
+     "before": "?a??yo",
+     "after": "?a?aa?"
+    },
+    {
+     "line": 18,
+     "left": 218,
+     "right": 263,
+     "before": "a??yyo",
+     "after": "?o???a"
+    },
+    {
+     "line": 18,
+     "left": 418,
+     "right": 462,
+     "before": "??a???",
+     "after": "ooo??a"
+    },
+    {
+     "line": 19,
+     "left": 367,
+     "right": 413,
+     "before": "?ya??o",
+     "after": "y?o?a?"
+    },
+    {
+     "line": 20,
+     "left": 369,
+     "right": 411,
+     "before": "?ooaay",
+     "after": "oa?aya"
+    },
+    {
+     "line": 22,
+     "left": 254,
+     "right": 281,
+     "before": "y?yy??",
+     "after": "?????o"
+    },
+    {
+     "line": 22,
+     "left": 407,
+     "right": 454,
+     "before": "????o?",
+     "after": "o??o?y"
+    },
+    {
+     "line": 22,
+     "left": 604,
+     "right": 651,
+     "before": "o?yyo?",
+     "after": "o?y???"
+    },
+    {
+     "line": 23,
+     "left": 233,
+     "right": 290,
+     "before": "?y?oy?",
+     "after": "?a?y?a"
+    },
+    {
+     "line": 23,
+     "left": 570,
+     "right": 606,
+     "before": "a????a",
+     "after": "??y??o"
+    }
+   ]
+  },
+  "TDEKAUXXGF": {
+   "id": "TDEKAUXXGF",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 221,
+     "right": 257,
+     "before": "?ao???",
+     "after": "???aoo"
+    },
+    {
+     "line": 1,
+     "left": 574,
+     "right": 604,
+     "before": "??o?ay",
+     "after": "??oa??"
+    },
+    {
+     "line": 2,
+     "left": 220,
+     "right": 248,
+     "before": "a???o?",
+     "after": "?yo???"
+    },
+    {
+     "line": 3,
+     "left": 383,
+     "right": 437,
+     "before": "??a?ay",
+     "after": "a?y??o"
+    },
+    {
+     "line": 4,
+     "left": 194,
+     "right": 250,
+     "before": "??????",
+     "after": "yy??a?"
+    },
+    {
+     "line": 4,
+     "left": 396,
+     "right": 428,
+     "before": "??a?y?",
+     "after": "????ay"
+    },
+    {
+     "line": 4,
+     "left": 638,
+     "right": 681,
+     "before": "a??a??",
+     "after": "oa????"
+    },
+    {
+     "line": 6,
+     "left": 214,
+     "right": 256,
+     "before": "a???a?",
+     "after": "a??yoo"
+    },
+    {
+     "line": 6,
+     "left": 437,
+     "right": 463,
+     "before": "oo???a",
+     "after": "?a????"
+    },
+    {
+     "line": 7,
+     "left": 238,
+     "right": 291,
+     "before": "????oo",
+     "after": "?a?o?a"
+    },
+    {
+     "line": 7,
+     "left": 398,
+     "right": 438,
+     "before": "?a?o?a",
+     "after": "o??y??"
+    },
+    {
+     "line": 7,
+     "left": 672,
+     "right": 709,
+     "before": "a??y??",
+     "after": "o?yy??"
+    },
+    {
+     "line": 8,
+     "left": 543,
+     "right": 599,
+     "before": "??a?y?",
+     "after": "oyyoya"
+    },
+    {
+     "line": 11,
+     "left": 339,
+     "right": 362,
+     "before": "a?yo??",
+     "after": "a???oy"
+    },
+    {
+     "line": 12,
+     "left": 331,
+     "right": 371,
+     "before": "??oo??",
+     "after": "o??y??"
+    },
+    {
+     "line": 15,
+     "left": 381,
+     "right": 425,
+     "before": "a?????",
+     "after": "oyoa?y"
+    },
+    {
+     "line": 15,
+     "left": 556,
+     "right": 597,
+     "before": "oa?y??",
+     "after": "y?o??o"
+    },
+    {
+     "line": 16,
+     "left": 373,
+     "right": 404,
+     "before": "ya?aya",
+     "after": "?o???a"
+    },
+    {
+     "line": 17,
+     "left": 217,
+     "right": 242,
+     "before": "a?y??a",
+     "after": "???a??"
+    },
+    {
+     "line": 19,
+     "left": 469,
+     "right": 511,
+     "before": "ay????",
+     "after": "?y?y?y"
+    }
+   ]
+  },
+  "YESEHQJYHM": {
+   "id": "YESEHQJYHM",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 3,
+     "left": 217,
+     "right": 244,
+     "before": "?ya?y?",
+     "after": "?ya?ao"
+    },
+    {
+     "line": 5,
+     "left": 251,
+     "right": 283,
+     "before": "??ay??",
+     "after": "??aoo?"
+    },
+    {
+     "line": 7,
+     "left": 563,
+     "right": 586,
+     "before": "??????",
+     "after": "?yo???"
+    },
+    {
+     "line": 10,
+     "left": 218,
+     "right": 262,
+     "before": "y?aa??",
+     "after": "???y??"
+    },
+    {
+     "line": 17,
+     "left": 207,
+     "right": 252,
+     "before": "o?????",
+     "after": "o?????"
+    },
+    {
+     "line": 17,
+     "left": 464,
+     "right": 514,
+     "before": "y????o",
+     "after": "??a??y"
+    },
+    {
+     "line": 17,
+     "left": 661,
+     "right": 712,
+     "before": "a??yy?",
+     "after": "?a?y??"
+    },
+    {
+     "line": 19,
+     "left": 239,
+     "right": 277,
+     "before": "?ay???",
+     "after": "o????o"
+    },
+    {
+     "line": 19,
+     "left": 411,
+     "right": 462,
+     "before": "????oa",
+     "after": "oy?y??"
+    },
+    {
+     "line": 19,
+     "left": 622,
+     "right": 676,
+     "before": "y?????",
+     "after": "o?y?ay"
+    },
+    {
+     "line": 21,
+     "left": 529,
+     "right": 584,
+     "before": "oo??o?",
+     "after": "???ay?"
+    }
+   ]
+  },
+  "HGZQFAZPVB": {
+   "id": "HGZQFAZPVB",
+   "unclear": false,
+   "recognised": true,
+   "skip": [],
+   "marks": []
+  },
+  "XNYXEKUBEU": {
+   "id": "XNYXEKUBEU",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 4,
+     "left": 169,
+     "right": 217,
+     "before": "?o????",
+     "after": "?o??o?"
+    },
+    {
+     "line": 4,
+     "left": 419,
+     "right": 444,
+     "before": "o?y??a",
+     "after": "a???o?"
+    },
+    {
+     "line": 6,
+     "left": 375,
+     "right": 422,
+     "before": "??yo?a",
+     "after": "??a??o"
+    },
+    {
+     "line": 10,
+     "left": 192,
+     "right": 222,
+     "before": "??????",
+     "after": "?ayoy?"
+    },
+    {
+     "line": 10,
+     "left": 406,
+     "right": 456,
+     "before": "??yoyy",
+     "after": "?oo??o"
+    },
+    {
+     "line": 13,
+     "left": 338,
+     "right": 365,
+     "before": "?????y",
+     "after": "?oa???"
+    },
+    {
+     "line": 14,
+     "left": 255,
+     "right": 284,
+     "before": "y???ya",
+     "after": "a?a??y"
+    },
+    {
+     "line": 18,
+     "left": 221,
+     "right": 246,
+     "before": "a???y?",
+     "after": "?a?o?a"
+    },
+    {
+     "line": 19,
+     "left": 341,
+     "right": 366,
+     "before": "y?????",
+     "after": "?y????"
+    },
+    {
+     "line": 22,
+     "left": 530,
+     "right": 571,
+     "before": "aay?y?",
+     "after": "oay?a?"
+    },
+    {
+     "line": 23,
+     "left": 180,
+     "right": 227,
+     "before": "ya????",
+     "after": "y?yy??"
+    },
+    {
+     "line": 24,
+     "left": 515,
+     "right": 558,
+     "before": "??y?oo",
+     "after": "y???a?"
+    },
+    {
+     "line": 25,
+     "left": 213,
+     "right": 263,
+     "before": "????oa",
+     "after": "?a?o?o"
+    },
+    {
+     "line": 25,
+     "left": 407,
+     "right": 429,
+     "before": "?o?o??",
+     "after": "??y???"
+    },
+    {
+     "line": 25,
+     "left": 607,
+     "right": 632,
+     "before": "?????o",
+     "after": "yy????"
+    },
+    {
+     "line": 27,
+     "left": 512,
+     "right": 566,
+     "before": "a??y??",
+     "after": "yo??o?"
+    },
+    {
+     "line": 29,
+     "left": 341,
+     "right": 382,
+     "before": "??o?y?",
+     "after": "????ay"
+    },
+    {
+     "line": 29,
+     "left": 553,
+     "right": 577,
+     "before": "ayy???",
+     "after": "a?????"
+    },
+    {
+     "line": 30,
+     "left": 217,
+     "right": 258,
+     "before": "??ao?a",
+     "after": "????yy"
+    },
+    {
+     "line": 30,
+     "left": 382,
+     "right": 417,
+     "before": "???yyy",
+     "after": "?a?o??"
+    },
+    {
+     "line": 38,
+     "left": 346,
+     "right": 396,
+     "before": "??ya?y",
+     "after": "??ay??"
+    },
+    {
+     "line": 39,
+     "left": 254,
+     "right": 297,
+     "before": "oy???o",
+     "after": "?o?y?o"
+    },
+    {
+     "line": 39,
+     "left": 432,
+     "right": 456,
+     "before": "o?y?oy",
+     "after": "??y?y?"
+    },
+    {
+     "line": 44,
+     "left": 175,
+     "right": 203,
+     "before": "?a?o??",
+     "after": "??y?oo"
+    },
+    {
+     "line": 44,
+     "left": 516,
+     "right": 570,
+     "before": "???yo?",
+     "after": "yoy???"
+    }
+   ]
+  },
+  "JUTLCXCQBB": {
+   "id": "JUTLCXCQBB",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 3,
+     "left": 342,
+     "right": 385,
+     "before": "?oo?a?",
+     "after": "ya?o??"
+    },
+    {
+     "line": 3,
+     "left": 565,
+     "right": 594,
+     "before": "????y?",
+     "after": "??ao?y"
+    },
+    {
+     "line": 5,
+     "left": 358,
+     "right": 396,
+     "before": "????oa",
+     "after": "??aoo?"
+    },
+    {
+     "line": 5,
+     "left": 571,
+     "right": 626,
+     "before": "o?ya??",
+     "after": "y?y?y?"
+    },
+    {
+     "line": 10,
+     "left": 343,
+     "right": 379,
+     "before": "??yyo?",
+     "after": "y?y?a?"
+    },
+    {
+     "line": 12,
+     "left": 214,
+     "right": 245,
+     "before": "???yy?",
+     "after": "??yaa?"
+    },
+    {
+     "line": 12,
+     "left": 418,
+     "right": 473,
+     "before": "a?a?aa",
+     "after": "o?ooo?"
+    },
+    {
+     "line": 12,
+     "left": 584,
+     "right": 615,
+     "before": "o?ooo?",
+     "after": "??a?oy"
+    },
+    {
+     "line": 15,
+     "left": 221,
+     "right": 262,
+     "before": "oo?y?o",
+     "after": "??yo?o"
+    },
+    {
+     "line": 15,
+     "left": 558,
+     "right": 598,
+     "before": "yyo???",
+     "after": "yy?y?y"
+    },
+    {
+     "line": 19,
+     "left": 208,
+     "right": 254,
+     "before": "???yyo",
+     "after": "??aaa?"
+    },
+    {
+     "line": 22,
+     "left": 352,
+     "right": 386,
+     "before": "?yyoo?",
+     "after": "a?a???"
+    },
+    {
+     "line": 23,
+     "left": 234,
+     "right": 271,
+     "before": "?????o",
+     "after": "ayaoyo"
+    }
+   ]
+  }
+ }
+}

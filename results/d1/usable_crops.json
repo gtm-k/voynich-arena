@@ -1,0 +1,1930 @@
+{
+ "checker": [
+  "claude-fable-5-2"
+ ],
+ "planted": 10,
+ "rounds": {
+  "1": {
+   "planted_found": 10,
+   "checker_trusted": true
+  },
+  "2": {
+   "planted_found": 10,
+   "checker_trusted": true
+  }
+ },
+ "opinion_of_the_other_model": "not yet checked",
+ "note": "Phase 7 uses only the crops under usable. Fit each picture into a calibration cell of matcher_cell_pixels per side. most_pixels_checked gives the mask-check ceilings only.",
+ "matcher_cell_pixels": 480,
+ "never_cleared": [
+  "root",
+  "leaf",
+  "flower",
+  "jar"
+ ],
+ "most_pixels_checked": {
+  "plant": 1400,
+  "plant_part": 600,
+  "figure": 600
+ },
+ "usable_by_kind": {
+  "plant": 27,
+  "figure": 66,
+  "plant_part": 23
+ },
+ "dropped_by_reason": {
+  "flagged in round 1 and not changed since": 76,
+  "writing seen": 178,
+  "shares half or more with a drawing of the calibration": 7,
+  "shown in the calibration": 169,
+  "hidden by more than 60%": 63,
+  "holds several drawings": 2,
+  "a writing box of the photo shows in it": 6,
+  "another crop of the same object was selected before visual review": 6,
+  "recognisable part of a calibration drawing": 23,
+  "second subject visible": 39
+ },
+ "usable": {
+  "022218337a9d": {
+   "kind": "plant",
+   "file": "022218337a9d.png",
+   "sha256": "07ee5f4dd9b62a6e30adeb52e5b1cfa590346ad2e27c82e73cb6d469e9cc2597"
+  },
+  "024b5ee61fb0": {
+   "kind": "figure",
+   "file": "024b5ee61fb0.png",
+   "sha256": "730951eedde9b3fc4e3f16f3a19856331b6921a917bc3900eefc8ce2128875b3"
+  },
+  "04900aca1b11": {
+   "kind": "plant",
+   "file": "04900aca1b11.png",
+   "sha256": "ddf48089e60c36f86b17132764236a6cc0f43eda26cf895a0d5a7e088da7ce51"
+  },
+  "095b90139899": {
+   "kind": "figure",
+   "file": "095b90139899.png",
+   "sha256": "3c4af2ca2bd5602f324c15d906debb5dcc3e9b66eaa821d52224dee5499d7c19"
+  },
+  "0f844b47f456": {
+   "kind": "plant_part",
+   "file": "0f844b47f456.png",
+   "sha256": "5036aa5dc8f91bafd9c527d0888ee6e14b075ff2070cf5ef9a54a403047d922d"
+  },
+  "101c07a7d90f": {
+   "kind": "plant_part",
+   "file": "101c07a7d90f.png",
+   "sha256": "07e61bf9a4f7a6d58c8a8a7fd47d05e9684bb2e1f64b4db315b26c587ae8595b"
+  },
+  "13d9b980876c": {
+   "kind": "figure",
+   "file": "13d9b980876c.png",
+   "sha256": "009f948568b289502150dec27b9732abf39f5a47e6703aa844c71f5b6045c9d6"
+  },
+  "15e751d94f1e": {
+   "kind": "plant",
+   "file": "15e751d94f1e.png",
+   "sha256": "8965bc6cb5bd5fdc5b0d956fcedb2e720dae90c1eacb3f178441dad716b3403c"
+  },
+  "1a3eb2bd5603": {
+   "kind": "figure",
+   "file": "1a3eb2bd5603.png",
+   "sha256": "97bdd747f22504eb14a34eb8beb68bc0c5ed37db4deec5a35e8c5c98893766df"
+  },
+  "1abb8dc607f1": {
+   "kind": "plant",
+   "file": "1abb8dc607f1.png",
+   "sha256": "485025bf367a7feb3b83c68b99a5c9be988c175f9b49c3b214af586e68646247"
+  },
+  "1c275337e29a": {
+   "kind": "figure",
+   "file": "1c275337e29a.png",
+   "sha256": "290caa5f8938cfe1170ab9b7fe167e4f1d3bb6c244d1371efe627a84cc479caf"
+  },
+  "1c7949139212": {
+   "kind": "plant",
+   "file": "1c7949139212.png",
+   "sha256": "3aa0b801e7b68fa50e05a439baff33e8cd714a3097cb2786ae8f5428a1e2b013"
+  },
+  "1d69298bead8": {
+   "kind": "plant",
+   "file": "1d69298bead8.png",
+   "sha256": "496b4dc32b6bade260d7fd62e7111033fc3505f016c3502aa9f716288a21be1a"
+  },
+  "1df3465c82f2": {
+   "kind": "plant",
+   "file": "1df3465c82f2.png",
+   "sha256": "9611576b177f3193ab8ffd9341c19322bd816917849cd76ffd04cfa2453c830d"
+  },
+  "20c615ccff1f": {
+   "kind": "figure",
+   "file": "20c615ccff1f.png",
+   "sha256": "c89db145f065323718a0058ff636527cb665e3ca91e13f2d0bf330ed51ee7f6e"
+  },
+  "214c7038af4a": {
+   "kind": "figure",
+   "file": "214c7038af4a.png",
+   "sha256": "4572f01a24b47a866eafbd4c45f12a506a612406305a4aa997ad1d5c69c2ada8"
+  },
+  "23e21dbc92bf": {
+   "kind": "figure",
+   "file": "23e21dbc92bf.png",
+   "sha256": "79d205d6361d8c1323303ffd432bcdc4dfa42e256e46fcce953de539c96a6ad9"
+  },
+  "249bc96364ec": {
+   "kind": "figure",
+   "file": "249bc96364ec.png",
+   "sha256": "0f97c475653051f6e497136c7675ace69d69dddd7383d923e9f38602c7fd49b6"
+  },
+  "261bdc0da5e8": {
+   "kind": "figure",
+   "file": "261bdc0da5e8.png",
+   "sha256": "6578e0b75a5b2e6de222d4bf463975d47249273b613241e4246d3eb5a29d47a7"
+  },
+  "2851a7e6f1f8": {
+   "kind": "figure",
+   "file": "2851a7e6f1f8.png",
+   "sha256": "439502f48692e85d31836c35378693c280cba49aead2c2b04e696c0371b2c352"
+  },
+  "29ddfcd7e579": {
+   "kind": "plant_part",
+   "file": "29ddfcd7e579.png",
+   "sha256": "bbf0156c49be34f801157f917cf805b471a73a2f06c43f29101686f362862dee"
+  },
+  "2b2d4117f68e": {
+   "kind": "figure",
+   "file": "2b2d4117f68e-2.png",
+   "sha256": "c76bd2fbb41e2e231ffbbf0e3941dc02e574b8cc36c51a79c921e8dd262bb45a"
+  },
+  "2b410f5418dc": {
+   "kind": "plant_part",
+   "file": "2b410f5418dc.png",
+   "sha256": "b21d55852384f6592c76855c9f971d326499370119f07da8d8ea0da738aa609c"
+  },
+  "2c40f1dc8353": {
+   "kind": "figure",
+   "file": "2c40f1dc8353.png",
+   "sha256": "1876c1db12a751f85e7db3e90299923a0b5a2ee73990e954f1e98f467176b51f"
+  },
+  "2d6262fb9d8c": {
+   "kind": "figure",
+   "file": "2d6262fb9d8c.png",
+   "sha256": "466f8bfad7e451fed15c0521e77951564a9899f98c4cb17061810c0f972024b1"
+  },
+  "2fd72d517514": {
+   "kind": "plant",
+   "file": "2fd72d517514.png",
+   "sha256": "9ba12a1e39f93320f524a7355540b49ca4dddbf118cadfe188962df79ef5d290"
+  },
+  "309463c3765b": {
+   "kind": "figure",
+   "file": "309463c3765b.png",
+   "sha256": "4b6ccefe44687b5ee7f07388aae48a84ca95704daa2a139984a992afce3caae4"
+  },
+  "30c11c3ee91e": {
+   "kind": "figure",
+   "file": "30c11c3ee91e.png",
+   "sha256": "347c46b3bbbd8035d5bbfa970594e015bbd944550a1f176ca5650b341d6fff00"
+  },
+  "323edd1bca9b": {
+   "kind": "plant",
+   "file": "323edd1bca9b.png",
+   "sha256": "6b823c13becd50b5daf7b58d46785e31550a8bccada3db01fe07c32a2f6eca85"
+  },
+  "39c3691f5b8f": {
+   "kind": "plant",
+   "file": "39c3691f5b8f.png",
+   "sha256": "21b0c11ef6c411a1b17ebddff9389ff84c638f32458c98ed8bfee1dcc16de464"
+  },
+  "3e1676679783": {
+   "kind": "plant_part",
+   "file": "3e1676679783.png",
+   "sha256": "b75cc7452931256b60d7155d92aea563b9e03c729af3a1d3b558370a3e711e2d"
+  },
+  "3f7ad82214b4": {
+   "kind": "plant_part",
+   "file": "3f7ad82214b4.png",
+   "sha256": "bd930637428eb1b8c7a328ff3f781a21c8421ea8c0f5ba4e8a3bd3280a0e7387"
+  },
+  "410575bcf216": {
+   "kind": "figure",
+   "file": "410575bcf216.png",
+   "sha256": "ab65811965eba898f59c2c8148e9f1c82b3d7d637954e875c45b69c4c63fd801"
+  },
+  "4179177decb5": {
+   "kind": "figure",
+   "file": "4179177decb5.png",
+   "sha256": "0d2f7f4adbea516f19e740c1ced999875b27f737b9cb2bb6989e91551c3b1d67"
+  },
+  "43c805d3da13": {
+   "kind": "figure",
+   "file": "43c805d3da13.png",
+   "sha256": "8bdf022bee7201c7d59f4ddcbdcb097eaaa08daabb183c182ee9acdbf063ebfd"
+  },
+  "43d958d808a8": {
+   "kind": "plant",
+   "file": "43d958d808a8.png",
+   "sha256": "0ee86483723ef1d873d64af387a3399fef82c8313d8f4bf314c8c29a615fff50"
+  },
+  "45f6d9659dda": {
+   "kind": "figure",
+   "file": "45f6d9659dda.png",
+   "sha256": "b4de43b3384da222c87b2341b7634efc676d68840f695088366b7464612f05f1"
+  },
+  "46cfbd3421b7": {
+   "kind": "plant_part",
+   "file": "46cfbd3421b7.png",
+   "sha256": "34d8b0173e0cca343a93a4ff09b671280d65a48be3559d9bbf665838f1aae903"
+  },
+  "47fa7acb83af": {
+   "kind": "figure",
+   "file": "47fa7acb83af.png",
+   "sha256": "ce4f1610073137cdf7b3de53d9b4c8be78b9a97f108ea2bd956f793460b0971c"
+  },
+  "497222b1c76c": {
+   "kind": "figure",
+   "file": "497222b1c76c.png",
+   "sha256": "33b1b1438b0923d67a7192f163ebcd54618f0e6395827661cda56881b606ff8a"
+  },
+  "4c3ecc11a429": {
+   "kind": "figure",
+   "file": "4c3ecc11a429.png",
+   "sha256": "06aad9c0da5093e8e05c5ea2d3a139049b2851591b3aa00deb56b1f26d363a2e"
+  },
+  "4da74d49f712": {
+   "kind": "figure",
+   "file": "4da74d49f712.png",
+   "sha256": "4d3f9af892d3537c7a5a304810d75475863b521038f54607fa83ecf377059afc"
+  },
+  "4f36185548cb": {
+   "kind": "plant",
+   "file": "4f36185548cb.png",
+   "sha256": "b3a46d014cef4c15b8c863cb006962939cf9540349946d1f077c9bd9e583a3a1"
+  },
+  "4fa200b210ca": {
+   "kind": "figure",
+   "file": "4fa200b210ca.png",
+   "sha256": "429a5bf2378f8653fedc91a3e469eaf0cefeeb70f6cdb54b1ce62fa42e5f6aff"
+  },
+  "55b8dbe0cc22": {
+   "kind": "plant_part",
+   "file": "55b8dbe0cc22.png",
+   "sha256": "7cf81ccffcf679f3c96cfe444685a22d54175b9777ff0d4cbf9c01eba42a8672"
+  },
+  "62e61706ad24": {
+   "kind": "plant",
+   "file": "62e61706ad24.png",
+   "sha256": "bcfd1095782cf228eeec9fd45a1e4ec9c3984240a7b67f0697f9d49197cd0eb8"
+  },
+  "6587b6f62543": {
+   "kind": "figure",
+   "file": "6587b6f62543.png",
+   "sha256": "9d0c7fcdad01aac4d9db938593d9ab49afd31c99f8abbf86ba8b1e0b9a4b8006"
+  },
+  "691812c4b8cb": {
+   "kind": "plant",
+   "file": "691812c4b8cb.png",
+   "sha256": "526af6032e0405020bc5f8772e44876ae9d7df700c910bf79e0d6e98a2685585"
+  },
+  "6d456abf759c": {
+   "kind": "figure",
+   "file": "6d456abf759c.png",
+   "sha256": "7e041ecf2130951d507f4b1878d5660dc12487c2eaf7327ab8b0c64355c071d7"
+  },
+  "6d8954583e9d": {
+   "kind": "plant",
+   "file": "6d8954583e9d.png",
+   "sha256": "36b76d5d4e670f16952b8f3fd59f2f2dbe08fb3c77d7f67f3fe907e828aee548"
+  },
+  "6d93029e96e3": {
+   "kind": "figure",
+   "file": "6d93029e96e3.png",
+   "sha256": "1c085cd3f8f5893a718665c8a8d71e29feb67fcd4efdfd481245e1f6e50aa497"
+  },
+  "6f99681a30a9": {
+   "kind": "figure",
+   "file": "6f99681a30a9.png",
+   "sha256": "4c5b5f5211ddbe96b47ed12ef0c620f9cf4c5a725c3ab5461c947f3808049fe3"
+  },
+  "72bd91048de5": {
+   "kind": "figure",
+   "file": "72bd91048de5.png",
+   "sha256": "818da153064db2fe8494b7953ef61f8a82c9ffadffde49772a5dff7a9a33ae75"
+  },
+  "77eb29441376": {
+   "kind": "figure",
+   "file": "77eb29441376-2.png",
+   "sha256": "18b6156868a637de3f950bacece366fa11a61ea041d6a4528dd281d43fde62c3"
+  },
+  "7a349c367bed": {
+   "kind": "figure",
+   "file": "7a349c367bed.png",
+   "sha256": "db9af158b9f42702c141cf8bc9fc368a1a147294a842456b3ea80aa3c426a035"
+  },
+  "7cb4f2806773": {
+   "kind": "figure",
+   "file": "7cb4f2806773.png",
+   "sha256": "ac2e82f2e53650634b3c05a5368f7a8e5ea660ff77ee7a51488a10b7975bb5b7"
+  },
+  "7ce057989045": {
+   "kind": "plant_part",
+   "file": "7ce057989045.png",
+   "sha256": "f0d3b3cb7d366390a081258d62df2e0b6b4b273542cb7262628e140a5230b198"
+  },
+  "7d2e2a49bffd": {
+   "kind": "figure",
+   "file": "7d2e2a49bffd.png",
+   "sha256": "70a9a0364a6ff391a68616a658424ae6462b5192cfd5bab5fe2cb9097d5a077d"
+  },
+  "8016f3daad96": {
+   "kind": "figure",
+   "file": "8016f3daad96.png",
+   "sha256": "82064b71e312bd04c5acaa18a50ec92c080ea786a6f4a8c87eb4b05fce4e2701"
+  },
+  "85aa9eff7451": {
+   "kind": "figure",
+   "file": "85aa9eff7451.png",
+   "sha256": "14ef43afa7aac495e650352f74cabee1d033a41efbaa11b1b5a7878c87602949"
+  },
+  "85b236a7e88b": {
+   "kind": "plant_part",
+   "file": "85b236a7e88b.png",
+   "sha256": "7043f7d98e314194cb5f17832844f6b7eb22c8f599c5bc0cebb97d123c94f9ab"
+  },
+  "85ca32b7b16e": {
+   "kind": "plant",
+   "file": "85ca32b7b16e.png",
+   "sha256": "52083a6e408c34af581f7ac1ec642a2f9a83537ae8aed0902f57b46968a4b17f"
+  },
+  "86a0797ed3ac": {
+   "kind": "plant_part",
+   "file": "86a0797ed3ac.png",
+   "sha256": "dc25a9a759ff62598670418bb694744f936f1318284732c99ef20b9f14367a63"
+  },
+  "86ab366620e1": {
+   "kind": "figure",
+   "file": "86ab366620e1.png",
+   "sha256": "7439db826daf8dfe7aa2c1881fef545465b66f6d4ce7d819628729f7167a81f3"
+  },
+  "87a10b7ba264": {
+   "kind": "plant_part",
+   "file": "87a10b7ba264.png",
+   "sha256": "93b95bb2719be6b2edd8dfdd2f15e62b4ac97326a087540f7a44d32e58769756"
+  },
+  "87fdaa5072c1": {
+   "kind": "figure",
+   "file": "87fdaa5072c1.png",
+   "sha256": "4069b0ee5b07165b7a1b0c2836e0b64a51b0e95ad766ffec91e05db1fea4c0a8"
+  },
+  "893c091957e5": {
+   "kind": "plant_part",
+   "file": "893c091957e5.png",
+   "sha256": "4b853070a02dade3898764a2a78e1368de7203be5f666115be3e35a67d31fd42"
+  },
+  "8b77358e6429": {
+   "kind": "figure",
+   "file": "8b77358e6429.png",
+   "sha256": "af79f4be570b67f8be6533b24447b5c175a8de9f5c8e8cc6a181ea1b5789d3c6"
+  },
+  "8d069dc3175b": {
+   "kind": "plant",
+   "file": "8d069dc3175b.png",
+   "sha256": "258ced1f1b25bfc5200f490c249663b93f479cd378b6621ddf3118dee42d65b8"
+  },
+  "8d9cc8b834dd": {
+   "kind": "plant_part",
+   "file": "8d9cc8b834dd.png",
+   "sha256": "0c9e64400a936ae2afaa698f2e58f72f631df9954ffd58964cc679a77498ea0e"
+  },
+  "8dc62e2e82ec": {
+   "kind": "plant_part",
+   "file": "8dc62e2e82ec.png",
+   "sha256": "575cbbc6161d9477d161ee2d547883ce2fbe4f709bf6b8c61e9161573c16e4f3"
+  },
+  "8fa177cc99ca": {
+   "kind": "figure",
+   "file": "8fa177cc99ca.png",
+   "sha256": "2b11194fa9ebe65c2d306445a2d932df25895b3d8de550aad59ab224cb2e2d8f"
+  },
+  "97f00a61b3fc": {
+   "kind": "plant_part",
+   "file": "97f00a61b3fc.png",
+   "sha256": "7d86f983216de4b43321be14d01ae356ac1bad7f2f1db815d0cb50dab9a4c974"
+  },
+  "98d9f7611592": {
+   "kind": "plant_part",
+   "file": "98d9f7611592.png",
+   "sha256": "c371c3d7d6e6f15465655beddf3765e43f145c8553c723c17523dcb8812be290"
+  },
+  "9d048ae55d7d": {
+   "kind": "figure",
+   "file": "9d048ae55d7d.png",
+   "sha256": "2cd7a46b1dab5963bc66cf6252b9621cc9f75bcc1aa603007743b469fd98c01b"
+  },
+  "9dd9408fcc01": {
+   "kind": "plant_part",
+   "file": "9dd9408fcc01.png",
+   "sha256": "2d513a279790c24dddc7ef9b0214b60916d557855f77e6dbfa035bbbfc809d63"
+  },
+  "9f3a2fa878ca": {
+   "kind": "figure",
+   "file": "9f3a2fa878ca.png",
+   "sha256": "b0a343a80e04962b84c2bd60ce485a02648800afada1c3d946124d3988c0d601"
+  },
+  "a09b264c8ec7": {
+   "kind": "plant",
+   "file": "a09b264c8ec7.png",
+   "sha256": "b7e384f96b3ed6bea1b13e19166996911923c2541c776055ebcd0942cc5843fa"
+  },
+  "a2f5a457da5a": {
+   "kind": "figure",
+   "file": "a2f5a457da5a.png",
+   "sha256": "218ad0211fa0cfeb925b61517a75d5840b65435c967dca7c60490b9d8ff38c5e"
+  },
+  "a5315655cc5e": {
+   "kind": "figure",
+   "file": "a5315655cc5e.png",
+   "sha256": "5ff38f0ebb09c01eec31d936091aea134e7c5e1336bb44c28b898f077abac08f"
+  },
+  "a740627c27cc": {
+   "kind": "plant_part",
+   "file": "a740627c27cc.png",
+   "sha256": "9002648a6b0f768384b57abc54cada755281111a7b13aef7a06e6aa8f44835bf"
+  },
+  "ab823014904b": {
+   "kind": "plant",
+   "file": "ab823014904b-2.png",
+   "sha256": "c094831595b368ca6e6cd4a189c678360e6c67c011a2b01a3a2f6ffb2b1390f7"
+  },
+  "b17649108021": {
+   "kind": "figure",
+   "file": "b17649108021.png",
+   "sha256": "8ffbaa2cdef3a84a18af9cb858115d32c8b50b46009764b5a6aa0905c79cc081"
+  },
+  "b3ff4d127ceb": {
+   "kind": "figure",
+   "file": "b3ff4d127ceb.png",
+   "sha256": "ab2c6330171482f5eb2ad6c5b79080c6be6c8141dea7f342a60abb2267afb903"
+  },
+  "b4f18d84847b": {
+   "kind": "figure",
+   "file": "b4f18d84847b.png",
+   "sha256": "8c7b0045f46cb6c7e1fb486d8d49e6d699fbf92cd304af17da3e01c885306080"
+  },
+  "baf21593d7fd": {
+   "kind": "plant",
+   "file": "baf21593d7fd.png",
+   "sha256": "7acf3ac5c2c983b63a010ee31be403c091eafbd5445c455e3bc30a4ceee2c6c2"
+  },
+  "bb37ffdaab87": {
+   "kind": "figure",
+   "file": "bb37ffdaab87.png",
+   "sha256": "dc068320e5d3dadeac7924c8b5d6e2ab48fe1d159f55805699e9c4008913648b"
+  },
+  "c49b75c5f7c8": {
+   "kind": "figure",
+   "file": "c49b75c5f7c8.png",
+   "sha256": "4b5de5eb15d3e0677a2786d6609d70afcce75c1a0ea3c912c2be64b19997f7f8"
+  },
+  "c6e67cc60d5b": {
+   "kind": "plant_part",
+   "file": "c6e67cc60d5b.png",
+   "sha256": "05dca3f1403b4b19c5db57413a725cfd5c2680420541f9b7ac8c0aa46b9f6726"
+  },
+  "cb0badefeb21": {
+   "kind": "plant",
+   "file": "cb0badefeb21.png",
+   "sha256": "dcf8deaeec0ff3d0b315e3b460230a6a44441dea0cc57a3ad4015d8c77662c2c"
+  },
+  "cb1758a87ed6": {
+   "kind": "figure",
+   "file": "cb1758a87ed6-2.png",
+   "sha256": "9c65ad41eb7d1e317aa9f8540aeee58a20afa245dfaaed116d99b290b8d0370e"
+  },
+  "cb35020f7d87": {
+   "kind": "plant",
+   "file": "cb35020f7d87.png",
+   "sha256": "d749745031f400fe5ee6c56da33d0ba2c024439ee8282d90c005a624bd3dd341"
+  },
+  "d0ac7239a55e": {
+   "kind": "figure",
+   "file": "d0ac7239a55e.png",
+   "sha256": "df879adb4a8098e98e4befdb9cdfb6ff4ebbce09fe59f1a944aad0994e0649e6"
+  },
+  "d2509396ca35": {
+   "kind": "figure",
+   "file": "d2509396ca35.png",
+   "sha256": "a181feb6d195a522aa30be72e2a88da2c18a085171c0cdf24aa4411105bb58cc"
+  },
+  "d600035c0c1c": {
+   "kind": "figure",
+   "file": "d600035c0c1c-2.png",
+   "sha256": "ef811eecc3cb1006ffc87341d7397cf2b75fcfac0a46954eb6554d5cf53b96f3"
+  },
+  "d89e908cab89": {
+   "kind": "figure",
+   "file": "d89e908cab89.png",
+   "sha256": "9dc37da6431cdbd36811fd401ab2e38b50b978d66c0f84b85e6468e457817579"
+  },
+  "d90e60692a78": {
+   "kind": "figure",
+   "file": "d90e60692a78.png",
+   "sha256": "3e774a1f1a9314fc0b7ef15186d6df3c7a0190768e3c33264edf8f817cd3f25f"
+  },
+  "d9bf2503b85b": {
+   "kind": "figure",
+   "file": "d9bf2503b85b.png",
+   "sha256": "fa4756571eabf101c0651662a812e28079edb26f99470faa9ccbe8112732fe5e"
+  },
+  "db8e0c4081a0": {
+   "kind": "plant",
+   "file": "db8e0c4081a0.png",
+   "sha256": "4633cba202e47bb86e35aee9a46484c17ef488b23c632a44a8b9daebfd14b787"
+  },
+  "dba0f1630ad5": {
+   "kind": "figure",
+   "file": "dba0f1630ad5.png",
+   "sha256": "23d458b596c857b3f6a0b787e04fe19ca27c2571dd5ab0e0f612324524848085"
+  },
+  "df21f1120026": {
+   "kind": "figure",
+   "file": "df21f1120026.png",
+   "sha256": "122279c9efdfb4b57f3ed95a75b7df556a86611daffb0d01d1d3a82807208703"
+  },
+  "e083f55bb319": {
+   "kind": "figure",
+   "file": "e083f55bb319-2.png",
+   "sha256": "ee558fed88fc65aa51d613f1071f4d9650dcd7ae5782833d81b2ac3112070f0a"
+  },
+  "e1878b928be1": {
+   "kind": "plant_part",
+   "file": "e1878b928be1.png",
+   "sha256": "cf94c90e474ce8dfc1a3141f3df4cdc509ec0ae2fd5eef3ae20ef52f4d32e561"
+  },
+  "e6235369cebd": {
+   "kind": "plant",
+   "file": "e6235369cebd.png",
+   "sha256": "4aba9dea26fe4cd384ad7295c3760816c6cfced3507df5c7e3c1ce438dc487cb"
+  },
+  "e73e5fb1884b": {
+   "kind": "plant",
+   "file": "e73e5fb1884b.png",
+   "sha256": "9fa2670cdc61300e0a223f812ae6c9cce1c3700ba3b8af7417847ca4c8bdb09b"
+  },
+  "e93ee7d335fe": {
+   "kind": "figure",
+   "file": "e93ee7d335fe.png",
+   "sha256": "98108bedac9bafd64edb2726df10e23c2db53abfd0d8dcdabf5e8757c3a2d0a5"
+  },
+  "ed51118392f3": {
+   "kind": "figure",
+   "file": "ed51118392f3.png",
+   "sha256": "5c4c4847a48637de16eea52c1371d8d1bbce416596f21636d95a2704028eba41"
+  },
+  "f04413ed04d3": {
+   "kind": "plant",
+   "file": "f04413ed04d3.png",
+   "sha256": "523b224873403ebeeb108d026f44bf43693b3d9741bb134c0eb48d5063344b44"
+  },
+  "f3ef1e3a03d2": {
+   "kind": "plant",
+   "file": "f3ef1e3a03d2.png",
+   "sha256": "58f5a1e6e30073d811bf304de42d1ddb50618ac5d136c1543626d5b5ef36de3b"
+  },
+  "f569615901d3": {
+   "kind": "figure",
+   "file": "f569615901d3-2.png",
+   "sha256": "e107781d6edfb37f0c31f00ee1bfe64c6d1dce0db5aa30a57f0da662b828149c"
+  },
+  "f659d76b5f14": {
+   "kind": "figure",
+   "file": "f659d76b5f14.png",
+   "sha256": "6621cb7b378ea80aa6ef713cc4ecb5470cea2b872629384d0ca8df105e1c4716"
+  },
+  "f88aeed766f5": {
+   "kind": "figure",
+   "file": "f88aeed766f5.png",
+   "sha256": "cfa780c760a8dc63d2f8e92c622a67ad9b233e164aabc5fdd1e95aa64992520f"
+  },
+  "f8a53a589645": {
+   "kind": "plant_part",
+   "file": "f8a53a589645.png",
+   "sha256": "5d56f4799f6b14f6aeb4be1d2419779b92cd6572354d6acf90f41ec9f5866595"
+  },
+  "fc5f63adb3ba": {
+   "kind": "figure",
+   "file": "fc5f63adb3ba.png",
+   "sha256": "a572542141d661cad4ef2dcb6ecd244fcbbd689feab5c09b68842e4550f7c810"
+  },
+  "ff36be3c6dfa": {
+   "kind": "plant_part",
+   "file": "ff36be3c6dfa.png",
+   "sha256": "d095e63e9272a95e2fae412745b45267965efeacf4efe8f03c1288955e16356f"
+  },
+  "ffb4411064ed": {
+   "kind": "figure",
+   "file": "ffb4411064ed.png",
+   "sha256": "b7df1d578826fa3fbc33c9b9599ee7ce4e3ab8e8147e99007d2a40dc53096b1c"
+  }
+ },
+ "dropped": {
+  "0079e88ee842": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "011cecd720ff": [
+   "shares half or more with a drawing of the calibration"
+  ],
+  "02438f0c1504": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "0342083d91d1": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "037fd8b259a5": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "04184327d8c2": [
+   "shown in the calibration"
+  ],
+  "04615c001f79": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "07c1c4b98da9": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "08b0d08b00b9": [
+   "shown in the calibration"
+  ],
+  "08fe8848e194": [
+   "flagged in round 1 and not changed since"
+  ],
+  "09596fd524e2": [
+   "shown in the calibration",
+   "hidden by more than 60%"
+  ],
+  "0b5fa3d6373c": [
+   "shown in the calibration"
+  ],
+  "0c92e939ee11": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "0d63940ecfc4": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "0d9b31eb5122": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "0f30e0912887": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "0ffcd2566b17": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "10f3d84a86df": [
+   "shown in the calibration"
+  ],
+  "1208d2417b52": [
+   "shown in the calibration"
+  ],
+  "156177224609": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "18086528a363": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "181c5719c0dc": [
+   "writing seen"
+  ],
+  "187d34bfc834": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "1889ed780ec0": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "192733b71c2e": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "199a9009f0f9": [
+   "hidden by more than 60%"
+  ],
+  "1a263a1125db": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "1c1ff1dbd8ba": [
+   "shown in the calibration"
+  ],
+  "1eebb1e62db0": [
+   "shown in the calibration",
+   "hidden by more than 60%"
+  ],
+  "1f30abb00256": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "1f3929d917da": [
+   "shown in the calibration"
+  ],
+  "1f8e6767d374": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "201af6918669": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "20ada16ea1b6": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "20ae0eca0260": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "2102ca49a2c3": [
+   "hidden by more than 60%"
+  ],
+  "21455748489b": [
+   "holds several drawings"
+  ],
+  "214945f0b62f": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "21b7c225841b": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "21bb4b6d1027": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "221210b03631": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "2225d354a01b": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "2230db9074f4": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "2234b78c6fae": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "2312ebfe814f": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "23bf44e32180": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "26012b24c63e": [
+   "shown in the calibration"
+  ],
+  "27b033d9a89b": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "28fd2041fa04": [
+   "shown in the calibration"
+  ],
+  "294d6116a9aa": [
+   "writing seen",
+   "a writing box of the photo shows in it",
+   "shown in the calibration"
+  ],
+  "2980481f65f9": [
+   "a writing box of the photo shows in it"
+  ],
+  "29f0a4666dd8": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "2a89193473c3": [
+   "writing seen"
+  ],
+  "2ae85ddfa49d": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "2ae96974f172": [
+   "shown in the calibration"
+  ],
+  "2aeb3af1bc1e": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "2c02d2d71c16": [
+   "shown in the calibration"
+  ],
+  "2c7a207e1e43": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "2c962223b536": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "2d22553c2a9c": [
+   "shown in the calibration"
+  ],
+  "2d5da3ce4082": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "2e3ba1305d62": [
+   "shown in the calibration"
+  ],
+  "2e77acc74a1d": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "2f24c6d40f21": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "3050222b8c24": [
+   "shown in the calibration"
+  ],
+  "3276dd2bcdd8": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "32fd6001d6d3": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "337cae0c24ba": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "33d9b12ba238": [
+   "shown in the calibration"
+  ],
+  "34bbf9f90599": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "34e43caa3094": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "3523a33673db": [
+   "writing seen"
+  ],
+  "3535a40dfd36": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "35bacaf967e2": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "374a56145b88": [
+   "shown in the calibration"
+  ],
+  "37cde535fe69": [
+   "hidden by more than 60%"
+  ],
+  "382324051f62": [
+   "shown in the calibration"
+  ],
+  "38c4c2b240ae": [
+   "hidden by more than 60%"
+  ],
+  "395f8c0a5f63": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "39a7ff25801d": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "39ba15a8fa3a": [
+   "shown in the calibration"
+  ],
+  "3a4b6011f444": [
+   "writing seen"
+  ],
+  "3b04441c5888": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "3ba132617757": [
+   "shown in the calibration"
+  ],
+  "3c8e3425860f": [
+   "writing seen",
+   "shown in the calibration",
+   "hidden by more than 60%"
+  ],
+  "3ce6bfa3cf0c": [
+   "shown in the calibration"
+  ],
+  "3d331e40ef33": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "3f0bcf19c7a8": [
+   "flagged in round 1 and not changed since"
+  ],
+  "3f2b80ba1293": [
+   "shown in the calibration"
+  ],
+  "436f2b187261": [
+   "shares half or more with a drawing of the calibration"
+  ],
+  "454dcbe530a0": [
+   "flagged in round 1 and not changed since"
+  ],
+  "458c1891f3f6": [
+   "shown in the calibration"
+  ],
+  "46d0a00fd9e5": [
+   "hidden by more than 60%"
+  ],
+  "4984415bd15a": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "49f5d84cc30e": [
+   "hidden by more than 60%"
+  ],
+  "4c02fdba62e3": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "4e8c4dd91c14": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "4eb181f17a26": [
+   "shown in the calibration"
+  ],
+  "4f48f08ab02b": [
+   "shown in the calibration"
+  ],
+  "4f6de069af27": [
+   "shown in the calibration"
+  ],
+  "514839ae0f23": [
+   "writing seen",
+   "shown in the calibration",
+   "hidden by more than 60%"
+  ],
+  "53156995c649": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "532bd9123c8f": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "54a141b11ef2": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "555fc030ab9e": [
+   "writing seen"
+  ],
+  "5676e5cab706": [
+   "flagged in round 1 and not changed since"
+  ],
+  "572d1099327c": [
+   "hidden by more than 60%"
+  ],
+  "5b0dd8bf9ddb": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "5bb79b74630d": [
+   "shown in the calibration"
+  ],
+  "5be9d8b63d7c": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "5c8d79c817a6": [
+   "writing seen"
+  ],
+  "5cfc4bda59c1": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "5e0de8f9ac47": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "5ebff77375ee": [
+   "shown in the calibration"
+  ],
+  "6075a0ae8956": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "637174e66f0a": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "6527494793da": [
+   "shown in the calibration"
+  ],
+  "652be8a4b81a": [
+   "shown in the calibration"
+  ],
+  "65ab9c9b0886": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "68796d38ab36": [
+   "flagged in round 1 and not changed since"
+  ],
+  "68d309ecb924": [
+   "shown in the calibration"
+  ],
+  "6982698d6bf1": [
+   "writing seen"
+  ],
+  "6adf87f8bca5": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "6bdf3231cfab": [
+   "writing seen",
+   "shown in the calibration",
+   "hidden by more than 60%"
+  ],
+  "6c107f2bb1a6": [
+   "writing seen",
+   "a writing box of the photo shows in it",
+   "hidden by more than 60%"
+  ],
+  "6cb9acd574b3": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "6daee04557ab": [
+   "shown in the calibration"
+  ],
+  "6ecf9835b5f3": [
+   "hidden by more than 60%"
+  ],
+  "6f47f279e7ba": [
+   "hidden by more than 60%"
+  ],
+  "6f529001a000": [
+   "shares half or more with a drawing of the calibration",
+   "holds several drawings"
+  ],
+  "70e4a25a6af2": [
+   "shown in the calibration"
+  ],
+  "715a2c69f392": [
+   "shown in the calibration"
+  ],
+  "721c8bf2b684": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "740d4c5664b4": [
+   "shown in the calibration"
+  ],
+  "7495009b09f2": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "749753db98c8": [
+   "shown in the calibration"
+  ],
+  "74ac1fdfe3ea": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "7851851bb795": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "78903fe83421": [
+   "shown in the calibration",
+   "hidden by more than 60%"
+  ],
+  "7901c4d48d5c": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "79e50c099c25": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "7aa0c43125a5": [
+   "shown in the calibration",
+   "hidden by more than 60%"
+  ],
+  "7ac90bef3f24": [
+   "shown in the calibration",
+   "hidden by more than 60%"
+  ],
+  "7b75d6ede843": [
+   "writing seen",
+   "shown in the calibration",
+   "hidden by more than 60%"
+  ],
+  "7c3e63b110df": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "7c8a3f5c9015": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "7cf0f9a75bb0": [
+   "shown in the calibration"
+  ],
+  "7d3e1fda26b9": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "7d5de6659453": [
+   "shown in the calibration"
+  ],
+  "7dce1d215bb0": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "7dddec7e96cc": [
+   "writing seen"
+  ],
+  "7e4697377cda": [
+   "shown in the calibration"
+  ],
+  "7e8b39e1ef80": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "7ebaaf672611": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "7f248c4ede6a": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "7fdaaae4a538": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "7ff2145381a0": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "803c00581035": [
+   "shown in the calibration"
+  ],
+  "8046c62c606d": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "8082c69e9d4d": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "81f3e2780090": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "82395d7e8796": [
+   "shown in the calibration"
+  ],
+  "832cf75cc8d3": [
+   "shown in the calibration",
+   "hidden by more than 60%"
+  ],
+  "83affe8ad49d": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "872fcf2810e9": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "87d5b2936db9": [
+   "shown in the calibration"
+  ],
+  "892875f49e52": [
+   "hidden by more than 60%"
+  ],
+  "8b3a5e2b1514": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "8b4185d57acb": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "8c4ddc330f37": [
+   "shown in the calibration"
+  ],
+  "8c6d3cf90d39": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "8dcec9010825": [
+   "writing seen",
+   "shown in the calibration",
+   "hidden by more than 60%"
+  ],
+  "8e8ef6514f83": [
+   "a writing box of the photo shows in it"
+  ],
+  "8eda55fa8a70": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "8f627b548a8b": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "8fb05bacd0d2": [
+   "shown in the calibration"
+  ],
+  "904c8e4f1e0e": [
+   "shown in the calibration"
+  ],
+  "9060b9889315": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "92f723b1db67": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "933867c03c7d": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "933bc7d2cd10": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "93a1e90a2c78": [
+   "hidden by more than 60%"
+  ],
+  "9402f71803e1": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "94d8900861d3": [
+   "writing seen",
+   "shown in the calibration",
+   "hidden by more than 60%"
+  ],
+  "953914a3dbad": [
+   "flagged in round 1 and not changed since"
+  ],
+  "958f758df025": [
+   "writing seen"
+  ],
+  "9634570e4550": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "9640b3e8e370": [
+   "shown in the calibration"
+  ],
+  "96a3712d8ddb": [
+   "shown in the calibration"
+  ],
+  "9722e9a1cd92": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "9767559b6c1e": [
+   "shown in the calibration",
+   "hidden by more than 60%"
+  ],
+  "99480582d35b": [
+   "shown in the calibration"
+  ],
+  "9b101ffead63": [
+   "shown in the calibration"
+  ],
+  "9c2ad198e242": [
+   "writing seen"
+  ],
+  "9d61ba850bd5": [
+   "shown in the calibration"
+  ],
+  "9e942dc4a2c2": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "9f002161e85d": [
+   "shown in the calibration"
+  ],
+  "9f45955bd01e": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "9f50e741dba8": [
+   "shown in the calibration"
+  ],
+  "9f9511c47813": [
+   "writing seen",
+   "shown in the calibration",
+   "hidden by more than 60%"
+  ],
+  "a13bcca39765": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "a144ce83f72e": [
+   "shown in the calibration"
+  ],
+  "a15f9b27198e": [
+   "shown in the calibration"
+  ],
+  "a1b67d6f2373": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "a1c36362f0ef": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "a3304f35bee1": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "a3a239f7b636": [
+   "hidden by more than 60%"
+  ],
+  "a3a396d9a0fa": [
+   "shown in the calibration"
+  ],
+  "a3e2a5b6445d": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "a5c0e550061a": [
+   "writing seen",
+   "shown in the calibration",
+   "hidden by more than 60%"
+  ],
+  "ab41e0390efc": [
+   "shown in the calibration"
+  ],
+  "aba34f923312": [
+   "flagged in round 1 and not changed since"
+  ],
+  "abfe2d400875": [
+   "shown in the calibration"
+  ],
+  "ae18ff1e7f4b": [
+   "shown in the calibration"
+  ],
+  "ae92c1f9cd8f": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "aeb5df5edf74": [
+   "writing seen"
+  ],
+  "aec2876631c9": [
+   "shown in the calibration"
+  ],
+  "af1f35853600": [
+   "flagged in round 1 and not changed since",
+   "shares half or more with a drawing of the calibration"
+  ],
+  "af5b7fff2ab1": [
+   "writing seen",
+   "a writing box of the photo shows in it",
+   "shown in the calibration"
+  ],
+  "af643d0377cb": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "afe98c096abb": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "b025abb9556a": [
+   "shares half or more with a drawing of the calibration"
+  ],
+  "b03727eda169": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "b09d699be8ce": [
+   "writing seen",
+   "shown in the calibration",
+   "hidden by more than 60%"
+  ],
+  "b18409e0fdc7": [
+   "shown in the calibration"
+  ],
+  "b25628b53bc5": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "b323f49ca0c6": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "b8662492f543": [
+   "shown in the calibration"
+  ],
+  "b901f9830ab7": [
+   "flagged in round 1 and not changed since"
+  ],
+  "b95f4b4dd335": [
+   "shown in the calibration"
+  ],
+  "bb1c2feeb0be": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "bc830519592e": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "c29b885d7950": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "c2e30837afc7": [
+   "shown in the calibration"
+  ],
+  "c4f038fa8827": [
+   "shown in the calibration"
+  ],
+  "c5361cf55c53": [
+   "shown in the calibration"
+  ],
+  "c66b268fa051": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "c679491ecb32": [
+   "shown in the calibration"
+  ],
+  "c6d6786ebad6": [
+   "shown in the calibration"
+  ],
+  "c79f4abd34ed": [
+   "shown in the calibration"
+  ],
+  "c7c10a22d77d": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "c8a42307ea66": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "c926d62d2b2b": [
+   "shown in the calibration"
+  ],
+  "c955039b7eca": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "c983c22cccb1": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "cb94300f1b63": [
+   "shown in the calibration"
+  ],
+  "ccd1e53c77f0": [
+   "writing seen"
+  ],
+  "ccf7d7d4bdd8": [
+   "shown in the calibration"
+  ],
+  "cdd201f9f869": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "cee4c1f40f0e": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "cf0220e00b2a": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "cf419c968be4": [
+   "shown in the calibration"
+  ],
+  "cfabdc437e93": [
+   "shares half or more with a drawing of the calibration"
+  ],
+  "d00c13d3fe3b": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "d0867913e29b": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "d1cddd71a133": [
+   "shown in the calibration"
+  ],
+  "d1da1d4f29e7": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "d36ba7467724": [
+   "shown in the calibration"
+  ],
+  "d3b2ffd99fb6": [
+   "shown in the calibration"
+  ],
+  "d489a52934d5": [
+   "shown in the calibration"
+  ],
+  "d66f6dc3f6ed": [
+   "shown in the calibration"
+  ],
+  "d77371fa66b7": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "d7fcbf718df6": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "d8007b0b4314": [
+   "shown in the calibration"
+  ],
+  "d8af25139108": [
+   "shown in the calibration"
+  ],
+  "d96e5577a84f": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "da2b7f0c438b": [
+   "shown in the calibration"
+  ],
+  "dae8ce743ee5": [
+   "shown in the calibration"
+  ],
+  "db0743a21d28": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "ddb0cf9f9cf8": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "df32e8bf14a4": [
+   "shown in the calibration"
+  ],
+  "dfe3364e3b0f": [
+   "shown in the calibration"
+  ],
+  "e0c63f242a37": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "e38031f21ec0": [
+   "shown in the calibration"
+  ],
+  "e3ab16e5c8e5": [
+   "writing seen",
+   "shown in the calibration",
+   "hidden by more than 60%"
+  ],
+  "e3d4df58ab7b": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "e5036d35b100": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "e7140fd26fea": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "e7556437ddae": [
+   "flagged in round 1 and not changed since"
+  ],
+  "e7847a5847d5": [
+   "hidden by more than 60%"
+  ],
+  "e7a00a38d76a": [
+   "shown in the calibration"
+  ],
+  "e7f1d8f1f100": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "e7fa27cabbca": [
+   "shown in the calibration"
+  ],
+  "e802bc9818a4": [
+   "writing seen",
+   "a writing box of the photo shows in it",
+   "shown in the calibration"
+  ],
+  "ea1c62f83b4a": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "eaf2e3d5fb8e": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "eb44de64bdb5": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "eb7ae11c1b97": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "ed73111fa153": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "eeb25b5b1b93": [
+   "shown in the calibration"
+  ],
+  "eeb83f566596": [
+   "shown in the calibration"
+  ],
+  "f0fb602efcdc": [
+   "shown in the calibration"
+  ],
+  "f2671d3465aa": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "f32180fac897": [
+   "flagged in round 1 and not changed since"
+  ],
+  "f36cfcf4d349": [
+   "shown in the calibration"
+  ],
+  "f5238f10b2ff": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "f552346995a2": [
+   "writing seen"
+  ],
+  "f62c79a5f1eb": [
+   "shown in the calibration"
+  ],
+  "f63404db17a7": [
+   "shares half or more with a drawing of the calibration"
+  ],
+  "f801cde4f2c3": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "f8c35bf40b8d": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "f8d3538e844f": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "f9c030a6674a": [
+   "shown in the calibration"
+  ],
+  "fa07361da29f": [
+   "shown in the calibration",
+   "hidden by more than 60%"
+  ],
+  "fafeba8b1314": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "fb6bc4bcaa04": [
+   "shown in the calibration"
+  ],
+  "fc22d1e037b7": [
+   "shown in the calibration"
+  ],
+  "fcf563d4afce": [
+   "writing seen",
+   "hidden by more than 60%"
+  ],
+  "fdd0b9597059": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "fea34a74c59b": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "fecf0f2a55f2": [
+   "flagged in round 1 and not changed since",
+   "writing seen"
+  ],
+  "ff6d3b5c683b": [
+   "writing seen",
+   "shown in the calibration"
+  ],
+  "1965c150fda2": [
+   "another crop of the same object was selected before visual review"
+  ],
+  "929e3f7e04f8": [
+   "another crop of the same object was selected before visual review"
+  ],
+  "9436e0ce622b": [
+   "another crop of the same object was selected before visual review"
+  ],
+  "7fcb15f833f6": [
+   "another crop of the same object was selected before visual review"
+  ],
+  "aa607496a643": [
+   "another crop of the same object was selected before visual review"
+  ],
+  "e0e4157eb91c": [
+   "another crop of the same object was selected before visual review"
+  ],
+  "02f8e329a0b2": [
+   "recognisable part of a calibration drawing",
+   "second subject visible"
+  ],
+  "065a2acf5725": [
+   "second subject visible"
+  ],
+  "1b6f376f60b0": [
+   "recognisable part of a calibration drawing",
+   "second subject visible"
+  ],
+  "1f7bf6a29531": [
+   "second subject visible"
+  ],
+  "2953a3231ca5": [
+   "second subject visible"
+  ],
+  "2e4bdabd428b": [
+   "recognisable part of a calibration drawing",
+   "second subject visible"
+  ],
+  "318054d1905a": [
+   "second subject visible"
+  ],
+  "3487c00787ee": [
+   "recognisable part of a calibration drawing",
+   "second subject visible"
+  ],
+  "37ed6147eeae": [
+   "recognisable part of a calibration drawing",
+   "second subject visible"
+  ],
+  "3b53992991bb": [
+   "second subject visible"
+  ],
+  "3f374b10709c": [
+   "recognisable part of a calibration drawing"
+  ],
+  "3fb1cbd5177b": [
+   "second subject visible"
+  ],
+  "4b9aafc7abf1": [
+   "recognisable part of a calibration drawing",
+   "second subject visible"
+  ],
+  "4fedf8aeeb08": [
+   "recognisable part of a calibration drawing",
+   "second subject visible"
+  ],
+  "5090773462a7": [
+   "recognisable part of a calibration drawing",
+   "second subject visible"
+  ],
+  "67e816abde34": [
+   "recognisable part of a calibration drawing",
+   "second subject visible"
+  ],
+  "6a5266ea853c": [
+   "second subject visible"
+  ],
+  "6bb02a8a79f9": [
+   "recognisable part of a calibration drawing",
+   "second subject visible"
+  ],
+  "70747c016f98": [
+   "recognisable part of a calibration drawing"
+  ],
+  "781422696355": [
+   "second subject visible"
+  ],
+  "8657a687e2e6": [
+   "second subject visible"
+  ],
+  "929d1e3de3b0": [
+   "second subject visible"
+  ],
+  "94ae12e5ad23": [
+   "second subject visible"
+  ],
+  "9d7d3d41b5ab": [
+   "second subject visible"
+  ],
+  "a2c22c1b5cc0": [
+   "recognisable part of a calibration drawing"
+  ],
+  "a5986c8b42d2": [
+   "recognisable part of a calibration drawing"
+  ],
+  "ad94a5d0538f": [
+   "second subject visible"
+  ],
+  "b72dfad78825": [
+   "recognisable part of a calibration drawing"
+  ],
+  "b9281172ba4f": [
+   "second subject visible"
+  ],
+  "cb9bd8a6a292": [
+   "second subject visible"
+  ],
+  "cce4d841665e": [
+   "second subject visible"
+  ],
+  "d03fb8b726c3": [
+   "recognisable part of a calibration drawing",
+   "second subject visible"
+  ],
+  "d600620024d8": [
+   "second subject visible"
+  ],
+  "d601207ca518": [
+   "recognisable part of a calibration drawing"
+  ],
+  "dd22247d6254": [
+   "second subject visible"
+  ],
+  "dd51121fba34": [
+   "second subject visible"
+  ],
+  "de267792efcc": [
+   "recognisable part of a calibration drawing",
+   "second subject visible"
+  ],
+  "e35af9663d9a": [
+   "second subject visible"
+  ],
+  "e4e29b1e439a": [
+   "second subject visible"
+  ],
+  "e6ab7d46aab8": [
+   "recognisable part of a calibration drawing"
+  ],
+  "e857da12dc91": [
+   "recognisable part of a calibration drawing"
+  ],
+  "eb01f664ca4d": [
+   "recognisable part of a calibration drawing",
+   "second subject visible"
+  ],
+  "ebb1111db7f4": [
+   "second subject visible"
+  ],
+  "f512155703ef": [
+   "second subject visible"
+  ],
+  "f8e34d388da4": [
+   "recognisable part of a calibration drawing",
+   "second subject visible"
+  ],
+  "fbc253400540": [
+   "second subject visible"
+  ],
+  "fc2c22c89030": [
+   "recognisable part of a calibration drawing",
+   "second subject visible"
+  ]
+ }
+}

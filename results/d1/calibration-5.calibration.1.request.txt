@@ -1,0 +1,9 @@
+You get 10 images, attached in order: image 1 to image 10. Each image shows one drawing marked A on the left and four candidate drawings marked 1 to 4 on the right. All are cut from photos of an old manuscript. Cuts differ in size, colour, turn, and in how much of the object they show; flat patches of one colour are painted over and mean nothing.
+
+For each image: does one of the candidates show the same drawn object as A, that is the very same drawing on the same page, perhaps cut differently? Answer with its number, or with 0 if none of them does. A drawing that only looks similar is not the same object. 0 is a normal answer. A wrong number is worse than a 0.
+
+Work only from the images. Run no command and open no file. Use no web search, start no other agent.
+
+Answer with one JSON object and nothing else:
+{"trials": [{"image": 1, "match": 0}], "complete": true}
+"trials" has one entry for each image, in order. "complete": true is the last field.

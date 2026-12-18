@@ -1,0 +1,32 @@
+Use only the ten attached images in order. Run no command and open no file. Use no tools or other agents.
+Do not interpret or transcribe writing. Do not guess any page or text. Ignore solid patches, size and colour shifts.
+Name a match only if you are confident it is the same drawing or the figures share specific drawn features.
+Look at pose, garment, headgear, tub and what is held. Just being a figure with a star is not enough.
+Require specific shared drawing details. General resemblance is too weak. A wrong match is worse than no match.
+A crop can have several matches or none.
+
+Each image has five positions in this order. A is at left. 1 and 2 are above 3 and 4 at right.
+Use these random codes in order A 1 2 3 4. A dash is blank. A position has no other meaning.
+1. RXDVVD-01.png  HCB AXX MXA FZJ YGF
+2. RXDVVD-02.png  MUY HML DUW SGX WQH
+3. RXDVVD-03.png  GUW ZMR GZM SSG NGX
+4. RXDVVD-04.png  BXA ZJQ EHS WVW JGM
+5. RXDVVD-05.png  ZUF BVW ELP YEA DUR
+6. RXDVVD-06.png  BQG XXP KXV LTT -
+7. RXDVVD-07.png  MRU HHA KNB FPY -
+8. RXDVVD-08.png  FST ZAQ SEK LBQ -
+9. RXDVVD-09.png  UUZ VDY CGH HYP -
+10. RXDVVD-10.png  PSJ QEE BZR MJC -
+
+Compare each X with every Y and with every code in later X rows. These later codes also count as Y.
+Never use a Y from the X code's own row or an earlier row.
+X1  ZUF QEE BVW NGX MRU
+X2  ZMR LBQ DUW HHA BQG FZJ SGX FPY ZJQ DUR MUY CGH BXA HCB XXP HML MJC
+Y  HYP BZR SEK EHS JGM WVW LTT AXX YEA ZAQ KNB WQH KXV ELP GUW SSG PSJ FST YGF VDY GZM UUZ MXA
+
+Return one JSON object. No code fence or notes.
+If you cannot see every cell that holds a drawing or did not finish every comparison, return only {"complete":false}.
+Otherwise use exactly these fields. Replace the example codes.
+{"rows":[{"x":"ABC","matches":["DEF"]},{"x":"GHJ","matches":[]}],"complete":true}
+Give one entry per X code in the given order. List all its matches. Never list the same Y twice in one entry.
+[] means "compared, and no confident match". End a finished reply with "complete":true.

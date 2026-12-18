@@ -1,0 +1,292 @@
+{
+"status": "not detected",
+"solver_seconds": {
+"runs": 102,
+"median": 18.171999999991385,
+"longest": 37.75
+},
+"rules": [
+{
+"rule": "2.1",
+"standing": "official",
+"note": "",
+"status": "not detected",
+"text": [
+"not detected; this solver reads 20 of 20 such ciphers.",
+"Controls read: 20 of 20. True-key decodes accepted: 20 of 20."
+],
+"cell": {
+"name": "random-italian",
+"route": "b",
+"family": "naibbe-random",
+"language": "italian",
+"error": 0.0,
+"languages": [
+"latin",
+"italian"
+],
+"solver": "routes.b.solver",
+"settings": {
+"starts": 8,
+"trials": [
+70000,
+60000,
+50000
+],
+"sign_starts": 10
+},
+"threads": 6,
+"time_limit_s": 600,
+"uses_model": false
+},
+"groups": {
+"control": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 20,
+"interval": [
+0.8316,
+1.0
+]
+},
+"true_key": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 20,
+"interval": [
+0.8316,
+1.0
+]
+},
+"twin": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0,
+"interval": [
+0.0,
+0.1684
+]
+},
+"markov": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0,
+"interval": [
+0.0,
+0.1684
+]
+},
+"copying": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0,
+"interval": [
+0.0,
+0.1684
+]
+},
+"scrambled": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0,
+"interval": [
+0.0,
+0.1684
+]
+},
+"manuscript": {
+"required": 2,
+"valid": 2,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0
+}
+},
+"manuscript": {
+"A": {
+"outcome": "valid",
+"d": false,
+"language": "italian",
+"over": -4.3733985457774285,
+"margin": 0.18985347407687936,
+"why": ""
+},
+"B": {
+"outcome": "valid",
+"d": false,
+"language": "latin",
+"over": -4.819615396721154,
+"margin": 0.028361853068387788,
+"why": ""
+}
+},
+"misses_with_d": [],
+"not_valid": [],
+"notes": [
+"With 20 draws, a solver with a true false-alarm rate of 10% still passes one family with probability 0.39.",
+"False alarms say nothing about text of a kind that no negative family imitates.",
+"Intervals are conditional on the corpus. When its texts are shorter than 20 separate draws, the plaintext starts of the controls may overlap.",
+"Start number in this route's log: 4."
+]
+},
+{
+"rule": "2.2",
+"standing": "proposed, the owner has not decided",
+"note": "A detection means that the language score reaches or beats the same output strings drawn independently. It is not evidence of meaning by itself.",
+"status": "not detected",
+"text": [
+"not detected; this solver reads 20 of 20 such ciphers.",
+"Controls read: 20 of 20. True-key decodes accepted: 20 of 20."
+],
+"cell": {
+"name": "random-italian",
+"route": "b",
+"family": "naibbe-random",
+"language": "italian",
+"error": 0.0,
+"languages": [
+"latin",
+"italian"
+],
+"solver": "routes.b.solver",
+"settings": {
+"starts": 8,
+"trials": [
+70000,
+60000,
+50000
+],
+"sign_starts": 10
+},
+"threads": 6,
+"time_limit_s": 600,
+"uses_model": false
+},
+"groups": {
+"control": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 20,
+"interval": [
+0.8316,
+1.0
+]
+},
+"true_key": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 20,
+"interval": [
+0.8316,
+1.0
+]
+},
+"twin": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0,
+"interval": [
+0.0,
+0.1684
+]
+},
+"markov": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0,
+"interval": [
+0.0,
+0.1684
+]
+},
+"copying": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0,
+"interval": [
+0.0,
+0.1684
+]
+},
+"scrambled": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0,
+"interval": [
+0.0,
+0.1684
+]
+},
+"manuscript": {
+"required": 2,
+"valid": 2,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0
+}
+},
+"manuscript": {
+"A": {
+"outcome": "valid",
+"d": false,
+"language": "latin",
+"over": -7.5903629224740525,
+"margin": 0.07043574346512926,
+"why": ""
+},
+"B": {
+"outcome": "valid",
+"d": false,
+"language": "latin",
+"over": -7.482170834966032,
+"margin": 0.44408252325682085,
+"why": ""
+}
+},
+"misses_with_d": [],
+"not_valid": [],
+"notes": [
+"With 20 draws, a solver with a true false-alarm rate of 10% still passes one family with probability 0.39.",
+"False alarms say nothing about text of a kind that no negative family imitates.",
+"Intervals are conditional on the corpus. When its texts are shorter than 20 separate draws, the plaintext starts of the controls may overlap.",
+"Start number in this route's log: 4."
+]
+}
+]
+}

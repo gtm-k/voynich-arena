@@ -1,0 +1,93 @@
+{
+  "code_sha256": "51535bc87709d683ee0eda571a3f706b9b77d8d7e108acc1ab9ab8f7d1dab6bc",
+  "passed": true,
+  "checks": {
+    "1": {
+      "passed": true,
+      "fit_lines": 320,
+      "validation_lines": 16,
+      "validation": {
+        "p1": {
+          "reduction": 0.9852029980719195,
+          "auc": 1.0,
+          "reason": null
+        },
+        "p2": {
+          "reduction": 0.9979264808918165,
+          "auc": 1.0,
+          "reason": null
+        }
+      }
+    },
+    "2": {
+      "passed": true,
+      "fit_lines": 640,
+      "validation_lines": 32,
+      "validation": {
+        "p1": {
+          "reduction": 0.0,
+          "auc": 0.5,
+          "reason": null
+        },
+        "p2": {
+          "reduction": 0.0,
+          "auc": 0.5,
+          "reason": null
+        }
+      }
+    },
+    "3": {
+      "passed": true,
+      "plain": {
+        "p1": {
+          "reduction": 0.28954607004442245,
+          "auc": 0.8544535556466676,
+          "reason": null
+        },
+        "p2": {
+          "reduction": 0.3575354915654859,
+          "auc": 0.8903580702473691,
+          "reason": null
+        }
+      },
+      "renamed": {
+        "p1": {
+          "reduction": 0.28954607004442245,
+          "auc": 0.8544535556466676,
+          "reason": null
+        },
+        "p2": {
+          "reduction": 0.3575354915654859,
+          "auc": 0.8903580702473691,
+          "reason": null
+        }
+      }
+    },
+    "4": {
+      "passed": true,
+      "m": 0.16666666666666666,
+      "xaby": [
+        0.2619047619047619,
+        0.38492063492063494
+      ],
+      "zabw": [
+        0.2619047619047619,
+        0.21825396825396826
+      ],
+      "gaps": 8,
+      "spaces": 2,
+      "validation": {
+        "p1": {
+          "reduction": 0.026790530633177045,
+          "auc": 0.5416666666666666,
+          "reason": null
+        },
+        "p2": {
+          "reduction": -0.07313241441743812,
+          "auc": 0.4583333333333333,
+          "reason": null
+        }
+      }
+    }
+  }
+}

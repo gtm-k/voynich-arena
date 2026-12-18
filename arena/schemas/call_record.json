@@ -1,0 +1,136 @@
+{
+ "title": "One line of results/<phase>/calls.jsonl",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "run_id",
+  "attempt",
+  "role",
+  "model",
+  "brief_sha256",
+  "input_sha256",
+  "start",
+  "end",
+  "outcome",
+  "faults",
+  "transcript",
+  "transcript_sha256",
+  "reply",
+  "audit",
+  "attachments",
+  "reply_sha256"
+ ],
+ "properties": {
+  "run_id": {
+   "type": "string",
+   "minLength": 1
+  },
+  "attempt": {
+   "type": "integer",
+   "minimum": 1,
+   "maximum": 2
+  },
+  "role": {
+   "type": "string",
+   "minLength": 1
+  },
+  "model": {
+   "type": "string",
+   "minLength": 1
+  },
+  "brief_sha256": {
+   "type": "string",
+   "pattern": "^[0-9a-f]{64}$"
+  },
+  "input_sha256": {
+   "type": "object",
+   "description": "file name in the input folder -> SHA-256",
+   "additionalProperties": {
+    "type": "string",
+    "pattern": "^[0-9a-f]{64}$"
+   }
+  },
+  "start": {
+   "type": "string",
+   "minLength": 20
+  },
+  "end": {
+   "type": "string",
+   "minLength": 20
+  },
+  "outcome": {
+   "enum": [
+    "ok",
+    "failed",
+    "audit-failed"
+   ]
+  },
+  "faults": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "transcript": {
+   "type": "string"
+  },
+  "transcript_sha256": {
+   "type": "string",
+   "pattern": "^([0-9a-f]{64})?$"
+  },
+  "reply": {
+   "type": "string",
+   "description": "file that holds the reply"
+  },
+  "audit": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "passed",
+    "mode",
+    "reasons",
+    "harness",
+    "notes"
+   ],
+   "properties": {
+    "passed": {
+     "type": "boolean"
+    },
+    "mode": {
+     "enum": [
+      "allow",
+      "deny"
+     ]
+    },
+    "reasons": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "harness": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "notes": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "attachments": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "reply_sha256": {
+   "type": "string",
+   "pattern": "^([0-9a-f]{64})?$"
+  }
+ }
+}

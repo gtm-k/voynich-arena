@@ -1,0 +1,13 @@
+{
+ "title": "The least that every model reply must hold",
+ "type": "object",
+ "required": [
+  "complete"
+ ],
+ "properties": {
+  "complete": {
+   "const": true
+  }
+ },
+ "additionalProperties": true
+}

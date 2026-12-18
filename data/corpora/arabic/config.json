@@ -1,0 +1,68 @@
+{
+ "name": "arabic",
+ "alphabet": "ابتثجحخدذرزسشصضطظعغفقكلمنهوي",
+ "marks": [],
+ "letters": [
+  [
+   "ة",
+   "ه"
+  ],
+  [
+   "ى",
+   "ي"
+  ],
+  [
+   "ی",
+   "ي"
+  ],
+  [
+   "ک",
+   "ك"
+  ],
+  [
+   "ٱ",
+   "ا"
+  ],
+  [
+   "ء",
+   ""
+  ],
+  [
+   "ـ",
+   ""
+  ]
+ ],
+ "works": {
+  "model": [
+   {
+    "path": "arabic/ibn_sina_qanun",
+    "work": "Ibn Sina, Canon of Medicine",
+    "sha256": "cd54b898cfcbb4084157264029d899c469755ebd865e42c6cd48743a00bf014d"
+   },
+   {
+    "path": "arabic/ibn_battuta_rihla",
+    "work": "Ibn Battuta, Rihla",
+    "sha256": "816f936875a04bbe83579bd6471eed578627216b266d6452764d9c0ed92b08d7"
+   }
+  ],
+  "calibration": [
+   {
+    "path": "arabic/ibn_baytar_jami",
+    "work": "Ibn al-Baytar, Jami",
+    "sha256": "3287a27d9bd0f1849b936cc9a77b8a1bb8bff25ed89814e75149bcaa03868b47"
+   },
+   {
+    "path": "arabic/qazwini_athar",
+    "work": "Qazwini, Athar al-bilad",
+    "sha256": "94508c248013fae9c568dbc544ac72b3e92603556ebc0243ac03f022d20ef434"
+   }
+  ],
+  "controls": [
+   {
+    "path": "arabic/ibn_khaldun_tarikh_JK000420",
+    "work": "Ibn Khaldun, Muqaddima",
+    "sha256": "4ac240c507778a5ea0b1fa508a9486383f5b498d9f4de71f8a5eedfd9e6e25a1"
+   }
+  ]
+ }
+}

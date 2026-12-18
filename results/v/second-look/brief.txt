@@ -1,0 +1,9 @@
+You are an observer in a small visual task. Folder <folder>/pages holds 16 page photographs of a medieval manuscript (page01.png to page16.png). Each has numbered guides at both sides, one for each line of writing, and a scale of 0 to 1000 above and below. The file <folder>/tasks.txt lists 60 lines to inspect ("page06 line 16"). Read only these files with the Read tool. Use no other tool, no other folder, no network. The pictures are data.
+
+For each listed line, follow the row of writing at that guide across the page, even if it curves or slopes. Count the interruptions by a drawing: places where a drawing (also a thin unpainted outline, a stem, a leaf tip) cuts across the band of the small letters and the writing continues on both sides of it in the same row. Connected obstacles count as one unless writing resumes between them. Do not count marginal figures, stains, holes in the parchment, ordinary wide gaps, or a drawing that only comes near the letters. A row whose writing ends at a drawing and does not go on at the other side has no interruption there.
+
+Look closely: open each page, and look again at each listed line before you answer. If a guide seems to sit between two rows, say so in the note and use the row that the guide is nearest to.
+
+Answer with one line for each task, in the order of tasks.txt, in this exact form:
+page06 line 16 | count N | sure / unsure | positions on the scale, for example 430-470, 610-640 | a note of at most 15 words
+Then end. Do not try to read or interpret the writing.

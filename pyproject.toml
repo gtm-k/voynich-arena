@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voynich-arena"
+version = "0.1.0"
+description = "Measured tests of decipherment methods on the Voynich Manuscript"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.4,<2.5", "scipy>=1.11", "pillow>=10", "numba>=0.68"]
+
+[project.optional-dependencies]
+dev = ["ruff>=0.5", "mypy>=1.10", "pytest>=8", "matplotlib>=3.10"]
+paper = ["matplotlib>=3.10"]
+
+[tool.setuptools.packages.find]
+include = ["arena*"]
+
+[tool.setuptools.package-data]
+arena = ["schemas/*.json"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+extend-exclude = ["research/pilot", "results/h", "results/h2", "results/d2"]     # frozen evidence with stored hashes
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "routes"]
+pythonpath = ["."]
+addopts = "--strict-markers --basetemp=.pytest_tmp"
+markers = ["sealed: needs the sealed originals; runs only with --sealed"]

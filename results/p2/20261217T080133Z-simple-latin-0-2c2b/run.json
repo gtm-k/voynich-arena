@@ -1,0 +1,29 @@
+{
+"mode": "final",
+"run": "20261217T080133Z-simple-latin-0-2c2b",
+"cell": {
+"name": "simple-latin-0",
+"route": "p2",
+"family": "simple",
+"language": "latin",
+"error": 0.0,
+"languages": [
+"latin",
+"italian"
+],
+"solver": "routes.base.simple",
+"settings": {
+"restarts": 20
+},
+"threads": 8,
+"time_limit_s": 600,
+"uses_model": false
+},
+"commit": "14fc760f4b339e1352c631b5febda91640e9370b",
+"salt": "2c2bd862793a91341fa31779bb5e8ced",
+"cell_sha256": "d65a5045f0a0265cdf25ea250fb5ab6df1f59708c1dea6ecbbbc5c9590353f09",
+"pair": [],
+"cell_path": "examples/cell-simple-latin.json",
+"sources": "arena.runner",
+"started": "20261217T080133Z"
+}

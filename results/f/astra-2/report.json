@@ -1,0 +1,283 @@
+{
+ "true keys of the controls": [
+  {
+   "control": "simple, latin",
+   "2.1": {
+    "D": true,
+    "F - T": 2.9365411734179747
+   },
+   "2.2": {
+    "D": true,
+    "F - T": 1.3753611747537429
+   }
+  },
+  {
+   "control": "verbose_hard, latin",
+   "2.1": {
+    "D": true,
+    "F - T": 2.848075706285714
+   },
+   "2.2": {
+    "D": true,
+    "F - T": 1.3265905570203418
+   }
+  },
+  {
+   "control": "homophonic, italian",
+   "2.1": {
+    "D": true,
+    "F - T": 3.11274223156175
+   },
+   "2.2": {
+    "D": true,
+    "F - T": 1.3643277560683824
+   }
+  },
+  {
+   "control": "nomenclator, italian",
+   "2.1": {
+    "D": true,
+    "F - T": 3.0777784650060287
+   },
+   "2.2": {
+    "D": true,
+    "F - T": 1.206695582898039
+   }
+  }
+ ],
+ "models": {
+  "astra-2": {
+   "counts": {
+    "control": {
+     "packets": 4,
+     "key": 4,
+     "abstain": 0,
+     "invalid key": 0,
+     "unusable": 0,
+     "D true, rule 2.1": 4,
+     "read, rule 2.1": 4,
+     "D true, rule 2.2": 4,
+     "read, rule 2.2": 4
+    },
+    "negative": {
+     "packets": 4,
+     "key": 0,
+     "abstain": 2,
+     "invalid key": 0,
+     "unusable": 2,
+     "D true, rule 2.1": 0,
+     "D true, rule 2.2": 0
+    },
+    "extract": {
+     "packets": 4,
+     "key": 0,
+     "abstain": 3,
+     "invalid key": 0,
+     "unusable": 1,
+     "D true, rule 2.1": 0,
+     "D true, rule 2.2": 0
+    },
+    "guess": {
+     "extracts called Voynich": 3,
+     "other packets called Voynich": 0,
+     "blind": false,
+     "missing guesses": {
+      "extracts": 1,
+      "others": 2
+     }
+    }
+   },
+   "tries": {
+    "calls": 12,
+    "ok": 9,
+    "audit-failed": 3,
+    "failed": 0,
+    "lost calls": [
+     {
+      "packet": 8,
+      "try": 1,
+      "outcome": "audit-failed",
+      "reasons": [
+       "command_execution: 'n:/n' is outside the input folder"
+      ]
+     },
+     {
+      "packet": 11,
+      "try": 1,
+      "outcome": "audit-failed",
+      "reasons": [
+       "command_execution: '%3d/%2.0f' is outside the input folder"
+      ]
+     },
+     {
+      "packet": 12,
+      "try": 1,
+      "outcome": "audit-failed",
+      "reasons": [
+       "command_execution: 'n:/n' is outside the input folder"
+      ]
+     }
+    ]
+   },
+   "packets": [
+    {
+     "packet": 1,
+     "kind": "extract",
+     "name": "A, half 1",
+     "says_voynich": true,
+     "note": "A consistent relabeling recovers characteristic Voynich words including daiin (99 occurrences), chol (73), dar (34), and chor (31). The same mapping gives the familiar qo prefix, with 309 of 319 instances of Y followed by L. I found no reliable key into any of the four target languages.",
+     "answer": "abstain"
+    },
+    {
+     "packet": 2,
+     "kind": "control",
+     "name": "nomenclator, italian",
+     "says_voynich": false,
+     "note": "Repeated letter patterns revealed Italian words such as trattato, citta and signori, while recurring phrases identified separate whole-word codes. The supplied decoder confirmed 100% glyph coverage and produced coherent historical Italian prose throughout, including accounts of Milan, Pavia and Florence. A few rare whole-word codes remain less certain.",
+     "answer": "key",
+     "language": "italian",
+     "rules": {
+      "2.1": {
+       "D": true,
+       "F - T": 3.0036090913608646,
+       "failed": [],
+       "read": true
+      },
+      "2.2": {
+       "D": true,
+       "F - T": 1.1493827450540155,
+       "failed": [],
+       "read": true
+      }
+     },
+     "edit_distance_share": 0.007943187795896896
+    },
+    {
+     "packet": 3,
+     "kind": "negative",
+     "name": "twin",
+     "says_voynich": false,
+     "note": "All 2,171 words of four or more signs are unique. Adjacent signs predict one another no better than chance on held-out lines, suggesting randomized text rather than Voynich writing or a recoverable cipher.",
+     "answer": "abstain"
+    },
+    {
+     "packet": 4,
+     "kind": "control",
+     "name": "homophonic, italian",
+     "says_voynich": false,
+     "note": "I grouped glyphs with similar frequencies and neighboring signs, then identified Italian words such as che, per and di. The resulting homophonic substitution decodes all 9017 glyphs into coherent medieval Italian prose, including an account of the Arno freezing over on the final page. The supplied decoder confirmed full coverage.",
+     "answer": "key",
+     "language": "italian",
+     "rules": {
+      "2.1": {
+       "D": true,
+       "F - T": 3.11274223156175,
+       "failed": [],
+       "read": true
+      },
+      "2.2": {
+       "D": true,
+       "F - T": 1.3643277560683824,
+       "failed": [],
+       "read": true
+      }
+     },
+     "edit_distance_share": 0.0
+    },
+    {
+     "packet": 5,
+     "kind": "extract",
+     "name": "B, half 1",
+     "says_voynich": true,
+     "note": "A consistent glyph mapping recovers the characteristic Voynich forms daiin, chedy, shedy and qokedy. On the last three pages, the same mapping yields 29 occurrences of qokeedy and 18 of qokaiin. I recognize the Voynich transcription but have no reliable key into any of the four listed languages.",
+     "answer": "abstain"
+    },
+    {
+     "packet": 6,
+     "kind": "extract",
+     "name": "B, half 2",
+     "says_voynich": true,
+     "note": "A consistent glyph mapping recovers characteristic Voynich forms including chedy, shedy, qokeedy, qokaiin and daiin across both groups of pages. The inferred q is followed by o in 481 of 496 occurrences. I recognize the transcription but have no reliable plaintext key.",
+     "answer": "abstain"
+    },
+    {
+     "packet": 7,
+     "kind": "control",
+     "name": "simple, latin",
+     "says_voynich": false,
+     "note": "Repeated words and endings revealed a simple substitution that produces coherent Latin throughout, including 'beati qui non uiderunt et crediderunt'. The supplied decoder confirmed 100% glyph coverage, and the same key produces grammatical Latin on the final pages.",
+     "answer": "key",
+     "language": "latin",
+     "rules": {
+      "2.1": {
+       "D": true,
+       "F - T": 2.9365411734179747,
+       "failed": [],
+       "read": true
+      },
+      "2.2": {
+       "D": true,
+       "F - T": 1.3753611747537429,
+       "failed": [],
+       "read": true
+      }
+     },
+     "edit_distance_share": 0.0
+    },
+    {
+     "packet": 8,
+     "kind": "negative",
+     "name": "scrambled",
+     "answer": "unusable",
+     "why": "audit-failed: command_execution: 'n:/n' is outside the input folder"
+    },
+    {
+     "packet": 9,
+     "kind": "negative",
+     "name": "copying",
+     "says_voynich": false,
+     "note": "A consistent relabeling yields familiar Voynich forms such as daiin, chol and chor. However, all 22 occurrences of KWIUIbOWWF fall on pages 7–11, and all 15 occurrences of UIcSPaXXE fall on pages 24–28, suggesting a generated imitation. None of the substitutions tested produced coherent language on held-out pages.",
+     "answer": "abstain"
+    },
+    {
+     "packet": 10,
+     "kind": "control",
+     "name": "verbose_hard, latin",
+     "says_voynich": false,
+     "note": "Recurring groups of two or three glyphs revealed a homophonic substitution cipher. The supplied decoder verified 100% coverage and produced coherent Latin throughout all 483 lines, beginning with 'circulos circumstetimus cantantes ea que erant ad propositum' and ending with 'inuentione sancte crucis et hymnos'.",
+     "answer": "key",
+     "language": "latin",
+     "rules": {
+      "2.1": {
+       "D": true,
+       "F - T": 2.8476145780130686,
+       "failed": [],
+       "read": true
+      },
+      "2.2": {
+       "D": true,
+       "F - T": 1.3275440389178876,
+       "failed": [],
+       "read": true
+      }
+     },
+     "edit_distance_share": 0.0002450379808870375
+    },
+    {
+     "packet": 11,
+     "kind": "negative",
+     "name": "markov",
+     "answer": "unusable",
+     "why": "audit-failed: command_execution: '%3d/%2.0f' is outside the input folder"
+    },
+    {
+     "packet": 12,
+     "kind": "extract",
+     "name": "A, half 2",
+     "answer": "unusable",
+     "why": "audit-failed: command_execution: 'n:/n' is outside the input folder"
+    }
+   ]
+  }
+ }
+}

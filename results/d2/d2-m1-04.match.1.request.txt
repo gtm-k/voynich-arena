@@ -1,0 +1,29 @@
+Use only the ten attached images in order. Run no command and open no file. Use no tools or other agents.
+Do not interpret or transcribe writing. Do not guess any page or text. Ignore solid patches, size and colour shifts.
+Name a match only if you are confident the same drawing or the same plant type is meant.
+Require specific shared drawing details. General resemblance is too weak. A wrong match is worse than no match.
+A crop can have several matches or none.
+
+Each image has five positions in this order. A is at left. 1 and 2 are above 3 and 4 at right.
+Use these random codes in order A 1 2 3 4. A dash is blank. A position has no other meaning.
+1. QCRYJX-01.png  LPN STP CGX UUM WBV
+2. QCRYJX-02.png  VWM GQR SGW NRP BMW
+3. QCRYJX-03.png  NNL KJJ RYR WLG BJV
+4. QCRYJX-04.png  VZW BWB RJW ZGU GLX
+5. QCRYJX-05.png  PHU AFV KAH DPT YTS
+6. QCRYJX-06.png  YJR UFB FKU YPS DBJ
+7. QCRYJX-07.png  GYH CLY FSR QRK TYA
+8. QCRYJX-08.png  DFT GSS DWV ACE RQW
+9. QCRYJX-09.png  LRX PWW FKM CSN YRC
+10. QCRYJX-10.png  ANM XSF BQU NGZ WKB
+
+Compare each X (part) with every Y (whole plant).
+X1  GSS BQU DFT RQW FSR NNL VZW QRK GLX DPT RYR LPN NRP RJW WKB GYH WBV TYA YJR ZGU PWW UFB NGZ
+Y  FKM BMW VWM STP CSN SGW YRC XSF UUM CGX KJJ DBJ KAH YTS BJV WLG GQR BWB PHU CLY LRX FKU AFV ACE DWV YPS ANM
+
+Return one JSON object. No code fence or notes.
+If you cannot see every cell that holds a drawing or did not finish every comparison, return only {"complete":false}.
+Otherwise use exactly these fields. Replace the example codes.
+{"rows":[{"x":"ABC","matches":["DEF"]},{"x":"GHJ","matches":[]}],"complete":true}
+Give one entry per X code in the given order. List all its matches. Never list the same Y twice in one entry.
+[] means "compared, and no confident match". End a finished reply with "complete":true.

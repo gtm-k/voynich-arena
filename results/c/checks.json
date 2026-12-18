@@ -1,0 +1,126 @@
+{
+ "what": "Two checks of results/c/findings.md, worked out from the stored runs and the raw works. Made by routes/c/checks.py.",
+ "hebrew_56": {
+  "cell": "nomenclator-hebrew-56",
+  "run": "20261217T093610Z-nomenclator-hebrew-56-9dde",
+  "controls": 20,
+  "units_removed_from_each_control_key": [
+   428,
+   428
+  ],
+  "by_rule": {
+   "2.1": {
+    "stored_keys": {
+     "D": 12,
+     "read": 12
+    },
+    "without_slip_units": {
+     "D": 5,
+     "read": 5
+    }
+   },
+   "2.2": {
+    "stored_keys": {
+     "D": 0,
+     "read": 0
+    },
+    "without_slip_units": {
+     "D": 0,
+     "read": 0
+    }
+   }
+  },
+  "repeatable_in_a_clean_clone": true
+ },
+ "t_without": {
+  "hebrew": {
+   "language": "hebrew",
+   "frozen_T": {
+    "1000": -4.772782,
+    "2000": -4.699299,
+    "4000": -4.673937,
+    "8000": -4.679808
+   },
+   "T_with_nothing_removed_equals_frozen": true,
+   "T_without_blocks": {
+    "1000": -4.760483,
+    "2000": -4.72581,
+    "4000": -4.682954,
+    "8000": -4.688582
+   },
+   "difference": {
+    "1000": 0.012,
+    "2000": -0.027,
+    "4000": -0.009,
+    "8000": -0.009
+   },
+   "calibration_works": [
+    {
+     "work": "Eliezer of Metz, Sefer Yereim",
+     "letters": 710648,
+     "blocks_removed": 58,
+     "letters_left": 594648
+    },
+    {
+     "work": "Guide for the Perplexed, Ibn Tibbon",
+     "letters": 570628,
+     "blocks_removed": 20,
+     "letters_left": 530628
+    }
+   ],
+   "raw_files_sha256": {
+    "hebrew/ohr_zarua": "71565b2b7baec06df73e0359985cbe61840654fdc8edc6480c4c337f4f3757c2",
+    "hebrew/akeidat_yitzchak": "9722e2d982bbb8c28932bfbab149c1d1c998453754e32848f9732e020ef72370",
+    "hebrew/sefer_yereim": "d62a62b73ef2966f1e7c161bcf377e27f846ab57c017f4b6698cb2810ff76dd9",
+    "hebrew/moreh_nevuchim_ibn_tibbon": "7511fcd9c604b412426515d3b2505e0ffa7d7523bf5b6831622659230f3a8739"
+   },
+   "config_sha256": "8ef3890ac48ce1814b85839bb5133955d0b39550d6c27038d46e95ebec294e72",
+   "repeatable_in_a_clean_clone": false
+  },
+  "arabic": {
+   "language": "arabic",
+   "frozen_T": {
+    "1000": -5.263368,
+    "2000": -5.235521,
+    "4000": -5.182653,
+    "8000": -5.17106
+   },
+   "T_with_nothing_removed_equals_frozen": true,
+   "T_without_blocks": {
+    "1000": -5.262858,
+    "2000": -5.214741,
+    "4000": -5.193862,
+    "8000": -5.172902
+   },
+   "difference": {
+    "1000": 0.001,
+    "2000": 0.021,
+    "4000": -0.011,
+    "8000": -0.002
+   },
+   "calibration_works": [
+    {
+     "work": "Ibn al-Baytar, Jami",
+     "letters": 1583675,
+     "blocks_removed": 108,
+     "letters_left": 1367675
+    },
+    {
+     "work": "Qazwini, Athar al-bilad",
+     "letters": 622951,
+     "blocks_removed": 1,
+     "letters_left": 620951
+    }
+   ],
+   "raw_files_sha256": {
+    "arabic/ibn_sina_qanun": "cd54b898cfcbb4084157264029d899c469755ebd865e42c6cd48743a00bf014d",
+    "arabic/ibn_battuta_rihla": "816f936875a04bbe83579bd6471eed578627216b266d6452764d9c0ed92b08d7",
+    "arabic/ibn_baytar_jami": "3287a27d9bd0f1849b936cc9a77b8a1bb8bff25ed89814e75149bcaa03868b47",
+    "arabic/qazwini_athar": "94508c248013fae9c568dbc544ac72b3e92603556ebc0243ac03f022d20ef434"
+   },
+   "config_sha256": "1925dc30314a5519ff18ff42ae5ac65df4a7aaae1c251f99a5fda64c0cfb08d7",
+   "repeatable_in_a_clean_clone": false
+  }
+ },
+ "t_without_note": "The raw works are not in git and the Arabic ones are CC BY-NC-SA, so a clean clone keeps these rows from the json and cannot repeat them."
+}

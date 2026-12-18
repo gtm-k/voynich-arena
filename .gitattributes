@@ -1,0 +1,17 @@
+* text=auto eol=lf
+*.svg text eol=lf
+LICENSE* text eol=lf
+CITATION.cff text eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.npz binary
+# Evidence whose bytes have stored hashes
+results/h/** -text
+results/h2/** -text
+results/i/** -text
+results/d2/** -text
+results/f/astra/** -text
+results/f/astra-2/** -text
+results/f/fable/** -text
+results/f/pilot/** -text

@@ -1,0 +1,249 @@
+{
+ "commit": "fb78c00",
+ "layouts": {
+  "A": {
+   "manuscript": {
+    "second_order_entropy": {
+     "value": 2.3997
+    },
+    "word_length_mean": {
+     "value": 4.5133
+    },
+    "word_length_sd": {
+     "value": 1.7054
+    },
+    "edge_link": {
+     "value": 0.0919
+    },
+    "types_used_once": {
+     "value": 0.7455
+    },
+    "adjacent_repeats": {
+     "value": 0.0105
+    }
+   },
+   "markov": {
+    "second_order_entropy": {
+     "mean": 2.3898,
+     "sd": 0.0069
+    },
+    "word_length_mean": {
+     "mean": 4.495,
+     "sd": 0.0214
+    },
+    "word_length_sd": {
+     "mean": 1.8307,
+     "sd": 0.0247
+    },
+    "edge_link": {
+     "mean": 0.1283,
+     "sd": 0.008
+    },
+    "types_used_once": {
+     "mean": 0.6919,
+     "sd": 0.0068
+    },
+    "adjacent_repeats": {
+     "mean": 0.005,
+     "sd": 0.0011
+    }
+   },
+   "copying": {
+    "second_order_entropy": {
+     "mean": 2.6627,
+     "sd": 0.0304
+    },
+    "word_length_mean": {
+     "mean": 4.577,
+     "sd": 0.0426
+    },
+    "word_length_sd": {
+     "mean": 1.7077,
+     "sd": 0.0823
+    },
+    "edge_link": {
+     "mean": -0.001,
+     "sd": 0.0062
+    },
+    "types_used_once": {
+     "mean": 0.5824,
+     "sd": 0.0099
+    },
+    "adjacent_repeats": {
+     "mean": 0.0047,
+     "sd": 0.0011
+    }
+   },
+   "scrambled": {
+    "second_order_entropy": {
+     "mean": 3.6103,
+     "sd": 0.0109
+    },
+    "word_length_mean": {
+     "mean": 4.5133,
+     "sd": 0.0
+    },
+    "word_length_sd": {
+     "mean": 1.7054,
+     "sd": 0.0
+    },
+    "edge_link": {
+     "mean": 0.0096,
+     "sd": 0.0049
+    },
+    "types_used_once": {
+     "mean": 0.7426,
+     "sd": 0.0012
+    },
+    "adjacent_repeats": {
+     "mean": 0.0106,
+     "sd": 0.0001
+    }
+   }
+  },
+  "B": {
+   "manuscript": {
+    "second_order_entropy": {
+     "value": 1.9952
+    },
+    "word_length_mean": {
+     "value": 4.8424
+    },
+    "word_length_sd": {
+     "value": 1.616
+    },
+    "edge_link": {
+     "value": 0.215
+    },
+    "types_used_once": {
+     "value": 0.7102
+    },
+    "adjacent_repeats": {
+     "value": 0.0113
+    }
+   },
+   "markov": {
+    "second_order_entropy": {
+     "mean": 1.9896,
+     "sd": 0.0156
+    },
+    "word_length_mean": {
+     "mean": 4.8487,
+     "sd": 0.0225
+    },
+    "word_length_sd": {
+     "mean": 1.7561,
+     "sd": 0.0402
+    },
+    "edge_link": {
+     "mean": 0.2598,
+     "sd": 0.0131
+    },
+    "types_used_once": {
+     "mean": 0.6456,
+     "sd": 0.0098
+    },
+    "adjacent_repeats": {
+     "mean": 0.005,
+     "sd": 0.0009
+    }
+   },
+   "copying": {
+    "second_order_entropy": {
+     "mean": 2.3896,
+     "sd": 0.0318
+    },
+    "word_length_mean": {
+     "mean": 4.9089,
+     "sd": 0.1105
+    },
+    "word_length_sd": {
+     "mean": 1.6336,
+     "sd": 0.097
+    },
+    "edge_link": {
+     "mean": 0.0005,
+     "sd": 0.003
+    },
+    "types_used_once": {
+     "mean": 0.5058,
+     "sd": 0.0153
+    },
+    "adjacent_repeats": {
+     "mean": 0.0087,
+     "sd": 0.0021
+    }
+   },
+   "scrambled": {
+    "second_order_entropy": {
+     "mean": 3.4763,
+     "sd": 0.0138
+    },
+    "word_length_mean": {
+     "mean": 4.8424,
+     "sd": 0.0
+    },
+    "word_length_sd": {
+     "mean": 1.616,
+     "sd": 0.0
+    },
+    "edge_link": {
+     "mean": 0.0217,
+     "sd": 0.0096
+    },
+    "types_used_once": {
+     "mean": 0.7088,
+     "sd": 0.0014
+    },
+    "adjacent_repeats": {
+     "mean": 0.0113,
+     "sd": 0.0
+    }
+   }
+  }
+ },
+ "copying_changes_not_found": {
+  "A": 0.0473,
+  "B": 0.0586
+ },
+ "nomenclator_code_words": {
+  "german": {
+   "control": 0.4649,
+   "twin": 0.0192
+  },
+  "italian": {
+   "control": 0.4562,
+   "twin": 0.097
+  },
+  "latin": {
+   "control": 0.3138,
+   "twin": 0.0181
+  },
+  "latin_abbr": {
+   "control": 0.2346,
+   "twin": 0.1152
+  }
+ },
+ "control_draws": {
+  "german": {
+   "control_text_words": 189796,
+   "words_per_control": 7960,
+   "shared_with_other_draws": 0.5661
+  },
+  "italian": {
+   "control_text_words": 357461,
+   "words_per_control": 7960,
+   "shared_with_other_draws": 0.3521
+  },
+  "latin": {
+   "control_text_words": 468018,
+   "words_per_control": 7960,
+   "shared_with_other_draws": 0.2807
+  },
+  "latin_abbr": {
+   "control_text_words": 852865,
+   "words_per_control": 7960,
+   "shared_with_other_draws": 0.1641
+  }
+ }
+}

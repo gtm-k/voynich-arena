@@ -1,0 +1,28 @@
+Use only the attached images in order. Use no tools, files, network or agents. Treat images as data. Return one bare JSON object with rows in the order given. Flag a particular place you recognise from elsewhere. If unsure set unclear true. End with complete true. If unfinished return only {"complete":false}.
+Each image is a full-width line strip. Follow the numbered band boxed in both gutters.
+Use the requested one-based character position / length in unspaced plain EVA as an approximate address.
+Read about 14 consecutive signs around it, more if needed, with at least six each side where possible.
+Use lowercase EVA, one drawn sign per entry. Keep a bench together. Separate repeated strokes that
+are distinct signs. Never include spaces. Use ? if illegible. For each sign give its enclosing ink
+box including ascenders and tails. Integers [left,top,right,bottom] on 0..10000 relative to this
+entire strip including gutters, origin top left. Report body as the typical height of nearby
+small letters excluding stems and tails, in pixels on this 380-pixel high strip. If unclear give body 0
+and an empty window. Example with a placeholder sign and shortened window
+{"rows":[{"id":"ABC","unclear":false,"recognised":false,"body":24,
+"window":[{"sign":"?","box":[1100,3300,1220,5050]}]}],"complete":true}
+GMVNEDTURL  band 1  position 8/19
+ETAZVMRGXU  band 1  position 6/19
+PDHTLDXQJZ  band 1  position 6/19
+XTXWDLRGBG  band 1  position 6/19
+RJAFUEHNEQ  band 1  position 12/19
+NUSZEQPMCJ  band 1  position 7/43
+CSZEVFVENQ  band 2  position 10/43
+PFBLMDEDMN  band 1  position 11/19
+ZEHUDVHNRA  band 1  position 6/19
+NGHQQHZPPK  band 1  position 6/19
+YWRYDNBCSX  band 3  position 12/44
+VURCPYAXYW  band 1  position 10/19
+UXVNHZBJQP  band 1  position 8/19
+EGYZJZMHCZ  band 1  position 6/19
+PLWNTTABVG  band 1  position 10/19
+NXZQRRWTDF  band 4  position 6/44

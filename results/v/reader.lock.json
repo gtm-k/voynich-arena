@@ -1,0 +1,5697 @@
+{
+ "evidence": {
+  "reviewed": "e08229e99fdf814f8f9f033b5af0917a04fc7b71",
+  "inputs": {
+   "contract.md": "ddf1f6e9fe0833c2ab13646f1a07a193a2e758c88354921b356bde5094cf0b31",
+   "changes.md": "22d8a4820aa115d1b902abf75c6d1ad71eecade0f40051e6e324668d58c10676",
+   "bands.json": "64b76f61233ee28d2e1e86264a17d496fdfef788d8861918984c36011a84fb42",
+   "pilot.json": "c2d99d0bbcc2a4281445d1163ed4a9c0b9f74638307e9620c4612a2bee273223",
+   "pilot-2.json": "d341c5d310d5da789d1553db3ed703d408732b234731a9642544e1324f0535d3",
+   "reader-pilot-2.json": "a4580c416025004fa08c4e4769182af07762e647b89ebcda115891eb6bcb0cbd",
+   "reader-pilot.json": "cfd1c61e4e4189940419caa40fdb9428e8d17d8f38b4d7debf07829177059354",
+   "reader.json": "8c112a6cca3d46b6e2a6e8744f7ab5b9d97154bbb38f2a1a11d42e90694de19f",
+   "design.json": "0c8500cc0a532bb690a9dc13784e2708dc015def8736d815bb21bde71f6b2752",
+   "locations-2.json": "ecc721a45eba331066a6e795b2f4d147ac43c17ee0e6f078a7afb1a5b4b56e73",
+   "locations-3.json": "54cd40e5c535b10a6d655f55f031be94741354daa4576d8cda3a9d8ffbca3a6e",
+   "f90.md": "706e41bdd3937a5c8197bc15ae1c8d005b12504e04b2a73297dc04e49828353d"
+  },
+  "review_files": {
+   "CQNXYYMCBD.read.1.execution.json": "76ce4121ec444f4718c01ee4a42b3a581e2422b1757f81c37389e71f9a290327",
+   "CWVURJWDSD.read.1.execution.json": "76ce4121ec444f4718c01ee4a42b3a581e2422b1757f81c37389e71f9a290327",
+   "DVAWNKTQRN.read.1.execution.json": "76ce4121ec444f4718c01ee4a42b3a581e2422b1757f81c37389e71f9a290327",
+   "DWUXAKTNTH.read.1.execution.json": "76ce4121ec444f4718c01ee4a42b3a581e2422b1757f81c37389e71f9a290327",
+   "DYBWEQESUM.read.1.execution.json": "76ce4121ec444f4718c01ee4a42b3a581e2422b1757f81c37389e71f9a290327",
+   "EKUAUHKAKP.read.1.execution.json": "76ce4121ec444f4718c01ee4a42b3a581e2422b1757f81c37389e71f9a290327",
+   "ENWEGMGDKR.read.1.execution.json": "76ce4121ec444f4718c01ee4a42b3a581e2422b1757f81c37389e71f9a290327",
+   "EVBUZPNLEW.read.1.execution.json": "76ce4121ec444f4718c01ee4a42b3a581e2422b1757f81c37389e71f9a290327",
+   "GCKUQDGXKB.read.1.execution.json": "76ce4121ec444f4718c01ee4a42b3a581e2422b1757f81c37389e71f9a290327",
+   "JFFDUPDFUE.read.1.execution.json": "76ce4121ec444f4718c01ee4a42b3a581e2422b1757f81c37389e71f9a290327",
+   "KABYFLJHXF.read.1.execution.json": "76ce4121ec444f4718c01ee4a42b3a581e2422b1757f81c37389e71f9a290327",
+   "KJVAXWLBJL.read.1.execution.json": "76ce4121ec444f4718c01ee4a42b3a581e2422b1757f81c37389e71f9a290327",
+   "LJXBSPVSKH.read.1.execution.json": "76ce4121ec444f4718c01ee4a42b3a581e2422b1757f81c37389e71f9a290327",
+   "NJPPCGBTJB.read.1.execution.json": "76ce4121ec444f4718c01ee4a42b3a581e2422b1757f81c37389e71f9a290327",
+   "NPTXARWZGR.read.1.execution.json": "76ce4121ec444f4718c01ee4a42b3a581e2422b1757f81c37389e71f9a290327",
+   "PMSUGVYGTF.read.1.execution.json": "76ce4121ec444f4718c01ee4a42b3a581e2422b1757f81c37389e71f9a290327",
+   "PNJXMLCNPZ.read.1.execution.json": "76ce4121ec444f4718c01ee4a42b3a581e2422b1757f81c37389e71f9a290327",
+   "UHECQWBGGS.read.1.execution.json": "76ce4121ec444f4718c01ee4a42b3a581e2422b1757f81c37389e71f9a290327",
+   "VNUQZCCGPT.read.1.execution.json": "76ce4121ec444f4718c01ee4a42b3a581e2422b1757f81c37389e71f9a290327",
+   "WVPHFKHKMH.read.1.execution.json": "76ce4121ec444f4718c01ee4a42b3a581e2422b1757f81c37389e71f9a290327",
+   "YFDCYMGLZQ.read.1.execution.json": "76ce4121ec444f4718c01ee4a42b3a581e2422b1757f81c37389e71f9a290327",
+   "YPDLWNBLHV.read.1.execution.json": "76ce4121ec444f4718c01ee4a42b3a581e2422b1757f81c37389e71f9a290327",
+   "ZXQYBWSNHR.read.1.execution.json": "76ce4121ec444f4718c01ee4a42b3a581e2422b1757f81c37389e71f9a290327",
+   "ZYZFKDCCAE.read.1.execution.json": "76ce4121ec444f4718c01ee4a42b3a581e2422b1757f81c37389e71f9a290327"
+  },
+  "records": "93ba79222bd1c42acfabc6645ef995b375edc387942bd06796731a78207948b5",
+  "modules": {
+   "arena/__init__.py": "b700c5dcd7daf61fcc293b44074dea6e4e322da3f41be49951ceb99664d520ef",
+   "arena/__main__.py": "97695fac0aff435232df377bfdfef6b55e9d14204459a7f7f4147175a67aa824",
+   "arena/audit.py": "a161d3cc6e5c4ad4e9bb62e93fa1d46de393671f5cd3e426351b1ab51e6ecf97",
+   "arena/controls/__init__.py": "87bb861922863ad8bea5d3aed49ae0e96c75b6182758943256312d294742389e",
+   "arena/controls/ciphers.py": "1afd216af75664afc760b21b629d21221a75e9a3048e5097a1f23a2ec1a7ce8e",
+   "arena/controls/compare.py": "926962c522f7e7cda7f849a81596a46c1afa589d740b46b0b5b37751f0550199",
+   "arena/controls/draw.py": "9f36ac5b4dff6370dce8dd46404a783b0e601d56429835d181a256d44a4b78da",
+   "arena/controls/make.py": "ed73bb07de75822e3b3820b1f2e635f4bd739c610dc643843bedb4fabeaaab82",
+   "arena/controls/negatives.py": "f50f9a144bb6929904aae3bba00fad03891bd63895faf6c9b43d3733fdc39530",
+   "arena/core/__init__.py": "169defcc7d1b5bab1739fc90ea59a2a05373d0ec05d16eb192f984fe7c97aa72",
+   "arena/core/files.py": "d351fa0660bb0e51626f394a1de98e3e68c473b99d0953b2cc46ed5a04a3a251",
+   "arena/core/images.py": "3947524b8f781f7a8529fe6df306f0d3d2614853b3419c4e5ecf2895c72d51c6",
+   "arena/core/ivtff.py": "938e41c784e4a6e9adcd095cd9d286aadaa4821fdc7b4e5039fb1462c0ff8a92",
+   "arena/core/manifest.py": "4d3fa944af9a46b7d234cc4943118212420e0d7b32fe39ef30f24ddeae2cdbf4",
+   "arena/core/openview.py": "60db3f7207a7f00bc70217a0670f3b38d2268cfb9c79c378448d76f48e1cdde3",
+   "arena/core/seal.py": "a574ee3383fafbb2cf54b84bb4506d53b3af16bfad8c7f29956e53f129b8ef40",
+   "arena/core/sheets.py": "be2f99d4014da0552e501be686ce642d3e3ca6573b1ca1743d9d415c72cf172a",
+   "arena/core/units.py": "8ae9107b2fccfa749bb84ff0d4f44d123a1c71384794ff7baeeee9523fc05821",
+   "arena/judge/__init__.py": "2a59b7f8b50d2d8c4aca6a50842c0fc7963cd100a25e4694738bad4a175a5ceb",
+   "arena/judge/attempt.py": "17871e0ff48c7f0c2da78ca759083e309b6e88ec8d9885d954b1a1096b026bb9",
+   "arena/judge/cell.py": "f0ee171a3dfe3832c201a83e85c37cec0e215f6e08e2e69af170c67faa21053c",
+   "arena/judge/decode.py": "43ab6f05c059f916d44934dcea31daa8824795f92f76bbfa40d8c3724dce1378",
+   "arena/judge/disguise.py": "b5748bf0715150bf0a8eeede0fe9f14057b8bb69770f0d28f43e2ad93363bb31",
+   "arena/judge/keys.py": "d2f1b9b984e2d626305461fb8b4f2927099052005f842b53010929c07767fee8",
+   "arena/judge/records.py": "5f10cf26250cb0a61e5277fed43eb1905994635797ab179711dd9b0a0ed058b0",
+   "arena/judge/rule.py": "3f902fbcd0bab042812f20808e82e11497278cb27f0d7a7e4017ca5f24541388",
+   "arena/judge/status.py": "781636b537293f00f1f2d51976816e8cfa039e7f13cd6129002576fd376eab6a",
+   "arena/lang/__init__.py": "ead2bedb23aeca846eb45fb622b17f71b162e9c52c4ce41ea3e0a73f60616b8f",
+   "arena/lang/build.py": "6f586c3d6214096927e98baf273c31aa5f7aaa1658a66c503ae00fb4dbabd462",
+   "arena/lang/check.py": "90a8d2bc1da3b2416cd96ded780ec787d1b83a79a317e03ba538a66e48f464ca",
+   "arena/lang/fold.py": "a376fb682cb7594c333ee31dc5d8be0ca5ccba598b11f999c2b284cd5a74c9c6",
+   "arena/lang/model.py": "9ef935d881cd825a3baf5111f778af6db30e2061caf194a160b710dd85a3b094",
+   "arena/lang/overlap.py": "d42b3c9b53f3a9ad3fbf60054192c09c2bb7f886ea01aaef7a554165fb7711fe",
+   "arena/models.py": "d09bb9d0a12085f53146224fc0bce19daee98af832172f43f84ea1b50c8e373b",
+   "arena/runner.py": "5849662ea66a8cc8e72af3686cdb2f173754010a10d3455709800badd1132482",
+   "arena/types.py": "b7b72a45f5fa7fb02f03b72d70fe73cca29bae9f41c47d005cd14b38aa9542ef",
+   "routes/v/__init__.py": "5e00a7969b220b25d297ec7fea34a60555d329e32d2c067066c7f7aebb1a1f14",
+   "routes/v/__main__.py": "75ffb0ec1bd4c1b18207aa1a8105fcf186b124f5ac251efba6b327b638938c72",
+   "routes/v/address.py": "fd8dd2180a4abdfe0a3059cfb187bc9ddadf3cd41d6e041dd73f3201a5547349",
+   "routes/v/bands.py": "fd0118afb11842303642de56af0eb6c188403669bde90d3cd9c1b5311e9f95c2",
+   "routes/v/build.py": "d4d54b0911ad9218152240d659fc2e8d4486bd2d4d8d92047bdb884a188efbe7",
+   "routes/v/calibration.py": "d219d52ac5a07f643930938bd464859d419415dff2585edfc1f2ced0907175fb",
+   "routes/v/design.py": "606a67c4ebcc58c08255812cbad72cd2e62cce0f94778f715ab927de45fe55c2",
+   "routes/v/grading.py": "559b0ce86d169d49af1bf101c76d9086032d92ac047b7bac5cabd76d62e3f73f",
+   "routes/v/operating.py": "45c4f422dc153a81e82e7623ad7dc2028612f84950676de7ed2e219e597ceb2e",
+   "routes/v/packets.py": "6843269a1d4160fc4996f845f967a9904c2ab4b5ab04a8912a2857263506e8c2",
+   "routes/v/pages.py": "366959c812cddaf86e7b6e5bc3799b99c6378c22e9bcee0cfba96efb408b4cba",
+   "routes/v/pictures.py": "10a06414adb8daf45c2c21d82eaa2b0a32bd2efadac53eee21035a20b2e957e4",
+   "routes/v/pilot.py": "a816635f88d5234b11f4d5bdf74767035894ae0c17967d6bdcf73d3262c63582",
+   "routes/v/pipeline.py": "d2cc7129f8ae6ffffad0664532e90e5f9d0387dd739242851f7deb6c04116f1a",
+   "routes/v/reader.py": "8446263d385e47bc31799dd01f5a6d31d8556d1602ec65a9e6a73c9510218977",
+   "routes/v/scoring.py": "2936d398fbe988a81ab4501c760f1f4003d59308e458ddfc9abf917f4cd0cc02",
+   "routes/v/sensitivity.py": "3c4a7f704070825d0ea46a173a84d0de34669560c7b4f56506d303e664208f63",
+   "routes/v/session.py": "3300e3684bb646764a6a6bfdfb18697ac7dad799492b4cd0830ebf02528ed6d9",
+   "routes/v/starts.py": "22d7f80f1b5686c803b1ac559deb1fa41ae7d4af1aea5afbf922560407128f9e",
+   "routes/v/stats.py": "3897c7bc590b0bacda22cfe2d51200ac5d7b9b70740f58b6e8d2c9e9b73c8759",
+   "routes/v/tests/attack_addresses.py": "53bb0288a0f40f55d8fdb485a58d7241facad89d347fdf53dc8ff24c5232c4a6",
+   "routes/v/tests/test_bands.py": "6647784bfc9de0049625cf0565ac1ac9cd7e311828766db0fb7fcbafc65a07c3",
+   "routes/v/tests/test_boundaries.py": "6c116c95f3c781a8809387c92dc9ce0777c4c67fc0be1795af2b30ced70bd9f9",
+   "routes/v/tests/test_calibration.py": "6e1948d7f77961e369156f268cbc127a4cc9aa475970fa08cfb285f928c1bc8f",
+   "routes/v/tests/test_design.py": "57e8edbe031010e56f75799297049f0e00df46a58b02ee370717e1b26548fbd9",
+   "routes/v/tests/test_donors.py": "762bc7f7cb2b621655cb11c75bb1bab5ed265bca414fc998c3574691aa327552",
+   "routes/v/tests/test_geometry.py": "9721775b7f618f28119603fb5e82fb86c06d9a261245485ba81781451f7e4cce",
+   "routes/v/tests/test_loss.py": "67670864691b5e562632603b547066a8edb4c8291acae0f2ea1ae88bf0e4c84b",
+   "routes/v/tests/test_packets.py": "d15fcde6efd1c23b7c708da4341895a502c9fe20a46e2dbed584a7e096e000a2",
+   "routes/v/tests/test_pilot.py": "39ea38a642d65b7f4cef1a39ccfa8350cbce0029fc36833d23875fc3922de1b5",
+   "routes/v/tests/test_pipeline.py": "0984363f4a6db835802512cb67eec859087109357f3ffe58353c012a87f6c561",
+   "routes/v/tests/test_reader.py": "228f4e9195e969ff94eaf7f137dd39620152b67c07d632435815903601eae380",
+   "routes/v/tests/test_reader_addresses.py": "4a55014bea3aee4969efbc8aa1ef470afa1da7289813ed24a5d8449b6bb1b12d",
+   "routes/v/tests/test_reader_gate.py": "22772b41552b35b4d9e155d23be3cbd3fb796fb8e74a2f01c5ac5a0dd2273475",
+   "routes/v/tests/test_repairs.py": "0d4187e5ffe181ebaf84eedb3363a47af6a7f9feec745bc4b5ce8ab71fef4e15",
+   "routes/v/tests/test_reporting.py": "0d9bdf131788ce03fdd97c327b7a00c5879ccbdeefaeede00140601f2933fb7d",
+   "routes/v/tests/test_retention.py": "339bae662ee822f70f8e2468cfb0ded28ff8e5517f4ccd50fed85c9167f9df33",
+   "routes/v/tests/test_round3.py": "bf49145d9cf500b9f74420d94da888a79cb550a4590fbb5c6da3a12711811d99",
+   "routes/v/tests/test_round4.py": "9cf8865bf9f53fac7ea8208d7277684185867b2285aed3e251f48a436e75d341",
+   "routes/v/tests/test_round5.py": "1ac326fb91ecf9fd2f3e42711066e0bd073657090072b79f571b23307409cddb",
+   "routes/v/tests/test_run.py": "fe2390dfea0e6519141dbfb8cdf686eec1c2bf42a360d8634dd5f842b4bebeb3",
+   "routes/d/inventory/__init__.py": "f4a542867cb344bf018d345f2fb40cea7b0d74338cb9a545183bbe17dae4b0cf",
+   "routes/d/inventory/__main__.py": "b75c2860185b65508f0e118756397465a01b13800b2f322ff12ef43088c5e308",
+   "routes/d/inventory/boxes.py": "2cbb9022501aef7663f1051665d5fc9fabdfd3a505449c09225c2d15b98a95c9",
+   "routes/d/inventory/calibrate.py": "b300346b3316d9d6b0b01f65880f50793dda2442072f362abecd36f086b645ce",
+   "routes/d/inventory/calls.py": "4550eef26d3484de01869ac9649d65ee20cdb677d830e1c272f85669ee62c19d",
+   "routes/d/inventory/counts.py": "e4c2c18cbb499e9734100fca6c025bab6effd2c9357894a3ec0a62b289a7a295",
+   "routes/d/inventory/crops.py": "32a3cdf3125fac9f3a2fa86663ee3a14e315f3b2c4a90e5aaaac0702524afea5",
+   "routes/d/inventory/detect.py": "38b6ed7458939a2918fd099f9200e7b55236cf9849b4fffb0a0a57794da22077",
+   "routes/d/inventory/identity.py": "0844e4d9885bcda5b86e2eca4f099b5e66fbea851625bbeb34facd746e737820",
+   "routes/d/inventory/mask.py": "4c9454cabd186b3eb2942482fb508fd610b9372743514944c2a6ec75cc169fa7",
+   "routes/d/inventory/maskcheck.py": "275edb5cb9f5ecd472819b04a3ddda9e5ed17a74488a5494b241b026decb689c",
+   "routes/d/inventory/measures.py": "af4d43feb40974c6f2bbc0a0bd62d6ac648a452a50e90454654f743d37449067",
+   "routes/d/inventory/photos.py": "ea80b7ec8adc4cb5b6a4c1f2c80c51e0d5a28309003ce19089c3779028cfddd9",
+   "routes/d/inventory/reads.py": "a08df58d18f7a87e5d45e1aaaf2c15b4457269924f34b505930f3b4047b89653",
+   "routes/d/inventory/repaint.py": "0a6dfda56772a377698c6ac18cf0af2f99ebe9be25c2fffb0119a889f8dca173",
+   "routes/d/inventory/spaces.py": "b8128206453c66ba71b9d3d7edbc8561284d20c01f18b9e90dba16dd8c830fe4",
+   "routes/d/inventory/steps.py": "26cbf39fe773299c9d717c7b0ede6cc6cd7744c367e0371907faf0c807eff700",
+   "routes/d/inventory/tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "routes/d/inventory/tests/test_calibration_spaces_counts.py": "06d07c92f9e16f40e81438f5c245f69616ee2019870faac5c3a25c6547b53d49",
+   "routes/d/inventory/tests/test_identity.py": "c642e68508648bb9c810641a14abf4a33d5faa06eb93ccb027ead1324d9c7a1d",
+   "routes/d/inventory/tests/test_mask_and_crops.py": "c2ae43e017f67e379c69e26e1ee7e3490104215a6698b6bcdbeabeb707f72b35",
+   "routes/d/inventory/tests/test_photos_and_boxes.py": "bf7c6611524f47f7dfbaecb948b3dd737369c741ab763d339dbfcc8baf877566",
+   "routes/d/inventory/tests/test_steps.py": "0e8255afec76884d8c3810864424d66525ae05f2626ac66be05d812afed60604",
+   "routes/d/inventory/tests/test_twice.py": "80fc7e9b99179e23a2b12dabced0f9e2c79ecb789426e9a19f574f1d88234711",
+   "routes/d/inventory/twice.py": "e0d3a75e768165274a0bd525a09790b74f46be97723421e1d1fc4103e365fa5a",
+   "routes/i/__init__.py": "e1c79d027126b4bfcf737d3038da352e336a583908b039bd8313a132f6e32e07",
+   "routes/i/__main__.py": "7775e54f7256a0f102da3c68dd365d8445c8d0f9cbe15b1f9b1e9a235b526ca0",
+   "routes/i/checks.py": "c78935eb75202412dba145d1c6d0f6a1f8b6adf84999567a7cd70fd0c6bd58c8",
+   "routes/i/families.py": "fe3be11214063059cbb323b3c3996576db0a89433a5a2c8c3ca033e1e04d3d36",
+   "routes/i/lines.py": "4f250b0ad724d0796f5bdc41c2030601957859e8d5de71578ed4774e0bec8e09",
+   "routes/i/report.py": "76b86513629863156ed6818e000e785dc4e168e80ae0d78b3a5d726aab7841ca",
+   "routes/i/run.py": "80e458c14a61e26d0437083cf51353a5c1ec432885a9cb2a7f407ec0f2e7d75c",
+   "routes/i/score.py": "b0859a88e87c119c652f0ed552dcf78c15be5678a87023786083297dcf862e7e",
+   "routes/i/tests/test_checks.py": "2d22e44ad5634a609c65eeaef7844ab1d08776a1e1249dda10cdcda76c4e2d3d",
+   "routes/i/tests/test_families.py": "f7a11983ab62989d5e4972b6269c64b0758446f5bb50e846e43e24cc6f2d85e3",
+   "routes/i/tests/test_measure.py": "29f0948653871fd2a0e77ff9bd2251cca31d13a1241006e3a1c9d57186217d87",
+   "routes/i/tests/test_pipeline.py": "9f06a20265afab84b8879ac8f6e64a3ec6c40b5ba059b9faf45babfa345c7bd2",
+   "routes/g/__init__.py": "5a89914cb8f1f0cab98d2a589b58c5008a66ac1f9539a8032dda24b455d64807",
+   "routes/g/__main__.py": "051e6d7bb88eb3c6ffc0fbb2c506de5ac1b81fc3b77b8264d3f15bf25d3ffbe5",
+   "routes/g/equal.py": "9c2cd2fb330ffb4f03b1f0a85176c1f9fbe17645e4b190a815243163f1cb8a3f",
+   "routes/g/link.py": "82eb7843d44a31466746803d2e0addadb29766d2198a913b26ff8f62f768af08",
+   "routes/g/models.py": "40f27aa650bb9ad24eba509eddd728706a4f26e7fc94057ae0703dcfb15a0cc2",
+   "routes/g/ngram.py": "62f2db962799af9b8c96cdbb2b8d6a08684bea1bff86a76d385ceda301c4aac7",
+   "routes/g/picture.py": "8ac9d5ba17346a8c841b6665a40988827b985418afb83ab03cb552011d141606",
+   "routes/g/picture_grade.py": "e2854fa8fdf2202a722debd227c0a2b0972bb7dc2a2ae4e20b64ff10ecca3091",
+   "routes/g/restart.py": "864920cf41545b9aa66e9314f2c5163015bbcbac0db6af9c8bc0bf7e11dba380",
+   "routes/g/restart_made.py": "901acd3c6f579bf19e257fffb80927db16de674db6ba8859d0c2766cff5e998a",
+   "routes/g/restart_run.py": "7b53a7e186477484a362ba8665731ad98825fd0c95916f2d25fc111fe158524f",
+   "routes/g/run.py": "297d150415bc8e3a33120c7b2e8d19a9451f040813276209ae8d3874a1b95f21",
+   "routes/g/segmental.py": "a34134129ba04f1b6a30fc40dda956ce45609ac0a52927dcbee55df6c2140a48",
+   "routes/g/tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "routes/g/tests/synth.py": "902b77396ef52bc76031736adb93ee55d3cf0e6b92a7e05b6a84b9bdb32e8e96",
+   "routes/g/tests/test_link.py": "daa3065fb128617c11615f6d479b8a691821e1e44e38ec0876b35eca6b07d21f",
+   "routes/g/tests/test_models.py": "295c03f324497e529daa4c90e31cd3ff9dea84b0048ac0784e5c1f7d82f94851",
+   "routes/g/tests/test_picture.py": "6c72b03a4719830f7335837852bce4164ec61eb3c75fb88e01384b4fb1fa5854",
+   "routes/g/tests/test_restart.py": "dbb97e8d888927ebcd6fea59bf9c5120b01e2fbae1c2a40564b4226afa9a9525",
+   "routes/g/tests/test_run.py": "88fdc1562d92f5fd06cab4814b895238a892fb3929a6be555a62ae8986c8fe67",
+   "routes/g/tests/test_text.py": "8b6826e37cb7d72ba0bea8580b83bbec84a3e51dc7c13a018017b5eaaca16645",
+   "routes/g/text.py": "8298d47cdda27d9dafd4d8b05c4af94a3c7b9c876b3e3ee7d193fa6abc97a83b"
+  }
+ },
+ "answers": {
+  "GAKJLBQAMY": {
+   "id": "GAKJLBQAMY",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 510,
+     "right": 544,
+     "before": "ldaiin",
+     "after": "oteeol"
+    },
+    {
+     "line": 2,
+     "left": 523,
+     "right": 533,
+     "before": "heoldy",
+     "after": "dcholc"
+    },
+    {
+     "line": 3,
+     "left": 524,
+     "right": 532,
+     "before": "olchor",
+     "after": "chotch"
+    },
+    {
+     "line": 4,
+     "left": 511,
+     "right": 545,
+     "before": "yckhol",
+     "after": "otalch"
+    },
+    {
+     "line": 5,
+     "left": 505,
+     "right": 553,
+     "before": "odaiin",
+     "after": "shockh"
+    },
+    {
+     "line": 6,
+     "left": 509,
+     "right": 554,
+     "before": "ydaiin",
+     "after": "choqok"
+    },
+    {
+     "line": 7,
+     "left": 513,
+     "right": 552,
+     "before": "otoldy",
+     "after": "dshald"
+    },
+    {
+     "line": 8,
+     "left": 526,
+     "right": 537,
+     "before": "oldain",
+     "after": "sholds"
+    }
+   ]
+  },
+  "GNFGSTSLVR": {
+   "id": "GNFGSTSLVR",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "NEPWGUJJAU": {
+   "id": "NEPWGUJJAU",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 473,
+     "right": 494,
+     "before": "otchal",
+     "after": "ypchai"
+    },
+    {
+     "line": 2,
+     "left": 247,
+     "right": 380,
+     "before": "rchory",
+     "after": "chkars"
+    },
+    {
+     "line": 2,
+     "left": 466,
+     "right": 498,
+     "before": "chkars",
+     "after": "shorct"
+    },
+    {
+     "line": 3,
+     "left": 241,
+     "right": 381,
+     "before": "otaiin",
+     "after": "ctheyy"
+    },
+    {
+     "line": 3,
+     "left": 474,
+     "right": 490,
+     "before": "ctheyy",
+     "after": "chorch"
+    },
+    {
+     "line": 3,
+     "left": 643,
+     "right": 687,
+     "before": "chyydy",
+     "after": "chaiin"
+    },
+    {
+     "line": 4,
+     "left": 248,
+     "right": 367,
+     "before": "haiidy",
+     "after": "chtodd"
+    },
+    {
+     "line": 4,
+     "left": 479,
+     "right": 486,
+     "before": "htoddy",
+     "after": "cthyda"
+    },
+    {
+     "line": 4,
+     "left": 632,
+     "right": 647,
+     "before": "hydals",
+     "after": "chokai"
+    },
+    {
+     "line": 5,
+     "left": 304,
+     "right": 348,
+     "before": "choral",
+     "after": "shodai"
+    },
+    {
+     "line": 5,
+     "left": 478,
+     "right": 485,
+     "before": "odaiin",
+     "after": "cholda"
+    },
+    {
+     "line": 5,
+     "left": 603,
+     "right": 615,
+     "before": "holdan",
+     "after": "ytchai"
+    },
+    {
+     "line": 6,
+     "left": 325,
+     "right": 362,
+     "before": "ndaind",
+     "after": "dkolso"
+    },
+    {
+     "line": 6,
+     "left": 478,
+     "right": 485,
+     "before": "kolsor",
+     "after": "ytoldy"
+    },
+    {
+     "line": 6,
+     "left": 577,
+     "right": 591,
+     "before": "ytoldy",
+     "after": "dchold"
+    },
+    {
+     "line": 7,
+     "left": 344,
+     "right": 367,
+     "before": "daiiny",
+     "after": "cholda"
+    },
+    {
+     "line": 8,
+     "left": 551,
+     "right": 625,
+     "before": "?fodan",
+     "after": "ykshol"
+    },
+    {
+     "line": 9,
+     "left": 562,
+     "right": 613,
+     "before": "todyso",
+     "after": "cholyk"
+    },
+    {
+     "line": 10,
+     "left": 563,
+     "right": 610,
+     "before": "ydaiin",
+     "after": "ctheey"
+    },
+    {
+     "line": 11,
+     "left": 565,
+     "right": 604,
+     "before": "handan",
+     "after": "olsaii"
+    },
+    {
+     "line": 12,
+     "left": 565,
+     "right": 595,
+     "before": "anchan",
+     "after": "saiinc"
+    }
+   ]
+  },
+  "BSRDNKZAFH": {
+   "id": "BSRDNKZAFH",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 480,
+     "right": 581,
+     "before": "?key?y",
+     "after": "dche?a"
+    },
+    {
+     "line": 2,
+     "left": 488,
+     "right": 574,
+     "before": "?k?o??",
+     "after": "yteeqo"
+    },
+    {
+     "line": 3,
+     "left": 498,
+     "right": 569,
+     "before": "to??y?",
+     "after": "?ear?e"
+    },
+    {
+     "line": 4,
+     "left": 510,
+     "right": 565,
+     "before": "rshedy",
+     "after": "yteeys"
+    },
+    {
+     "line": 5,
+     "left": 517,
+     "right": 563,
+     "before": "dyqokd",
+     "after": "?eokey"
+    },
+    {
+     "line": 6,
+     "left": 510,
+     "right": 555,
+     "before": "?khe??",
+     "after": "ykeeed"
+    }
+   ]
+  },
+  "GFJTKFQXTJ": {
+   "id": "GFJTKFQXTJ",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "DGENKYGWKB": {
+   "id": "DGENKYGWKB",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "TQNCMLSXSR": {
+   "id": "TQNCMLSXSR",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "JPNNMFWJDV": {
+   "id": "JPNNMFWJDV",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "DUPGFZGXWM": {
+   "id": "DUPGFZGXWM",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 795,
+     "right": 844,
+     "before": "rkedo?",
+     "after": "opak?l"
+    },
+    {
+     "line": 2,
+     "left": 790,
+     "right": 822,
+     "before": "edyory",
+     "after": "sheyqo"
+    },
+    {
+     "line": 3,
+     "left": 779,
+     "right": 812,
+     "before": "edysal",
+     "after": "?cthed"
+    },
+    {
+     "line": 4,
+     "left": 773,
+     "right": 830,
+     "before": "tyorol",
+     "after": "o?chey"
+    },
+    {
+     "line": 5,
+     "left": 772,
+     "right": 830,
+     "before": "ychedy",
+     "after": "oteedy"
+    },
+    {
+     "line": 6,
+     "left": 771,
+     "right": 830,
+     "before": "inotal",
+     "after": "cheedy"
+    }
+   ]
+  },
+  "HLTPVVCQRA": {
+   "id": "HLTPVVCQRA",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 12,
+     "left": 522,
+     "right": 531,
+     "before": "tykody",
+     "after": "odam"
+    }
+   ]
+  },
+  "GBTTMBGDXT": {
+   "id": "GBTTMBGDXT",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 242,
+     "right": 297,
+     "before": "??o?oo",
+     "after": "??o?o?"
+    },
+    {
+     "line": 3,
+     "left": 225,
+     "right": 279,
+     "before": "?oo???",
+     "after": "???oo?"
+    },
+    {
+     "line": 3,
+     "left": 599,
+     "right": 650,
+     "before": "???oo?",
+     "after": "?oo???"
+    },
+    {
+     "line": 4,
+     "left": 212,
+     "right": 260,
+     "before": "o?????",
+     "after": "??o???"
+    },
+    {
+     "line": 4,
+     "left": 597,
+     "right": 640,
+     "before": "?o???o",
+     "after": "oo????"
+    },
+    {
+     "line": 6,
+     "left": 256,
+     "right": 297,
+     "before": "o??oo?",
+     "after": "???o?o"
+    },
+    {
+     "line": 8,
+     "left": 369,
+     "right": 393,
+     "before": "o?????",
+     "after": "oo??o?"
+    },
+    {
+     "line": 8,
+     "left": 529,
+     "right": 567,
+     "before": "??o???",
+     "after": "??????"
+    },
+    {
+     "line": 11,
+     "left": 259,
+     "right": 298,
+     "before": "??????",
+     "after": "o?o???"
+    },
+    {
+     "line": 11,
+     "left": 549,
+     "right": 570,
+     "before": "ooo??o",
+     "after": "?????o"
+    },
+    {
+     "line": 12,
+     "left": 348,
+     "right": 384,
+     "before": "??????",
+     "after": "??o?o?"
+    },
+    {
+     "line": 14,
+     "left": 230,
+     "right": 252,
+     "before": "oo????",
+     "after": "??o???"
+    },
+    {
+     "line": 14,
+     "left": 581,
+     "right": 629,
+     "before": "??o???",
+     "after": "?????o"
+    },
+    {
+     "line": 16,
+     "left": 405,
+     "right": 429,
+     "before": "??????",
+     "after": "??o???"
+    },
+    {
+     "line": 21,
+     "left": 359,
+     "right": 411,
+     "before": "????oo",
+     "after": "??o???"
+    },
+    {
+     "line": 23,
+     "left": 210,
+     "right": 262,
+     "before": "??o??o",
+     "after": "??????"
+    }
+   ]
+  },
+  "QMEVHDEDWN": {
+   "id": "QMEVHDEDWN",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 2,
+     "left": 722,
+     "right": 752,
+     "before": "olordy",
+     "after": "okeeol"
+    },
+    {
+     "line": 3,
+     "left": 702,
+     "right": 775,
+     "before": "ycthod",
+     "after": "okaryd"
+    },
+    {
+     "line": 5,
+     "left": 548,
+     "right": 556,
+     "before": "arotay",
+     "after": "shokod"
+    },
+    {
+     "line": 5,
+     "left": 703,
+     "right": 773,
+     "before": "odol?y",
+     "after": "otytad"
+    },
+    {
+     "line": 6,
+     "left": 531,
+     "right": 583,
+     "before": "chytod",
+     "after": "ytchay"
+    },
+    {
+     "line": 6,
+     "left": 696,
+     "right": 775,
+     "before": "chaydy",
+     "after": "dycho?"
+    },
+    {
+     "line": 7,
+     "left": 525,
+     "right": 583,
+     "before": "yotyol",
+     "after": "ytcho?"
+    },
+    {
+     "line": 8,
+     "left": 541,
+     "right": 571,
+     "before": "ctheo?",
+     "after": "otaroa"
+    },
+    {
+     "line": 9,
+     "left": 532,
+     "right": 589,
+     "before": "oko?sy",
+     "after": "saykch"
+    },
+    {
+     "line": 10,
+     "left": 551,
+     "right": 613,
+     "before": "sholol",
+     "after": "otchor"
+    }
+   ]
+  },
+  "XVWMRZGWXN": {
+   "id": "XVWMRZGWXN",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "GJEJLKNGBS": {
+   "id": "GJEJLKNGBS",
+   "unclear": false,
+   "recognised": false,
+   "skip": [
+    16
+   ],
+   "marks": [
+    {
+     "line": 2,
+     "left": 530,
+     "right": 637,
+     "before": "cth?ys",
+     "after": "dchoky"
+    },
+    {
+     "line": 3,
+     "left": 482,
+     "right": 646,
+     "before": "?ycthy",
+     "after": "ytchor"
+    },
+    {
+     "line": 4,
+     "left": 475,
+     "right": 634,
+     "before": "ctho?y",
+     "after": "ykchor"
+    },
+    {
+     "line": 5,
+     "left": 485,
+     "right": 637,
+     "before": "alcthy",
+     "after": "oiinsc"
+    },
+    {
+     "line": 6,
+     "left": 513,
+     "right": 633,
+     "before": "lcheod",
+     "after": "otchor"
+    },
+    {
+     "line": 7,
+     "left": 528,
+     "right": 627,
+     "before": "rcthey",
+     "after": "qokeod"
+    },
+    {
+     "line": 8,
+     "left": 553,
+     "right": 625,
+     "before": "thodol",
+     "after": "yteoda"
+    },
+    {
+     "line": 10,
+     "left": 705,
+     "right": 789,
+     "before": "chckhy",
+     "after": "chorch"
+    },
+    {
+     "line": 11,
+     "left": 709,
+     "right": 777,
+     "before": "okodal",
+     "after": "s?chey"
+    },
+    {
+     "line": 12,
+     "left": 712,
+     "right": 766,
+     "before": "rcheoy",
+     "after": "schols"
+    },
+    {
+     "line": 13,
+     "left": 708,
+     "right": 774,
+     "before": "ykaiin",
+     "after": "rarala"
+    },
+    {
+     "line": 14,
+     "left": 692,
+     "right": 800,
+     "before": "iinold",
+     "after": "aiinot"
+    },
+    {
+     "line": 15,
+     "left": 555,
+     "right": 560,
+     "before": "??oqar",
+     "after": "arolor"
+    },
+    {
+     "line": 15,
+     "left": 685,
+     "right": 797,
+     "before": "oloror",
+     "after": "aldara"
+    }
+   ]
+  },
+  "ZMZMKKTFQN": {
+   "id": "ZMZMKKTFQN",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 2,
+     "left": 660,
+     "right": 713,
+     "before": "tholdy",
+     "after": "otyqok"
+    },
+    {
+     "line": 3,
+     "left": 639,
+     "right": 736,
+     "before": "iinoky",
+     "after": "ocherd"
+    },
+    {
+     "line": 5,
+     "left": 602,
+     "right": 613,
+     "before": "?olyka",
+     "after": "aincht"
+    },
+    {
+     "line": 5,
+     "left": 664,
+     "right": 699,
+     "before": "ykaain",
+     "after": "chtyda"
+    },
+    {
+     "line": 6,
+     "left": 484,
+     "right": 563,
+     "before": "ychody",
+     "after": "dainot"
+    },
+    {
+     "line": 6,
+     "left": 616,
+     "right": 630,
+     "before": "dydain",
+     "after": "otchyc"
+    },
+    {
+     "line": 6,
+     "left": 680,
+     "right": 688,
+     "before": "notchy",
+     "after": "cthodo"
+    },
+    {
+     "line": 6,
+     "left": 756,
+     "right": 764,
+     "before": "ycthod",
+     "after": "oko"
+    },
+    {
+     "line": 7,
+     "left": 471,
+     "right": 567,
+     "before": "ydaiin",
+     "after": "otaldo"
+    },
+    {
+     "line": 7,
+     "left": 613,
+     "right": 689,
+     "before": "inotal",
+     "after": "dordai"
+    },
+    {
+     "line": 7,
+     "left": 740,
+     "right": 754,
+     "before": "taldor",
+     "after": "dai?"
+    },
+    {
+     "line": 8,
+     "left": 480,
+     "right": 571,
+     "before": "orokyd",
+     "after": "daly"
+    },
+    {
+     "line": 9,
+     "left": 485,
+     "right": 555,
+     "before": "kydary",
+     "after": "ytoldy"
+    }
+   ]
+  },
+  "XBTMFGWFTT": {
+   "id": "XBTMFGWFTT",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "LELFBZJSJQ": {
+   "id": "LELFBZJSJQ",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "LQSCFZGFMF": {
+   "id": "LQSCFZGFMF",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "MNBRUMMPHT": {
+   "id": "MNBRUMMPHT",
+   "unclear": false,
+   "recognised": false,
+   "skip": [
+    4
+   ],
+   "marks": [
+    {
+     "line": 9,
+     "left": 810,
+     "right": 850,
+     "before": "okchdy",
+     "after": "okolol"
+    },
+    {
+     "line": 13,
+     "left": 596,
+     "right": 610,
+     "before": "ldaiin",
+     "after": "okoly"
+    },
+    {
+     "line": 14,
+     "left": 601,
+     "right": 614,
+     "before": "chokol",
+     "after": "oky"
+    },
+    {
+     "line": 15,
+     "left": 605,
+     "right": 618,
+     "before": "ololol",
+     "after": "okeol"
+    },
+    {
+     "line": 16,
+     "left": 606,
+     "right": 620,
+     "before": "inqoky",
+     "after": "olaldy"
+    },
+    {
+     "line": 17,
+     "left": 607,
+     "right": 623,
+     "before": "aiidol",
+     "after": "aiidai"
+    },
+    {
+     "line": 18,
+     "left": 609,
+     "right": 625,
+     "before": "rololy",
+     "after": "ykeolo"
+    }
+   ]
+  },
+  "FUPWCYQJQM": {
+   "id": "FUPWCYQJQM",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "BBVTCMNWSA": {
+   "id": "BBVTCMNWSA",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "SJJLWAUBBR": {
+   "id": "SJJLWAUBBR",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 4,
+     "left": 623,
+     "right": 706,
+     "before": "holkod",
+     "after": "ookcho"
+    },
+    {
+     "line": 5,
+     "left": 616,
+     "right": 716,
+     "before": "rshkol",
+     "after": "chotch"
+    },
+    {
+     "line": 6,
+     "left": 528,
+     "right": 706,
+     "before": "okeedy",
+     "after": "dchsoc"
+    },
+    {
+     "line": 6,
+     "left": 798,
+     "right": 826,
+     "before": "hsochy",
+     "after": "sotchd"
+    },
+    {
+     "line": 7,
+     "left": 520,
+     "right": 605,
+     "before": "hochdy",
+     "after": "dchdch"
+    },
+    {
+     "line": 7,
+     "left": 664,
+     "right": 687,
+     "before": "dydchd",
+     "after": "ch?chs"
+    },
+    {
+     "line": 7,
+     "left": 775,
+     "right": 854,
+     "before": "h?chsa",
+     "after": "otchdy"
+    }
+   ]
+  },
+  "EXSMQNCAEA": {
+   "id": "EXSMQNCAEA",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 4,
+     "left": 559,
+     "right": 607,
+     "before": "cholsy",
+     "after": "schord"
+    },
+    {
+     "line": 5,
+     "left": 557,
+     "right": 612,
+     "before": "doroky",
+     "after": "ychold"
+    },
+    {
+     "line": 7,
+     "left": 542,
+     "right": 649,
+     "before": "aiinol",
+     "after": "otchyc"
+    },
+    {
+     "line": 8,
+     "left": 592,
+     "right": 630,
+     "before": "hocthy",
+     "after": "doraii"
+    },
+    {
+     "line": 10,
+     "left": 607,
+     "right": 625,
+     "before": "okoldy",
+     "after": "o?chol"
+    },
+    {
+     "line": 11,
+     "left": 607,
+     "right": 625,
+     "before": "ydolor",
+     "after": "dchchy"
+    },
+    {
+     "line": 12,
+     "left": 536,
+     "right": 705,
+     "before": "ldaiin",
+     "after": "ydaiin"
+    }
+   ]
+  },
+  "ZDZBEBQHZG": {
+   "id": "ZDZBEBQHZG",
+   "unclear": false,
+   "recognised": false,
+   "skip": [
+    4,
+    5
+   ],
+   "marks": [
+    {
+     "line": 1,
+     "left": 438,
+     "right": 507,
+     "before": "fheedy",
+     "after": "opecho"
+    },
+    {
+     "line": 2,
+     "left": 447,
+     "right": 519,
+     "before": "khodal",
+     "after": "sockho"
+    },
+    {
+     "line": 3,
+     "left": 470,
+     "right": 524,
+     "before": "olsary",
+     "after": "ytchey"
+    },
+    {
+     "line": 6,
+     "left": 556,
+     "right": 570,
+     "before": "kshe?s",
+     "after": "sheqok"
+    },
+    {
+     "line": 7,
+     "left": 555,
+     "right": 570,
+     "before": "ychety",
+     "after": "sald?s"
+    },
+    {
+     "line": 8,
+     "left": 552,
+     "right": 569,
+     "before": "lsaiin",
+     "after": "okeamc"
+    },
+    {
+     "line": 9,
+     "left": 542,
+     "right": 578,
+     "before": "cthols",
+     "after": "sshoch"
+    },
+    {
+     "line": 10,
+     "left": 550,
+     "right": 573,
+     "before": "koloky",
+     "after": "ytchor"
+    },
+    {
+     "line": 11,
+     "left": 540,
+     "right": 578,
+     "before": "ho?dam",
+     "after": "arshoc"
+    }
+   ]
+  },
+  "QWJVDVBGZC": {
+   "id": "QWJVDVBGZC",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "UYRZZQDHFK": {
+   "id": "UYRZZQDHFK",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "DUSLUQLQZM": {
+   "id": "DUSLUQLQZM",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 5,
+     "left": 504,
+     "right": 517,
+     "before": "okchod",
+     "after": "otchoq"
+    },
+    {
+     "line": 6,
+     "left": 499,
+     "right": 516,
+     "before": "nqokad",
+     "after": "ykchdy"
+    },
+    {
+     "line": 7,
+     "left": 499,
+     "right": 514,
+     "before": "orokod",
+     "after": "okchod"
+    },
+    {
+     "line": 8,
+     "left": 500,
+     "right": 512,
+     "before": "hoctho",
+     "after": "ykchod"
+    }
+   ]
+  },
+  "EUTJWKUGPJ": {
+   "id": "EUTJWKUGPJ",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 7,
+     "left": 520,
+     "right": 545,
+     "before": "ydoldy",
+     "after": "okchor"
+    },
+    {
+     "line": 8,
+     "left": 497,
+     "right": 561,
+     "before": "ykchky",
+     "after": "sokche"
+    },
+    {
+     "line": 9,
+     "left": 493,
+     "right": 573,
+     "before": "nykoly",
+     "after": "otchol"
+    }
+   ]
+  },
+  "VXXKKHUYGF": {
+   "id": "VXXKKHUYGF",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 4,
+     "left": 436,
+     "right": 456,
+     "before": "holso?",
+     "after": "shychy"
+    },
+    {
+     "line": 4,
+     "left": 493,
+     "right": 511,
+     "before": "so?shy",
+     "after": "chydch"
+    },
+    {
+     "line": 5,
+     "left": 403,
+     "right": 463,
+     "before": "thalys",
+     "after": "schysy"
+    },
+    {
+     "line": 5,
+     "left": 482,
+     "right": 494,
+     "before": "halyss",
+     "after": "chysyc"
+    },
+    {
+     "line": 5,
+     "left": 571,
+     "right": 591,
+     "before": "schysy",
+     "after": "chytar"
+    },
+    {
+     "line": 6,
+     "left": 401,
+     "right": 471,
+     "before": "kaiins",
+     "after": "dainai"
+    },
+    {
+     "line": 6,
+     "left": 559,
+     "right": 680,
+     "before": "ainain",
+     "after": "dan"
+    },
+    {
+     "line": 7,
+     "left": 449,
+     "right": 472,
+     "before": "yokchy",
+     "after": "ytoror"
+    },
+    {
+     "line": 7,
+     "left": 562,
+     "right": 669,
+     "before": "torory",
+     "after": "sold"
+    }
+   ]
+  },
+  "RXFPRURYYR": {
+   "id": "RXFPRURYYR",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "BCKSYBGWQS": {
+   "id": "BCKSYBGWQS",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 673,
+     "right": 753,
+     "before": "aiindy",
+     "after": "choror"
+    },
+    {
+     "line": 2,
+     "left": 575,
+     "right": 749,
+     "before": "odyqoy",
+     "after": "oeesor"
+    }
+   ]
+  },
+  "RCTYGMVSEW": {
+   "id": "RCTYGMVSEW",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 8,
+     "left": 546,
+     "right": 606,
+     "before": "yokeal",
+     "after": "dcho?c"
+    },
+    {
+     "line": 9,
+     "left": 554,
+     "right": 590,
+     "before": "octhey",
+     "after": "chorch"
+    },
+    {
+     "line": 10,
+     "left": 559,
+     "right": 571,
+     "before": "qo??ey",
+     "after": "eectho"
+    },
+    {
+     "line": 11,
+     "left": 558,
+     "right": 569,
+     "before": "ysoee?",
+     "after": "ydeyso"
+    },
+    {
+     "line": 11,
+     "left": 642,
+     "right": 659,
+     "before": "e?ydey",
+     "after": "sordai"
+    },
+    {
+     "line": 12,
+     "left": 558,
+     "right": 568,
+     "before": "iindar",
+     "after": "choryc"
+    },
+    {
+     "line": 12,
+     "left": 623,
+     "right": 665,
+     "before": "archor",
+     "after": "ychdai"
+    }
+   ]
+  },
+  "SZPWBKYLBG": {
+   "id": "SZPWBKYLBG",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 2,
+     "left": 576,
+     "right": 636,
+     "before": "ycthdy",
+     "after": "okaiin"
+    },
+    {
+     "line": 3,
+     "left": 565,
+     "right": 671,
+     "before": "dydaly",
+     "after": "okeora"
+    },
+    {
+     "line": 4,
+     "left": 566,
+     "right": 675,
+     "before": "lchedy",
+     "after": "ytched"
+    },
+    {
+     "line": 5,
+     "left": 574,
+     "right": 669,
+     "before": "kedy??",
+     "after": "?aiin?"
+    },
+    {
+     "line": 6,
+     "left": 594,
+     "right": 673,
+     "before": "oraiin",
+     "after": "okalol"
+    },
+    {
+     "line": 7,
+     "left": 332,
+     "right": 402,
+     "before": "areeey",
+     "after": "ytched"
+    },
+    {
+     "line": 7,
+     "left": 619,
+     "right": 627,
+     "before": "eedyal",
+     "after": "shedyo"
+    },
+    {
+     "line": 8,
+     "left": 354,
+     "right": 389,
+     "before": "yeekey",
+     "after": "okedyc"
+    },
+    {
+     "line": 8,
+     "left": 618,
+     "right": 625,
+     "before": "eyoldy",
+     "after": "okodyc"
+    },
+    {
+     "line": 9,
+     "left": 372,
+     "right": 382,
+     "before": "dyokar",
+     "after": "okched"
+    },
+    {
+     "line": 9,
+     "left": 617,
+     "right": 624,
+     "before": "?dy?o?",
+     "after": "otched"
+    },
+    {
+     "line": 10,
+     "left": 373,
+     "right": 381,
+     "before": "yykedy",
+     "after": "ykolch"
+    },
+    {
+     "line": 10,
+     "left": 615,
+     "right": 623,
+     "before": "olchdy",
+     "after": "ykched"
+    },
+    {
+     "line": 11,
+     "left": 374,
+     "right": 381,
+     "before": "chcthy",
+     "after": "ykalyk"
+    }
+   ]
+  },
+  "JFJBQJTMZY": {
+   "id": "JFJBQJTMZY",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "HXLMJGTWXH": {
+   "id": "HXLMJGTWXH",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "GJUKXPQDBB": {
+   "id": "GJUKXPQDBB",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "LMBVJSYCKQ": {
+   "id": "LMBVJSYCKQ",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 564,
+     "right": 610,
+     "before": "iinshy",
+     "after": "shodch"
+    },
+    {
+     "line": 2,
+     "left": 579,
+     "right": 590,
+     "before": "shokyd",
+     "after": "dchorc"
+    },
+    {
+     "line": 3,
+     "left": 577,
+     "right": 591,
+     "before": "horchy",
+     "after": "daiinc"
+    },
+    {
+     "line": 4,
+     "left": 575,
+     "right": 612,
+     "before": "hykeey",
+     "after": "chosct"
+    },
+    {
+     "line": 5,
+     "left": 548,
+     "right": 620,
+     "before": "cphaly",
+     "after": "daiind"
+    },
+    {
+     "line": 6,
+     "left": 527,
+     "right": 633,
+     "before": "chaiin",
+     "after": "shykch"
+    },
+    {
+     "line": 7,
+     "left": 588,
+     "right": 602,
+     "before": "cheyry",
+     "after": "charsc"
+    },
+    {
+     "line": 8,
+     "left": 586,
+     "right": 600,
+     "before": "ydaiin",
+     "after": "chorda"
+    },
+    {
+     "line": 9,
+     "left": 585,
+     "right": 599,
+     "before": "horoty",
+     "after": "chytor"
+    }
+   ]
+  },
+  "FJZJUEXRGM": {
+   "id": "FJZJUEXRGM",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "GEJYPVHGCN": {
+   "id": "GEJYPVHGCN",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "LYBQUTFKBL": {
+   "id": "LYBQUTFKBL",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "CRAMBGQFTE": {
+   "id": "CRAMBGQFTE",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 2,
+     "left": 610,
+     "right": 636,
+     "before": "esdars",
+     "after": "oky?d?"
+    },
+    {
+     "line": 3,
+     "left": 572,
+     "right": 666,
+     "before": "taloky",
+     "after": "ykordy"
+    },
+    {
+     "line": 4,
+     "left": 576,
+     "right": 651,
+     "before": "otydal",
+     "after": "ychcth"
+    },
+    {
+     "line": 5,
+     "left": 566,
+     "right": 653,
+     "before": "orykal",
+     "after": "yteeda"
+    },
+    {
+     "line": 6,
+     "left": 575,
+     "right": 655,
+     "before": "eeoldy",
+     "after": "okchor"
+    },
+    {
+     "line": 7,
+     "left": 587,
+     "right": 597,
+     "before": "amdody",
+     "after": "ykeeyd"
+    }
+   ]
+  },
+  "QSMNSVNGEM": {
+   "id": "QSMNSVNGEM",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "RYJDZEKDVC": {
+   "id": "RYJDZEKDVC",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "QJNYMSXNQU": {
+   "id": "QJNYMSXNQU",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 642,
+     "right": 701,
+     "before": "dyqoty",
+     "after": "sholcp"
+    },
+    {
+     "line": 2,
+     "left": 649,
+     "right": 702,
+     "before": "iindam",
+     "after": "ykchyd"
+    },
+    {
+     "line": 3,
+     "left": 653,
+     "right": 704,
+     "before": "qokeed",
+     "after": "okycho"
+    },
+    {
+     "line": 4,
+     "left": 657,
+     "right": 706,
+     "before": "hyqoky",
+     "after": "cthotc"
+    },
+    {
+     "line": 5,
+     "left": 661,
+     "right": 708,
+     "before": "rdyddy",
+     "after": "cthors"
+    }
+   ]
+  },
+  "SHHXQQPDNL": {
+   "id": "SHHXQQPDNL",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "LRHWSZEDAA": {
+   "id": "LRHWSZEDAA",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 796,
+     "right": 858,
+     "before": "lk?d?y",
+     "after": "opakar"
+    },
+    {
+     "line": 2,
+     "left": 790,
+     "right": 816,
+     "before": "edyoly",
+     "after": "shyqo?"
+    },
+    {
+     "line": 3,
+     "left": 781,
+     "right": 812,
+     "before": "edy?ar",
+     "after": "o?eedy"
+    },
+    {
+     "line": 4,
+     "left": 772,
+     "right": 830,
+     "before": "tyolor",
+     "after": "o?eeys"
+    },
+    {
+     "line": 5,
+     "left": 772,
+     "right": 830,
+     "before": "dyeedy",
+     "after": "okeedy"
+    },
+    {
+     "line": 6,
+     "left": 772,
+     "right": 830,
+     "before": "inotar",
+     "after": "cheedy"
+    }
+   ]
+  },
+  "UDFDWCGVPV": {
+   "id": "UDFDWCGVPV",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 7,
+     "left": 562,
+     "right": 625,
+     "before": "yo?ady",
+     "after": "olaii?"
+    },
+    {
+     "line": 8,
+     "left": 570,
+     "right": 615,
+     "before": "darald",
+     "after": "shekch"
+    },
+    {
+     "line": 9,
+     "left": 564,
+     "right": 629,
+     "before": "?ydain",
+     "after": "chodyo"
+    },
+    {
+     "line": 10,
+     "left": 563,
+     "right": 632,
+     "before": "yqeeor",
+     "after": "qokain"
+    },
+    {
+     "line": 11,
+     "left": 559,
+     "right": 636,
+     "before": "archol",
+     "after": "ykeedy"
+    },
+    {
+     "line": 12,
+     "left": 553,
+     "right": 648,
+     "before": "okaram",
+     "after": "okarch"
+    },
+    {
+     "line": 13,
+     "left": 545,
+     "right": 661,
+     "before": "yokedy",
+     "after": "lchdyo"
+    }
+   ]
+  },
+  "BQMLFZZZLQ": {
+   "id": "BQMLFZZZLQ",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "AGGRFPJKCN": {
+   "id": "AGGRFPJKCN",
+   "unclear": false,
+   "recognised": false,
+   "skip": [
+    4
+   ],
+   "marks": []
+  },
+  "FDPQSXMBZV": {
+   "id": "FDPQSXMBZV",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "JEKFPZBZVS": {
+   "id": "JEKFPZBZVS",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "CLJNMCZXWN": {
+   "id": "CLJNMCZXWN",
+   "unclear": false,
+   "recognised": false,
+   "skip": [
+    5
+   ],
+   "marks": [
+    {
+     "line": 1,
+     "left": 712,
+     "right": 739,
+     "before": "nshors",
+     "after": "chorch"
+    },
+    {
+     "line": 2,
+     "left": 728,
+     "right": 738,
+     "before": "hydain",
+     "after": "daiino"
+    },
+    {
+     "line": 3,
+     "left": 727,
+     "right": 737,
+     "before": "orchor",
+     "after": "drchct"
+    },
+    {
+     "line": 4,
+     "left": 599,
+     "right": 631,
+     "before": "ysaldy",
+     "after": "odaiir"
+    },
+    {
+     "line": 4,
+     "left": 726,
+     "right": 737,
+     "before": "odaiir",
+     "after": "ykchyo"
+    },
+    {
+     "line": 6,
+     "left": 587,
+     "right": 655,
+     "before": "ychtal",
+     "after": "salyot"
+    },
+    {
+     "line": 6,
+     "left": 725,
+     "right": 736,
+     "before": "alsaly",
+     "after": "otorch"
+    },
+    {
+     "line": 7,
+     "left": 580,
+     "right": 675,
+     "before": "otchal",
+     "after": "sysaii"
+    },
+    {
+     "line": 7,
+     "left": 725,
+     "right": 736,
+     "before": "chalsy",
+     "after": "saiinc"
+    },
+    {
+     "line": 8,
+     "left": 578,
+     "right": 793,
+     "before": "ykeeyd",
+     "after": "chokee"
+    },
+    {
+     "line": 10,
+     "left": 733,
+     "right": 745,
+     "before": "yqotod",
+     "after": "shocph"
+    },
+    {
+     "line": 11,
+     "left": 733,
+     "right": 744,
+     "before": "cheain",
+     "after": "ctheyt"
+    },
+    {
+     "line": 12,
+     "left": 731,
+     "right": 743,
+     "before": "oteord",
+     "after": "cheyte"
+    },
+    {
+     "line": 13,
+     "left": 730,
+     "right": 742,
+     "before": "tchain",
+     "after": "chkeyt"
+    },
+    {
+     "line": 14,
+     "left": 729,
+     "right": 742,
+     "before": "ydaiin",
+     "after": "chokee"
+    },
+    {
+     "line": 15,
+     "left": 728,
+     "right": 741,
+     "before": "choreo",
+     "after": "s??ala"
+    },
+    {
+     "line": 16,
+     "left": 728,
+     "right": 741,
+     "before": "orokey",
+     "after": "otolod"
+    }
+   ]
+  },
+  "MDVXNKSJBT": {
+   "id": "MDVXNKSJBT",
+   "unclear": false,
+   "recognised": true,
+   "skip": [],
+   "marks": []
+  },
+  "LYKAEZTNAL": {
+   "id": "LYKAEZTNAL",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 655,
+     "right": 760,
+     "before": "nqotal",
+     "after": "dschee"
+    },
+    {
+     "line": 2,
+     "left": 661,
+     "right": 757,
+     "before": "iinchy",
+     "after": "qok?yd"
+    },
+    {
+     "line": 3,
+     "left": 666,
+     "right": 750,
+     "before": "tchody",
+     "after": "dchols"
+    },
+    {
+     "line": 4,
+     "left": 662,
+     "right": 762,
+     "before": "rshody",
+     "after": "oteoda"
+    },
+    {
+     "line": 5,
+     "left": 676,
+     "right": 752,
+     "before": "qockhy",
+     "after": "ykolot"
+    },
+    {
+     "line": 6,
+     "left": 668,
+     "right": 752,
+     "before": "otaiin",
+     "after": "otykol"
+    },
+    {
+     "line": 7,
+     "left": 678,
+     "right": 751,
+     "before": "orchod",
+     "after": "ycthol"
+    }
+   ]
+  },
+  "NUFHYGDHMY": {
+   "id": "NUFHYGDHMY",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 666,
+     "right": 806,
+     "before": "ydolds",
+     "after": "dlod"
+    },
+    {
+     "line": 2,
+     "left": 688,
+     "right": 777,
+     "before": "cheo?y",
+     "after": "eeoldy"
+    },
+    {
+     "line": 3,
+     "left": 691,
+     "right": 774,
+     "before": "odaiin",
+     "after": "oara?"
+    },
+    {
+     "line": 4,
+     "left": 689,
+     "right": 776,
+     "before": "incthy",
+     "after": "choaii"
+    },
+    {
+     "line": 5,
+     "left": 695,
+     "right": 769,
+     "before": "choiin",
+     "after": "chodai"
+    }
+   ]
+  },
+  "TEDMUCRPCV": {
+   "id": "TEDMUCRPCV",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "HLMADPUMAF": {
+   "id": "HLMADPUMAF",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 475,
+     "right": 495,
+     "before": "otchal",
+     "after": "ypchai"
+    },
+    {
+     "line": 2,
+     "left": 254,
+     "right": 375,
+     "before": "rchory",
+     "after": "chkars"
+    },
+    {
+     "line": 2,
+     "left": 467,
+     "right": 498,
+     "before": "chkars",
+     "after": "shorct"
+    },
+    {
+     "line": 3,
+     "left": 241,
+     "right": 382,
+     "before": "otaiin",
+     "after": "cthyyc"
+    },
+    {
+     "line": 3,
+     "left": 471,
+     "right": 493,
+     "before": "ncthyy",
+     "after": "chorch"
+    },
+    {
+     "line": 3,
+     "left": 648,
+     "right": 684,
+     "before": "chyydy",
+     "after": "chaiin"
+    },
+    {
+     "line": 4,
+     "left": 258,
+     "right": 368,
+     "before": "haiidy",
+     "after": "chtodd"
+    },
+    {
+     "line": 4,
+     "left": 472,
+     "right": 489,
+     "before": "htoddy",
+     "after": "cthyda"
+    },
+    {
+     "line": 4,
+     "left": 625,
+     "right": 655,
+     "before": "hydals",
+     "after": "chokai"
+    },
+    {
+     "line": 5,
+     "left": 300,
+     "right": 349,
+     "before": "choral",
+     "after": "shodai"
+    },
+    {
+     "line": 5,
+     "left": 473,
+     "right": 488,
+     "before": "odaiin",
+     "after": "cholda"
+    },
+    {
+     "line": 5,
+     "left": 599,
+     "right": 620,
+     "before": "holdan",
+     "after": "ytchai"
+    },
+    {
+     "line": 6,
+     "left": 328,
+     "right": 360,
+     "before": "ndaind",
+     "after": "dkolso"
+    },
+    {
+     "line": 6,
+     "left": 474,
+     "right": 487,
+     "before": "kolsor",
+     "after": "otoldy"
+    },
+    {
+     "line": 6,
+     "left": 572,
+     "right": 594,
+     "before": "otoldy",
+     "after": "dchold"
+    },
+    {
+     "line": 7,
+     "left": 348,
+     "right": 365,
+     "before": "daiiny",
+     "after": "cholda"
+    },
+    {
+     "line": 8,
+     "left": 551,
+     "right": 618,
+     "before": "fodain",
+     "after": "ykshol"
+    },
+    {
+     "line": 9,
+     "left": 563,
+     "right": 611,
+     "before": "kodyso",
+     "after": "cholyk"
+    },
+    {
+     "line": 10,
+     "left": 564,
+     "right": 603,
+     "before": "ydaiin",
+     "after": "ctheyk"
+    },
+    {
+     "line": 11,
+     "left": 565,
+     "right": 594,
+     "before": "handan",
+     "after": "olsaii"
+    },
+    {
+     "line": 12,
+     "left": 565,
+     "right": 589,
+     "before": "anchan",
+     "after": "saiinc"
+    }
+   ]
+  },
+  "GAUHBXQATZ": {
+   "id": "GAUHBXQATZ",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 557,
+     "right": 705,
+     "before": "chckhy",
+     "after": "otolda"
+    },
+    {
+     "line": 2,
+     "left": 567,
+     "right": 692,
+     "before": "qoaiin",
+     "after": "okeedy"
+    },
+    {
+     "line": 3,
+     "left": 581,
+     "right": 681,
+     "before": "lchedy",
+     "after": "charai"
+    },
+    {
+     "line": 4,
+     "left": 593,
+     "right": 673,
+     "before": "ykaral",
+     "after": "ychedy"
+    },
+    {
+     "line": 5,
+     "left": 608,
+     "right": 655,
+     "before": "ainody",
+     "after": "daiinc"
+    },
+    {
+     "line": 7,
+     "left": 546,
+     "right": 620,
+     "before": "yorair",
+     "after": "??keed"
+    },
+    {
+     "line": 8,
+     "left": 564,
+     "right": 597,
+     "before": "karqol",
+     "after": "otarch"
+    },
+    {
+     "line": 9,
+     "left": 569,
+     "right": 593,
+     "before": "cheyor",
+     "after": "oraiin"
+    },
+    {
+     "line": 10,
+     "left": 569,
+     "right": 588,
+     "before": "iinoky",
+     "after": "ykaiin"
+    },
+    {
+     "line": 11,
+     "left": 569,
+     "right": 587,
+     "before": "hyoldy",
+     "after": "aiinok"
+    },
+    {
+     "line": 12,
+     "left": 568,
+     "right": 588,
+     "before": "echysl",
+     "after": "aranod"
+    }
+   ]
+  },
+  "XAGBECXPQW": {
+   "id": "XAGBECXPQW",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "JKYJBHYADX": {
+   "id": "JKYJBHYADX",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "EBEBWPCRFD": {
+   "id": "EBEBWPCRFD",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 8,
+     "left": 714,
+     "right": 764,
+     "before": "eycthy",
+     "after": "ytodao"
+    }
+   ]
+  },
+  "EACKGVQSLZ": {
+   "id": "EACKGVQSLZ",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 616,
+     "right": 730,
+     "before": "insaly",
+     "after": "sholct"
+    },
+    {
+     "line": 2,
+     "left": 622,
+     "right": 754,
+     "before": "aiindy",
+     "after": "alchai"
+    },
+    {
+     "line": 3,
+     "left": 612,
+     "right": 742,
+     "before": "olchey",
+     "after": "cthods"
+    },
+    {
+     "line": 4,
+     "left": 625,
+     "right": 733,
+     "before": "taldol",
+     "after": "ytorda"
+    },
+    {
+     "line": 5,
+     "left": 632,
+     "right": 725,
+     "before": "shordy",
+     "after": "otchor"
+    },
+    {
+     "line": 6,
+     "left": 619,
+     "right": 638,
+     "before": "arsh?l",
+     "after": "sychyd"
+    },
+    {
+     "line": 6,
+     "left": 679,
+     "right": 731,
+     "before": "sh?lsy",
+     "after": "chydar"
+    },
+    {
+     "line": 7,
+     "left": 621,
+     "right": 723,
+     "before": "rchyky",
+     "after": "chodal"
+    },
+    {
+     "line": 8,
+     "left": 604,
+     "right": 618,
+     "before": "taiind",
+     "after": "darsor"
+    },
+    {
+     "line": 8,
+     "left": 675,
+     "right": 685,
+     "before": "inddar",
+     "after": "sorsho"
+    },
+    {
+     "line": 9,
+     "left": 598,
+     "right": 742,
+     "before": "indchy",
+     "after": "daiin"
+    }
+   ]
+  },
+  "UKBPUPLPFN": {
+   "id": "UKBPUPLPFN",
+   "unclear": false,
+   "recognised": false,
+   "skip": [
+    4,
+    5
+   ],
+   "marks": [
+    {
+     "line": 1,
+     "left": 436,
+     "right": 511,
+     "before": "cphedy",
+     "after": "opcheo"
+    },
+    {
+     "line": 2,
+     "left": 444,
+     "right": 525,
+     "before": "khodar",
+     "after": "soctho"
+    },
+    {
+     "line": 3,
+     "left": 469,
+     "right": 527,
+     "before": "orsaly",
+     "after": "ytchey"
+    },
+    {
+     "line": 6,
+     "left": 560,
+     "right": 574,
+     "before": "kcheol",
+     "after": "she?kc"
+    },
+    {
+     "line": 7,
+     "left": 555,
+     "right": 570,
+     "before": "ychety",
+     "after": "sord??"
+    },
+    {
+     "line": 8,
+     "left": 549,
+     "right": 568,
+     "before": "rsaiin",
+     "after": "okeadc"
+    },
+    {
+     "line": 9,
+     "left": 544,
+     "right": 578,
+     "before": "cthors",
+     "after": "sshoch"
+    },
+    {
+     "line": 10,
+     "left": 544,
+     "right": 578,
+     "before": "koroky",
+     "after": "ytchol"
+    },
+    {
+     "line": 11,
+     "left": 537,
+     "right": 580,
+     "before": "hordam",
+     "after": "olshoc"
+    }
+   ]
+  },
+  "HGBGGABEJG": {
+   "id": "HGBGGABEJG",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "QPCBQUXEEC": {
+   "id": "QPCBQUXEEC",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "LQBGTTGUUW": {
+   "id": "LQBGTTGUUW",
+   "unclear": false,
+   "recognised": true,
+   "skip": [],
+   "marks": [
+    {
+     "line": 3,
+     "left": 713,
+     "right": 760,
+     "before": "hyokor",
+     "after": "sychol"
+    },
+    {
+     "line": 4,
+     "left": 694,
+     "right": 781,
+     "before": "yokody",
+     "after": "ykody"
+    }
+   ]
+  },
+  "SDGAAPVQEJ": {
+   "id": "SDGAAPVQEJ",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "ZEZFQTTWAY": {
+   "id": "ZEZFQTTWAY",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 321,
+     "right": 358,
+     "before": "???o??",
+     "after": "???o??"
+    },
+    {
+     "line": 2,
+     "left": 208,
+     "right": 232,
+     "before": "o?oo?o",
+     "after": "????o?"
+    },
+    {
+     "line": 2,
+     "left": 409,
+     "right": 452,
+     "before": "?????o",
+     "after": "??o???"
+    },
+    {
+     "line": 2,
+     "left": 572,
+     "right": 629,
+     "before": "??o???",
+     "after": "????oo"
+    },
+    {
+     "line": 11,
+     "left": 369,
+     "right": 412,
+     "before": "oo????",
+     "after": "????oo"
+    },
+    {
+     "line": 14,
+     "left": 309,
+     "right": 360,
+     "before": "o??oo?",
+     "after": "????o?"
+    },
+    {
+     "line": 19,
+     "left": 209,
+     "right": 244,
+     "before": "?o???o",
+     "after": "?o?o??"
+    },
+    {
+     "line": 19,
+     "left": 569,
+     "right": 594,
+     "before": "?o????",
+     "after": "???o?o"
+    },
+    {
+     "line": 24,
+     "left": 304,
+     "right": 354,
+     "before": "??????",
+     "after": "?oooo?"
+    },
+    {
+     "line": 27,
+     "left": 213,
+     "right": 259,
+     "before": "???oo?",
+     "after": "??o???"
+    },
+    {
+     "line": 28,
+     "left": 339,
+     "right": 390,
+     "before": "?oo???",
+     "after": "????o?"
+    },
+    {
+     "line": 30,
+     "left": 494,
+     "right": 550,
+     "before": "?o?oo?",
+     "after": "o?????"
+    },
+    {
+     "line": 31,
+     "left": 268,
+     "right": 323,
+     "before": "??????",
+     "after": "ooo???"
+    },
+    {
+     "line": 31,
+     "left": 462,
+     "right": 484,
+     "before": "o???o?",
+     "after": "o??o??"
+    },
+    {
+     "line": 31,
+     "left": 671,
+     "right": 701,
+     "before": "??????",
+     "after": "??????"
+    },
+    {
+     "line": 32,
+     "left": 221,
+     "right": 259,
+     "before": "?oo???",
+     "after": "??ooo?"
+    },
+    {
+     "line": 32,
+     "left": 382,
+     "right": 429,
+     "before": "??ooo?",
+     "after": "?o?o?o"
+    },
+    {
+     "line": 32,
+     "left": 599,
+     "right": 640,
+     "before": "?oo???",
+     "after": "???ooo"
+    },
+    {
+     "line": 34,
+     "left": 239,
+     "right": 284,
+     "before": "????oo",
+     "after": "???o?o"
+    },
+    {
+     "line": 34,
+     "left": 454,
+     "right": 493,
+     "before": "o?oo?o",
+     "after": "o?????"
+    },
+    {
+     "line": 37,
+     "left": 201,
+     "right": 237,
+     "before": "?????o",
+     "after": "oo?o??"
+    },
+    {
+     "line": 40,
+     "left": 259,
+     "right": 287,
+     "before": "??oo??",
+     "after": "???o??"
+    },
+    {
+     "line": 40,
+     "left": 434,
+     "right": 466,
+     "before": "?o??oo",
+     "after": "??o?o?"
+    },
+    {
+     "line": 40,
+     "left": 648,
+     "right": 699,
+     "before": "o??o??",
+     "after": "?o??o?"
+    },
+    {
+     "line": 41,
+     "left": 518,
+     "right": 549,
+     "before": "oo?o??",
+     "after": "?????o"
+    },
+    {
+     "line": 43,
+     "left": 342,
+     "right": 372,
+     "before": "??o??o",
+     "after": "??o?oo"
+    },
+    {
+     "line": 44,
+     "left": 228,
+     "right": 256,
+     "before": "??????",
+     "after": "?????o"
+    },
+    {
+     "line": 44,
+     "left": 394,
+     "right": 416,
+     "before": "???o?o",
+     "after": "????oo"
+    },
+    {
+     "line": 44,
+     "left": 602,
+     "right": 628,
+     "before": "ooo???",
+     "after": "??????"
+    }
+   ]
+  },
+  "LAEULCQAAJ": {
+   "id": "LAEULCQAAJ",
+   "unclear": false,
+   "recognised": false,
+   "skip": [
+    5
+   ],
+   "marks": [
+    {
+     "line": 1,
+     "left": 347,
+     "right": 600,
+     "before": "?daiin",
+     "after": "ydainc"
+    },
+    {
+     "line": 1,
+     "left": 777,
+     "right": 795,
+     "before": "eydor?",
+     "after": "shekyo"
+    },
+    {
+     "line": 2,
+     "left": 355,
+     "right": 540,
+     "before": "da?ydy",
+     "after": "okyo?a"
+    },
+    {
+     "line": 2,
+     "left": 594,
+     "right": 605,
+     "before": "ydyoky",
+     "after": "o?arda"
+    },
+    {
+     "line": 2,
+     "left": 772,
+     "right": 787,
+     "before": "inchdy",
+     "after": "y?amo?"
+    },
+    {
+     "line": 3,
+     "left": 362,
+     "right": 516,
+     "before": "ckhydy",
+     "after": "dykyct"
+    },
+    {
+     "line": 3,
+     "left": 598,
+     "right": 609,
+     "before": "dydyky",
+     "after": "cthdyo"
+    },
+    {
+     "line": 3,
+     "left": 764,
+     "right": 782,
+     "before": "okydam",
+     "after": "okaldy"
+    },
+    {
+     "line": 4,
+     "left": 376,
+     "right": 488,
+     "before": "hdydar",
+     "after": "qokalc"
+    },
+    {
+     "line": 4,
+     "left": 604,
+     "right": 615,
+     "before": "kalchd",
+     "after": "otodyc"
+    },
+    {
+     "line": 4,
+     "left": 759,
+     "right": 778,
+     "before": "ychedy",
+     "after": "ykedyd"
+    },
+    {
+     "line": 6,
+     "left": 612,
+     "right": 624,
+     "before": "dyordy",
+     "after": "okalch"
+    },
+    {
+     "line": 7,
+     "left": 618,
+     "right": 629,
+     "before": "iinoky",
+     "after": "cheoro"
+    },
+    {
+     "line": 7,
+     "left": 741,
+     "right": 760,
+     "before": "rolain",
+     "after": "chdysh"
+    },
+    {
+     "line": 8,
+     "left": 622,
+     "right": 634,
+     "before": "edychy",
+     "after": "daindy"
+    },
+    {
+     "line": 8,
+     "left": 736,
+     "right": 755,
+     "before": "indydy",
+     "after": "dalain"
+    },
+    {
+     "line": 9,
+     "left": 627,
+     "right": 639,
+     "before": "chckhy",
+     "after": "alaino"
+    },
+    {
+     "line": 9,
+     "left": 732,
+     "right": 751,
+     "before": "yalain",
+     "after": "okaind"
+    }
+   ]
+  },
+  "EVBBPERNGW": {
+   "id": "EVBBPERNGW",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "BTDTYPMPEQ": {
+   "id": "BTDTYPMPEQ",
+   "unclear": false,
+   "recognised": true,
+   "skip": [],
+   "marks": [
+    {
+     "line": 4,
+     "left": 550,
+     "right": 677,
+     "before": "nopyd?",
+     "after": "eoyypc"
+    },
+    {
+     "line": 5,
+     "left": 560,
+     "right": 670,
+     "before": "phordy",
+     "after": "daiino"
+    },
+    {
+     "line": 7,
+     "left": 469,
+     "right": 565,
+     "before": "?cphey",
+     "after": "dshopc"
+    },
+    {
+     "line": 7,
+     "left": 617,
+     "right": 624,
+     "before": "heydsh",
+     "after": "opchol"
+    }
+   ]
+  },
+  "CNFKEYCEUN": {
+   "id": "CNFKEYCEUN",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "LFEWHGCUBZ": {
+   "id": "LFEWHGCUBZ",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 9,
+     "left": 571,
+     "right": 695,
+     "before": "oiinsy",
+     "after": "sho?yd"
+    },
+    {
+     "line": 10,
+     "left": 587,
+     "right": 694,
+     "before": "ordydy",
+     "after": "okched"
+    },
+    {
+     "line": 11,
+     "left": 590,
+     "right": 691,
+     "before": "a?qoty",
+     "after": "ykeeyk"
+    },
+    {
+     "line": 12,
+     "left": 591,
+     "right": 688,
+     "before": "tchyky",
+     "after": "chodar"
+    }
+   ]
+  },
+  "LEMJEJLRJE": {
+   "id": "LEMJEJLRJE",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "LHQCYTJNNG": {
+   "id": "LHQCYTJNNG",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 385,
+     "right": 427,
+     "before": "shckhy",
+     "after": "okeeol"
+    },
+    {
+     "line": 2,
+     "left": 383,
+     "right": 429,
+     "before": "kaindy",
+     "after": "qokeed"
+    },
+    {
+     "line": 3,
+     "left": 389,
+     "right": 424,
+     "before": "qokary",
+     "after": "sorkai"
+    },
+    {
+     "line": 4,
+     "left": 390,
+     "right": 424,
+     "before": "eeyrdy",
+     "after": "oteeyq"
+    },
+    {
+     "line": 5,
+     "left": 395,
+     "right": 420,
+     "before": "yqokar",
+     "after": "cthorc"
+    }
+   ]
+  },
+  "PDYZVRERCZ": {
+   "id": "PDYZVRERCZ",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "UEPMYSEQTX": {
+   "id": "UEPMYSEQTX",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 9,
+     "left": 649,
+     "right": 729,
+     "before": "yk??dy",
+     "after": "otaiin"
+    },
+    {
+     "line": 10,
+     "left": 606,
+     "right": 751,
+     "before": "roeedy",
+     "after": "ykeeod"
+    }
+   ]
+  },
+  "SWMLGZKWXV": {
+   "id": "SWMLGZKWXV",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "LBQUQDEAKC": {
+   "id": "LBQUQDEAKC",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "HLZDQWQTCT": {
+   "id": "HLZDQWQTCT",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "XNSFXMTRXK": {
+   "id": "XNSFXMTRXK",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 9,
+     "left": 514,
+     "right": 558,
+     "before": "shedar",
+     "after": "okeedy"
+    }
+   ]
+  },
+  "YEZDFHZEDR": {
+   "id": "YEZDFHZEDR",
+   "unclear": false,
+   "recognised": false,
+   "skip": [
+    9
+   ],
+   "marks": [
+    {
+     "line": 8,
+     "left": 627,
+     "right": 666,
+     "before": "ykchys",
+     "after": "dirokc"
+    },
+    {
+     "line": 10,
+     "left": 323,
+     "right": 392,
+     "before": "?kchys",
+     "after": "yteai?"
+    },
+    {
+     "line": 10,
+     "left": 607,
+     "right": 675,
+     "before": "chardy",
+     "after": "dalyka"
+    }
+   ]
+  },
+  "EMWYGQGJCP": {
+   "id": "EMWYGQGJCP",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "YLBSCHBUQY": {
+   "id": "YLBSCHBUQY",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "YTCPDAWCUM": {
+   "id": "YTCPDAWCUM",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 6,
+     "left": 539,
+     "right": 558,
+     "before": "eeoldy",
+     "after": "otysho"
+    },
+    {
+     "line": 6,
+     "left": 751,
+     "right": 770,
+     "before": "rqotyd",
+     "after": "daiino"
+    },
+    {
+     "line": 7,
+     "left": 546,
+     "right": 564,
+     "before": "keeory",
+     "after": "deeyko"
+    },
+    {
+     "line": 7,
+     "left": 744,
+     "right": 762,
+     "before": "ydaiin",
+     "after": "shon"
+    },
+    {
+     "line": 8,
+     "left": 557,
+     "right": 575,
+     "before": "inykol",
+     "after": "okeeyo"
+    },
+    {
+     "line": 8,
+     "left": 732,
+     "right": 750,
+     "before": "yokald",
+     "after": "dykaii"
+    },
+    {
+     "line": 9,
+     "left": 575,
+     "right": 598,
+     "before": "orykal",
+     "after": "yeeoty"
+    },
+    {
+     "line": 9,
+     "left": 717,
+     "right": 737,
+     "before": "eeotyl",
+     "after": "shoqoc"
+    }
+   ]
+  },
+  "WNGSVXAFAZ": {
+   "id": "WNGSVXAFAZ",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 3,
+     "left": 219,
+     "right": 275,
+     "before": "??????",
+     "after": "?o????"
+    },
+    {
+     "line": 6,
+     "left": 498,
+     "right": 526,
+     "before": "????o?",
+     "after": "????o?"
+    },
+    {
+     "line": 8,
+     "left": 334,
+     "right": 375,
+     "before": "??????",
+     "after": "????o?"
+    },
+    {
+     "line": 10,
+     "left": 228,
+     "right": 269,
+     "before": "?????o",
+     "after": "??????"
+    },
+    {
+     "line": 10,
+     "left": 445,
+     "right": 476,
+     "before": "?????o",
+     "after": "??????"
+    },
+    {
+     "line": 10,
+     "left": 677,
+     "right": 706,
+     "before": "?o????",
+     "after": "?o????"
+    },
+    {
+     "line": 11,
+     "left": 175,
+     "right": 200,
+     "before": "??????",
+     "after": "??????"
+    },
+    {
+     "line": 11,
+     "left": 518,
+     "right": 551,
+     "before": "?o?o??",
+     "after": "??????"
+    },
+    {
+     "line": 12,
+     "left": 324,
+     "right": 372,
+     "before": "??????",
+     "after": "??????"
+    },
+    {
+     "line": 12,
+     "left": 534,
+     "right": 561,
+     "before": "??????",
+     "after": "??????"
+    },
+    {
+     "line": 13,
+     "left": 211,
+     "right": 261,
+     "before": "o?????",
+     "after": "??????"
+    },
+    {
+     "line": 15,
+     "left": 377,
+     "right": 413,
+     "before": "??????",
+     "after": "?o?o??"
+    },
+    {
+     "line": 22,
+     "left": 227,
+     "right": 283,
+     "before": "??????",
+     "after": "??o??o"
+    }
+   ]
+  },
+  "FQCPLSRQXJ": {
+   "id": "FQCPLSRQXJ",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "SQSLXRNBBW": {
+   "id": "SQSLXRNBBW",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 14,
+     "left": 390,
+     "right": 398,
+     "before": "ii?dal",
+     "after": "c?hoda"
+    },
+    {
+     "line": 14,
+     "left": 468,
+     "right": 475,
+     "before": "?hodal",
+     "after": "saldai"
+    },
+    {
+     "line": 15,
+     "left": 395,
+     "right": 404,
+     "before": "araldy",
+     "after": "otal"
+    }
+   ]
+  },
+  "WTEZLPWWJP": {
+   "id": "WTEZLPWWJP",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "ZHYLHBPTWK": {
+   "id": "ZHYLHBPTWK",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "HHRJLBQMQA": {
+   "id": "HHRJLBQMQA",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 595,
+     "right": 599,
+     "before": "yqotey",
+     "after": "daiinc"
+    },
+    {
+     "line": 2,
+     "left": 548,
+     "right": 559,
+     "before": "chaiin",
+     "after": "ascho?"
+    },
+    {
+     "line": 2,
+     "left": 596,
+     "right": 614,
+     "before": "aiinas",
+     "after": "cho?ai"
+    },
+    {
+     "line": 3,
+     "left": 548,
+     "right": 653,
+     "before": "otaiin",
+     "after": "daiins"
+    }
+   ]
+  },
+  "HAWXMKHSME": {
+   "id": "HAWXMKHSME",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "UEVVWULSJR": {
+   "id": "UEVVWULSJR",
+   "unclear": false,
+   "recognised": false,
+   "skip": [
+    2
+   ],
+   "marks": []
+  },
+  "EEMDHZZNZC": {
+   "id": "EEMDHZZNZC",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 489,
+     "right": 515,
+     "before": "eyqoko",
+     "after": "cheyqo"
+    },
+    {
+     "line": 2,
+     "left": 484,
+     "right": 529,
+     "before": "osdord",
+     "after": "dch?yk"
+    },
+    {
+     "line": 3,
+     "left": 481,
+     "right": 539,
+     "before": "nsheey",
+     "after": "otche?"
+    },
+    {
+     "line": 4,
+     "left": 479,
+     "right": 548,
+     "before": "ydaiin",
+     "after": "ych?yk"
+    },
+    {
+     "line": 5,
+     "left": 268,
+     "right": 304,
+     "before": "oaiin",
+     "after": "otaiin"
+    },
+    {
+     "line": 6,
+     "left": 548,
+     "right": 633,
+     "before": "hkordy",
+     "after": "otchos"
+    },
+    {
+     "line": 7,
+     "left": 546,
+     "right": 570,
+     "before": "rdaiin",
+     "after": "shodyc"
+    },
+    {
+     "line": 8,
+     "left": 544,
+     "right": 569,
+     "before": "qokchy",
+     "after": "chorkc"
+    },
+    {
+     "line": 9,
+     "left": 542,
+     "right": 567,
+     "before": "rcthee",
+     "after": "shcthy"
+    }
+   ]
+  },
+  "HBETEHCUTB": {
+   "id": "HBETEHCUTB",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "ATQXZWGVFS": {
+   "id": "ATQXZWGVFS",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "ERSJRXYWUV": {
+   "id": "ERSJRXYWUV",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 536,
+     "right": 724,
+     "before": "??ckhy",
+     "after": "octhar"
+    },
+    {
+     "line": 2,
+     "left": 533,
+     "right": 738,
+     "before": "aiindy",
+     "after": "cholda"
+    },
+    {
+     "line": 3,
+     "left": 539,
+     "right": 736,
+     "before": "choldy",
+     "after": "ytchar"
+    },
+    {
+     "line": 7,
+     "left": 470,
+     "right": 510,
+     "before": "ydoldy",
+     "after": "doldai"
+    },
+    {
+     "line": 8,
+     "left": 474,
+     "right": 549,
+     "before": "okaldy",
+     "after": "dary"
+    }
+   ]
+  },
+  "GFEETYSAJV": {
+   "id": "GFEETYSAJV",
+   "unclear": false,
+   "recognised": true,
+   "skip": [],
+   "marks": [
+    {
+     "line": 9,
+     "left": 304,
+     "right": 466,
+     "before": "keeedy",
+     "after": "ykeeyk"
+    },
+    {
+     "line": 10,
+     "left": 269,
+     "right": 497,
+     "before": "lkaiin",
+     "after": "otalko"
+    }
+   ]
+  },
+  "LJZVBHFCHT": {
+   "id": "LJZVBHFCHT",
+   "unclear": false,
+   "recognised": true,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 391,
+     "right": 616,
+     "before": "aiinol",
+     "after": "oltche"
+    },
+    {
+     "line": 2,
+     "left": 425,
+     "right": 585,
+     "before": "orochy",
+     "after": "dcholk"
+    },
+    {
+     "line": 3,
+     "left": 425,
+     "right": 540,
+     "before": "heychy",
+     "after": "dkshey"
+    },
+    {
+     "line": 4,
+     "left": 424,
+     "right": 540,
+     "before": "airdam",
+     "after": "sochey"
+    },
+    {
+     "line": 5,
+     "left": 466,
+     "right": 538,
+     "before": "c?hoal",
+     "after": "darche"
+    },
+    {
+     "line": 6,
+     "left": 503,
+     "right": 538,
+     "before": "olokal",
+     "after": "dolche"
+    },
+    {
+     "line": 7,
+     "left": 515,
+     "right": 537,
+     "before": "lcthey",
+     "after": "ykoldo"
+    },
+    {
+     "line": 8,
+     "left": 514,
+     "right": 537,
+     "before": "cholky",
+     "after": "cholct"
+    },
+    {
+     "line": 9,
+     "left": 513,
+     "right": 536,
+     "before": "lkydar",
+     "after": "sholdc"
+    },
+    {
+     "line": 10,
+     "left": 512,
+     "right": 535,
+     "before": "lchody",
+     "after": "schody"
+    }
+   ]
+  },
+  "RLEPAAKMKL": {
+   "id": "RLEPAAKMKL",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "URRWFMKPAH": {
+   "id": "URRWFMKPAH",
+   "unclear": false,
+   "recognised": true,
+   "skip": [],
+   "marks": []
+  },
+  "KTPMPHEYMM": {
+   "id": "KTPMPHEYMM",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 600,
+     "right": 762,
+     "before": "eyotdy",
+     "after": "sorsho"
+    },
+    {
+     "line": 2,
+     "left": 606,
+     "right": 760,
+     "before": "oteeyd",
+     "after": "dshory"
+    },
+    {
+     "line": 3,
+     "left": 624,
+     "right": 753,
+     "before": "tchyky",
+     "after": "ytchol"
+    },
+    {
+     "line": 4,
+     "left": 473,
+     "right": 555,
+     "before": "kyqoky",
+     "after": "saiino"
+    },
+    {
+     "line": 4,
+     "left": 636,
+     "right": 743,
+     "before": "ysaiin",
+     "after": "odaiin"
+    },
+    {
+     "line": 10,
+     "left": 425,
+     "right": 575,
+     "before": "daiins",
+     "after": "orytal"
+    }
+   ]
+  },
+  "BKBDRXCUTF": {
+   "id": "BKBDRXCUTF",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "SCDBLRUZTJ": {
+   "id": "SCDBLRUZTJ",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "MTKNPSQHFS": {
+   "id": "MTKNPSQHFS",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 15,
+     "left": 706,
+     "right": 733,
+     "before": "otchom",
+     "after": "oporar"
+    },
+    {
+     "line": 16,
+     "left": 710,
+     "right": 736,
+     "before": "ldaiin",
+     "after": "soleey"
+    },
+    {
+     "line": 18,
+     "left": 701,
+     "right": 735,
+     "before": "olqoty",
+     "after": "otolom"
+    },
+    {
+     "line": 19,
+     "left": 686,
+     "right": 718,
+     "before": "osaiin",
+     "after": "chorct"
+    }
+   ]
+  },
+  "MDPWVNYCJB": {
+   "id": "MDPWVNYCJB",
+   "unclear": false,
+   "recognised": false,
+   "skip": [
+    4
+   ],
+   "marks": [
+    {
+     "line": 9,
+     "left": 812,
+     "right": 849,
+     "before": "okeedy",
+     "after": "okolol"
+    },
+    {
+     "line": 13,
+     "left": 598,
+     "right": 614,
+     "before": "ldaiin",
+     "after": "okoly"
+    },
+    {
+     "line": 14,
+     "left": 602,
+     "right": 618,
+     "before": "chokol",
+     "after": "ykey"
+    },
+    {
+     "line": 15,
+     "left": 604,
+     "right": 620,
+     "before": "ololal",
+     "after": "okeol"
+    },
+    {
+     "line": 16,
+     "left": 605,
+     "right": 622,
+     "before": "inqoky",
+     "after": "olaldy"
+    },
+    {
+     "line": 17,
+     "left": 606,
+     "right": 623,
+     "before": "aiidal",
+     "after": "aiidai"
+    },
+    {
+     "line": 18,
+     "left": 608,
+     "right": 624,
+     "before": "raloly",
+     "after": "ykeolo"
+    }
+   ]
+  },
+  "TSQSRXLHLF": {
+   "id": "TSQSRXLHLF",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 3,
+     "left": 502,
+     "right": 552,
+     "before": "yytors",
+     "after": "otaiin"
+    },
+    {
+     "line": 4,
+     "left": 495,
+     "right": 556,
+     "before": "kytyd?",
+     "after": "daiinc"
+    }
+   ]
+  },
+  "SSXTTAAGTT": {
+   "id": "SSXTTAAGTT",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "LMQSCDDQXD": {
+   "id": "LMQSCDDQXD",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "GJJVZNDZTX": {
+   "id": "GJJVZNDZTX",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 718,
+     "right": 753,
+     "before": "khyshy",
+     "after": "choshy"
+    },
+    {
+     "line": 2,
+     "left": 709,
+     "right": 748,
+     "before": "cthol?",
+     "after": "ykchor"
+    },
+    {
+     "line": 3,
+     "left": 705,
+     "right": 730,
+     "before": "ytaiin",
+     "after": "?sheok"
+    },
+    {
+     "line": 4,
+     "left": 695,
+     "right": 707,
+     "before": "ycthor",
+     "after": "shotsh"
+    },
+    {
+     "line": 5,
+     "left": 587,
+     "right": 624,
+     "before": "shotey",
+     "after": "chshys"
+    },
+    {
+     "line": 5,
+     "left": 689,
+     "right": 702,
+     "before": "ychshy",
+     "after": "shy"
+    },
+    {
+     "line": 6,
+     "left": 598,
+     "right": 627,
+     "before": "ncthod",
+     "after": "darchc"
+    },
+    {
+     "line": 6,
+     "left": 689,
+     "right": 699,
+     "before": "hoddar",
+     "after": "chchod"
+    },
+    {
+     "line": 6,
+     "left": 731,
+     "right": 804,
+     "before": "ddarch",
+     "after": "chody"
+    },
+    {
+     "line": 7,
+     "left": 590,
+     "right": 636,
+     "before": "aiindy",
+     "after": "chdych"
+    },
+    {
+     "line": 7,
+     "left": 687,
+     "right": 714,
+     "before": "dychdy",
+     "after": "chocth"
+    },
+    {
+     "line": 8,
+     "left": 595,
+     "right": 630,
+     "before": "ydaiin",
+     "after": "chcthc"
+    },
+    {
+     "line": 8,
+     "left": 685,
+     "right": 696,
+     "before": "nchcth",
+     "after": "chycth"
+    },
+    {
+     "line": 9,
+     "left": 609,
+     "right": 618,
+     "before": "iincho",
+     "after": "y?ee?o"
+    },
+    {
+     "line": 9,
+     "left": 683,
+     "right": 694,
+     "before": "oy?ee?",
+     "after": "oaiin"
+    },
+    {
+     "line": 10,
+     "left": 490,
+     "right": 551,
+     "before": "iinchy",
+     "after": "cthchy"
+    },
+    {
+     "line": 10,
+     "left": 604,
+     "right": 615,
+     "before": "chycth",
+     "after": "chydch"
+    },
+    {
+     "line": 10,
+     "left": 681,
+     "right": 732,
+     "before": "thchyd",
+     "after": "chykar"
+    },
+    {
+     "line": 11,
+     "left": 505,
+     "right": 565,
+     "before": "rocthy",
+     "after": "darchy"
+    },
+    {
+     "line": 11,
+     "left": 606,
+     "right": 617,
+     "before": "thydar",
+     "after": "chykot"
+    },
+    {
+     "line": 11,
+     "left": 681,
+     "right": 729,
+     "before": "archyk",
+     "after": "otody"
+    }
+   ]
+  },
+  "TCSLMRGEZA": {
+   "id": "TCSLMRGEZA",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 496,
+     "right": 520,
+     "before": "?y?yoo",
+     "after": "?ooay?"
+    },
+    {
+     "line": 2,
+     "left": 333,
+     "right": 379,
+     "before": "?ooo??",
+     "after": "oo??ao"
+    },
+    {
+     "line": 4,
+     "left": 172,
+     "right": 198,
+     "before": "????ya",
+     "after": "o?o?aa"
+    },
+    {
+     "line": 4,
+     "left": 557,
+     "right": 601,
+     "before": "???y??",
+     "after": "oaaa?a"
+    },
+    {
+     "line": 11,
+     "left": 186,
+     "right": 242,
+     "before": "ao?oo?",
+     "after": "a?yaoa"
+    },
+    {
+     "line": 15,
+     "left": 381,
+     "right": 429,
+     "before": "ya?oya",
+     "after": "oy??o?"
+    },
+    {
+     "line": 15,
+     "left": 613,
+     "right": 641,
+     "before": "o????a",
+     "after": "yo??o?"
+    },
+    {
+     "line": 17,
+     "left": 486,
+     "right": 512,
+     "before": "a?oay?",
+     "after": "a???y?"
+    },
+    {
+     "line": 19,
+     "left": 575,
+     "right": 629,
+     "before": "yyo???",
+     "after": "?oo???"
+    },
+    {
+     "line": 21,
+     "left": 210,
+     "right": 263,
+     "before": "ao????",
+     "after": "???oo?"
+    }
+   ]
+  },
+  "ECHYBXHHLB": {
+   "id": "ECHYBXHHLB",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 8,
+     "left": 482,
+     "right": 489,
+     "before": "rdaiin",
+     "after": "okshod"
+    },
+    {
+     "line": 8,
+     "left": 669,
+     "right": 718,
+     "before": "ydaiin",
+     "after": "daldai"
+    },
+    {
+     "line": 9,
+     "left": 460,
+     "right": 522,
+     "before": "thold?",
+     "after": "dchckh"
+    }
+   ]
+  },
+  "ZUWYUZGBVQ": {
+   "id": "ZUWYUZGBVQ",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 322,
+     "right": 369,
+     "before": "iirqoy",
+     "after": "ofsho?"
+    },
+    {
+     "line": 1,
+     "left": 652,
+     "right": 712,
+     "before": "edyain",
+     "after": "eeofoc"
+    },
+    {
+     "line": 2,
+     "left": 351,
+     "right": 378,
+     "before": "cheosy",
+     "after": "ykec?h"
+    },
+    {
+     "line": 2,
+     "left": 645,
+     "right": 705,
+     "before": "eedydy",
+     "after": "eeecth"
+    },
+    {
+     "line": 3,
+     "left": 395,
+     "right": 415,
+     "before": "daoloy",
+     "after": "ykeeda"
+    },
+    {
+     "line": 3,
+     "left": 629,
+     "right": 651,
+     "before": "edydal",
+     "after": "yschey"
+    },
+    {
+     "line": 4,
+     "left": 415,
+     "right": 429,
+     "before": "qokedy",
+     "after": "ykedyc"
+    },
+    {
+     "line": 4,
+     "left": 601,
+     "right": 622,
+     "before": "chkedy",
+     "after": "daiino"
+    },
+    {
+     "line": 5,
+     "left": 430,
+     "right": 446,
+     "before": "dyschy",
+     "after": "daiinc"
+    },
+    {
+     "line": 5,
+     "left": 573,
+     "right": 595,
+     "before": "cthedy",
+     "after": "qokeed"
+    },
+    {
+     "line": 7,
+     "left": 460,
+     "right": 471,
+     "before": "?e?d?s",
+     "after": "aiinsh"
+    },
+    {
+     "line": 7,
+     "left": 525,
+     "right": 538,
+     "before": "?saiin",
+     "after": "shapch"
+    },
+    {
+     "line": 8,
+     "left": 467,
+     "right": 477,
+     "before": "edairs",
+     "after": "okolo?"
+    },
+    {
+     "line": 8,
+     "left": 516,
+     "right": 527,
+     "before": "airsok",
+     "after": "olo?ed"
+    },
+    {
+     "line": 8,
+     "left": 552,
+     "right": 615,
+     "before": "rsokol",
+     "after": "o?edyq"
+    },
+    {
+     "line": 9,
+     "left": 473,
+     "right": 485,
+     "before": "eckhys",
+     "after": "dyd?yk"
+    },
+    {
+     "line": 9,
+     "left": 510,
+     "right": 520,
+     "before": "khysdy",
+     "after": "d?ykee"
+    },
+    {
+     "line": 9,
+     "left": 542,
+     "right": 627,
+     "before": "ysdyd?",
+     "after": "ykeeey"
+    }
+   ]
+  },
+  "EGEVDRKLUT": {
+   "id": "EGEVDRKLUT",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 386,
+     "right": 424,
+     "before": "shckhy",
+     "after": "okeeol"
+    },
+    {
+     "line": 2,
+     "left": 383,
+     "right": 429,
+     "before": "aiindy",
+     "after": "qokeed"
+    },
+    {
+     "line": 3,
+     "left": 386,
+     "right": 428,
+     "before": "qokary",
+     "after": "sorkai"
+    },
+    {
+     "line": 4,
+     "left": 392,
+     "right": 423,
+     "before": "eeyrdy",
+     "after": "okeeyq"
+    },
+    {
+     "line": 5,
+     "left": 395,
+     "right": 419,
+     "before": "yqoka?",
+     "after": "cthorc"
+    }
+   ]
+  },
+  "VGBVMBGSAS": {
+   "id": "VGBVMBGSAS",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 4,
+     "left": 495,
+     "right": 559,
+     "before": "rdaiin",
+     "after": "yd"
+    },
+    {
+     "line": 6,
+     "left": 443,
+     "right": 603,
+     "before": "to?ody",
+     "after": "dchord"
+    },
+    {
+     "line": 8,
+     "left": 528,
+     "right": 544,
+     "before": "lyotar",
+     "after": "sholsh"
+    },
+    {
+     "line": 9,
+     "left": 534,
+     "right": 584,
+     "before": "otoldy",
+     "after": "otchor"
+    },
+    {
+     "line": 10,
+     "left": 539,
+     "right": 575,
+     "before": "ydaiin",
+     "after": "ycheyk"
+    }
+   ]
+  },
+  "VMGBYDJCYV": {
+   "id": "VMGBYDJCYV",
+   "unclear": false,
+   "recognised": true,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 680,
+     "right": 751,
+     "before": "inchol",
+     "after": "dai?sh"
+    },
+    {
+     "line": 2,
+     "left": 691,
+     "right": 738,
+     "before": "e?qoty",
+     "after": "cholda"
+    },
+    {
+     "line": 3,
+     "left": 699,
+     "right": 709,
+     "before": "odaiin",
+     "after": "chcthy"
+    },
+    {
+     "line": 5,
+     "left": 503,
+     "right": 622,
+     "before": "hckhoy",
+     "after": "ssheyd"
+    },
+    {
+     "line": 6,
+     "left": 612,
+     "right": 629,
+     "before": "hychty",
+     "after": "daiino"
+    },
+    {
+     "line": 7,
+     "left": 620,
+     "right": 637,
+     "before": "hokeos",
+     "after": "cheesc"
+    }
+   ]
+  },
+  "KDLJMYKDCV": {
+   "id": "KDLJMYKDCV",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "MCGVZADVFU": {
+   "id": "MCGVZADVFU",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 550,
+     "right": 614,
+     "before": "lchok?",
+     "after": "chopch"
+    },
+    {
+     "line": 2,
+     "left": 542,
+     "right": 607,
+     "before": "alcthy",
+     "after": "ctholc"
+    },
+    {
+     "line": 3,
+     "left": 550,
+     "right": 600,
+     "before": "cheee?",
+     "after": "y?eoly"
+    },
+    {
+     "line": 4,
+     "left": 555,
+     "right": 601,
+     "before": "oteea?",
+     "after": "yaiinc"
+    },
+    {
+     "line": 5,
+     "left": 562,
+     "right": 592,
+     "before": "thaiin",
+     "after": "odam"
+    },
+    {
+     "line": 6,
+     "left": 565,
+     "right": 585,
+     "before": "thaiin",
+     "after": "ydaiin"
+    }
+   ]
+  },
+  "ZPGDLULSYL": {
+   "id": "ZPGDLULSYL",
+   "unclear": false,
+   "recognised": false,
+   "skip": [
+    10,
+    11
+   ],
+   "marks": [
+    {
+     "line": 1,
+     "left": 338,
+     "right": 385,
+     "before": "a?dydy",
+     "after": "qokyok"
+    },
+    {
+     "line": 2,
+     "left": 342,
+     "right": 390,
+     "before": "edydal",
+     "after": "ykeeyk"
+    },
+    {
+     "line": 3,
+     "left": 333,
+     "right": 405,
+     "before": "chckhd",
+     "after": "otolai"
+    },
+    {
+     "line": 4,
+     "left": 323,
+     "right": 419,
+     "before": "odydal",
+     "after": "qokoro"
+    },
+    {
+     "line": 5,
+     "left": 320,
+     "right": 423,
+     "before": "alokal",
+     "after": "okoror"
+    },
+    {
+     "line": 6,
+     "left": 317,
+     "right": 426,
+     "before": "okoram",
+     "after": "orshed"
+    },
+    {
+     "line": 7,
+     "left": 317,
+     "right": 427,
+     "before": "iinoky",
+     "after": "ycheey"
+    },
+    {
+     "line": 8,
+     "left": 318,
+     "right": 426,
+     "before": "dalaim",
+     "after": "keeeoc"
+    },
+    {
+     "line": 9,
+     "left": 323,
+     "right": 420,
+     "before": "rainol",
+     "after": "dainyk"
+    }
+   ]
+  },
+  "VAXTGXBPRW": {
+   "id": "VAXTGXBPRW",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "FXXJMYHUNT": {
+   "id": "FXXJMYHUNT",
+   "unclear": false,
+   "recognised": false,
+   "skip": [
+    1,
+    3,
+    14
+   ],
+   "marks": [
+    {
+     "line": 2,
+     "left": 434,
+     "right": 443,
+     "before": "lchopy",
+     "after": "pcho?c"
+    },
+    {
+     "line": 4,
+     "left": 310,
+     "right": 510,
+     "before": "sho?sy",
+     "after": "chodai"
+    },
+    {
+     "line": 5,
+     "left": 432,
+     "right": 443,
+     "before": "rsheey",
+     "after": "dchols"
+    },
+    {
+     "line": 6,
+     "left": 431,
+     "right": 440,
+     "before": "eydyky",
+     "after": "choche"
+    },
+    {
+     "line": 7,
+     "left": 430,
+     "right": 439,
+     "before": "ltoldy",
+     "after": "chycho"
+    },
+    {
+     "line": 8,
+     "left": 429,
+     "right": 438,
+     "before": "rdaiin",
+     "after": "?choda"
+    },
+    {
+     "line": 9,
+     "left": 429,
+     "right": 438,
+     "before": "y?chey",
+     "after": "ofchey"
+    },
+    {
+     "line": 10,
+     "left": 428,
+     "right": 438,
+     "before": "aiindy",
+     "after": "chocth"
+    },
+    {
+     "line": 11,
+     "left": 432,
+     "right": 451,
+     "before": "aiindo",
+     "after": "ytchod"
+    },
+    {
+     "line": 12,
+     "left": 436,
+     "right": 445,
+     "before": "tokody",
+     "after": "chotol"
+    },
+    {
+     "line": 15,
+     "left": 428,
+     "right": 440,
+     "before": "?ofydy",
+     "after": "shoche"
+    },
+    {
+     "line": 16,
+     "left": 427,
+     "right": 438,
+     "before": "eykchr",
+     "after": "chycth"
+    },
+    {
+     "line": 17,
+     "left": 425,
+     "right": 436,
+     "before": "eykchy",
+     "after": "schaii"
+    },
+    {
+     "line": 18,
+     "left": 422,
+     "right": 435,
+     "before": "karchl",
+     "after": "aiinch"
+    },
+    {
+     "line": 19,
+     "left": 419,
+     "right": 434,
+     "before": "aiinol",
+     "after": "daiinc"
+    },
+    {
+     "line": 20,
+     "left": 417,
+     "right": 434,
+     "before": "holdar",
+     "after": "sholka"
+    },
+    {
+     "line": 21,
+     "left": 415,
+     "right": 433,
+     "before": "eyokal",
+     "after": "chalsc"
+    }
+   ]
+  },
+  "DGABJRNXKB": {
+   "id": "DGABJRNXKB",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "TNVCSWEQRS": {
+   "id": "TNVCSWEQRS",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "QLKJMLWYWA": {
+   "id": "QLKJMLWYWA",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "JUTZQNTSNC": {
+   "id": "JUTZQNTSNC",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "XVCFMXARDF": {
+   "id": "XVCFMXARDF",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 7,
+     "left": 683,
+     "right": 692,
+     "before": "sho?eo",
+     "after": "chyc??"
+    },
+    {
+     "line": 8,
+     "left": 629,
+     "right": 644,
+     "before": "oldain",
+     "after": "ykchyd"
+    },
+    {
+     "line": 8,
+     "left": 678,
+     "right": 692,
+     "before": "dainyk",
+     "after": "chydai"
+    },
+    {
+     "line": 8,
+     "left": 744,
+     "right": 770,
+     "before": "nykchy",
+     "after": "daiinc"
+    }
+   ]
+  },
+  "YCBQCTEZKY": {
+   "id": "YCBQCTEZKY",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "MBDATDERDQ": {
+   "id": "MBDATDERDQ",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "FRWRZJLRDW": {
+   "id": "FRWRZJLRDW",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 10,
+     "left": 639,
+     "right": 647,
+     "before": "orchor",
+     "after": "shorda"
+    },
+    {
+     "line": 11,
+     "left": 641,
+     "right": 649,
+     "before": "eeydal",
+     "after": "chydai"
+    },
+    {
+     "line": 12,
+     "left": 644,
+     "right": 652,
+     "before": "ydckhy",
+     "after": "dainda"
+    },
+    {
+     "line": 13,
+     "left": 646,
+     "right": 655,
+     "before": "ndains",
+     "after": "chea?"
+    },
+    {
+     "line": 14,
+     "left": 648,
+     "right": 657,
+     "before": "ndaiin",
+     "after": "da?"
+    }
+   ]
+  },
+  "CYDVUDXMSW": {
+   "id": "CYDVUDXMSW",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "MLYFVKMSRL": {
+   "id": "MLYFVKMSRL",
+   "unclear": false,
+   "recognised": false,
+   "skip": [
+    6
+   ],
+   "marks": [
+    {
+     "line": 7,
+     "left": 602,
+     "right": 616,
+     "before": "shote?",
+     "after": "dordor"
+    },
+    {
+     "line": 8,
+     "left": 573,
+     "right": 646,
+     "before": "chyte?",
+     "after": "okchol"
+    },
+    {
+     "line": 9,
+     "left": 594,
+     "right": 625,
+     "before": "deordy",
+     "after": "dordai"
+    }
+   ]
+  },
+  "CADVBTVZNP": {
+   "id": "CADVBTVZNP",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 671,
+     "right": 684,
+     "before": "chysal",
+     "after": "sary"
+    },
+    {
+     "line": 2,
+     "left": 684,
+     "right": 695,
+     "before": "ychory",
+     "after": "daiiy"
+    },
+    {
+     "line": 3,
+     "left": 689,
+     "right": 697,
+     "before": "chkchy",
+     "after": "daiin"
+    },
+    {
+     "line": 4,
+     "left": 682,
+     "right": 691,
+     "before": "hyqoty",
+     "after": "cthy"
+    },
+    {
+     "line": 5,
+     "left": 671,
+     "right": 680,
+     "before": "yshy?y",
+     "after": "sary"
+    },
+    {
+     "line": 6,
+     "left": 662,
+     "right": 671,
+     "before": "dochod",
+     "after": "chol"
+    },
+    {
+     "line": 10,
+     "left": 606,
+     "right": 644,
+     "before": "tchydy",
+     "after": "cholch"
+    },
+    {
+     "line": 11,
+     "left": 606,
+     "right": 646,
+     "before": "ychyky",
+     "after": "dchyda"
+    },
+    {
+     "line": 12,
+     "left": 609,
+     "right": 648,
+     "before": "y?eeky",
+     "after": "chochy"
+    },
+    {
+     "line": 13,
+     "left": 611,
+     "right": 649,
+     "before": "chaiin",
+     "after": "dcheey"
+    }
+   ]
+  },
+  "GJDCWPECSZ": {
+   "id": "GJDCWPECSZ",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 8,
+     "left": 480,
+     "right": 489,
+     "before": "rdaiin",
+     "after": "okshod"
+    },
+    {
+     "line": 8,
+     "left": 670,
+     "right": 719,
+     "before": "ydaiin",
+     "after": "daldai"
+    },
+    {
+     "line": 9,
+     "left": 460,
+     "right": 507,
+     "before": "thold?",
+     "after": "dchckh"
+    }
+   ]
+  },
+  "ERGFTQKGUD": {
+   "id": "ERGFTQKGUD",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 5,
+     "left": 588,
+     "right": 700,
+     "before": "odardy",
+     "after": "?airdy"
+    }
+   ]
+  },
+  "FQWMBHTCCL": {
+   "id": "FQWMBHTCCL",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 312,
+     "right": 419,
+     "before": "olarar",
+     "after": "o?odyo"
+    },
+    {
+     "line": 2,
+     "left": 327,
+     "right": 408,
+     "before": "yola?y",
+     "after": "octhed"
+    },
+    {
+     "line": 3,
+     "left": 342,
+     "right": 383,
+     "before": "chdaly",
+     "after": "darch?"
+    },
+    {
+     "line": 4,
+     "left": 358,
+     "right": 371,
+     "before": "eyaiin",
+     "after": "s?ychc"
+    },
+    {
+     "line": 4,
+     "left": 477,
+     "right": 527,
+     "before": "chc?hy",
+     "after": "qotalo"
+    },
+    {
+     "line": 5,
+     "left": 358,
+     "right": 370,
+     "before": "hedyol",
+     "after": "okeesa"
+    },
+    {
+     "line": 5,
+     "left": 450,
+     "right": 541,
+     "before": "keesa?",
+     "after": "olteed"
+    },
+    {
+     "line": 6,
+     "left": 358,
+     "right": 370,
+     "before": "thyoll",
+     "after": "chesyy"
+    },
+    {
+     "line": 6,
+     "left": 443,
+     "right": 559,
+     "before": "lchesy",
+     "after": "ykeelc"
+    },
+    {
+     "line": 7,
+     "left": 359,
+     "right": 369,
+     "before": "yolchy",
+     "after": "ykch?d"
+    },
+    {
+     "line": 7,
+     "left": 439,
+     "right": 562,
+     "before": "yykch?",
+     "after": "daiinc"
+    },
+    {
+     "line": 8,
+     "left": 262,
+     "right": 311,
+     "before": "hyqoky",
+     "after": "olkche"
+    },
+    {
+     "line": 8,
+     "left": 359,
+     "right": 369,
+     "before": "okyolk",
+     "after": "chec?h"
+    },
+    {
+     "line": 8,
+     "left": 436,
+     "right": 568,
+     "before": "chec?h",
+     "after": "ykedyq"
+    },
+    {
+     "line": 9,
+     "left": 253,
+     "right": 261,
+     "before": "edyqod",
+     "after": "archta"
+    },
+    {
+     "line": 9,
+     "left": 309,
+     "right": 319,
+     "before": "yqodar",
+     "after": "chtaik"
+    },
+    {
+     "line": 9,
+     "left": 361,
+     "right": 369,
+     "before": "darcht",
+     "after": "aikeyy"
+    },
+    {
+     "line": 9,
+     "left": 435,
+     "right": 553,
+     "before": "taikey",
+     "after": "y?sair"
+    },
+    {
+     "line": 10,
+     "left": 290,
+     "right": 639,
+     "before": "?kyoly",
+     "after": "otchdy"
+    },
+    {
+     "line": 11,
+     "left": 319,
+     "right": 387,
+     "before": "ldaiin",
+     "after": "chekyc"
+    },
+    {
+     "line": 11,
+     "left": 520,
+     "right": 619,
+     "before": "thdaly",
+     "after": "otechd"
+    },
+    {
+     "line": 12,
+     "left": 345,
+     "right": 370,
+     "before": "arytol",
+     "after": "qokarc"
+    },
+    {
+     "line": 13,
+     "left": 352,
+     "right": 372,
+     "before": "heyoly",
+     "after": "okalyk"
+    },
+    {
+     "line": 14,
+     "left": 345,
+     "right": 386,
+     "before": "loloky",
+     "after": "chodyq"
+    },
+    {
+     "line": 15,
+     "left": 337,
+     "right": 393,
+     "before": "kysh?k",
+     "after": "cholch"
+    }
+   ]
+  },
+  "YUFGQDLYAM": {
+   "id": "YUFGQDLYAM",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 3,
+     "left": 531,
+     "right": 574,
+     "before": "rcthor",
+     "after": "dchorc"
+    },
+    {
+     "line": 5,
+     "left": 515,
+     "right": 574,
+     "before": "eydai?",
+     "after": "shoroc"
+    },
+    {
+     "line": 6,
+     "left": 520,
+     "right": 567,
+     "before": "rdaiin",
+     "after": "qokaii"
+    },
+    {
+     "line": 7,
+     "left": 524,
+     "right": 555,
+     "before": "chockh",
+     "after": "chotyk"
+    },
+    {
+     "line": 8,
+     "left": 533,
+     "right": 550,
+     "before": "tykody",
+     "after": "daiinc"
+    }
+   ]
+  },
+  "MRQULKUAMC": {
+   "id": "MRQULKUAMC",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 290,
+     "right": 315,
+     "before": "dsooch",
+     "after": "solsho"
+    },
+    {
+     "line": 2,
+     "left": 310,
+     "right": 340,
+     "before": "halsar",
+     "after": "chorch"
+    },
+    {
+     "line": 3,
+     "left": 345,
+     "right": 359,
+     "before": "chalsy",
+     "after": "choryc"
+    },
+    {
+     "line": 3,
+     "left": 423,
+     "right": 450,
+     "before": "ychory",
+     "after": "chears"
+    },
+    {
+     "line": 4,
+     "left": 365,
+     "right": 373,
+     "before": "olshol",
+     "after": "dalche"
+    },
+    {
+     "line": 4,
+     "left": 424,
+     "right": 448,
+     "before": "holdal",
+     "after": "cheanc"
+    },
+    {
+     "line": 5,
+     "left": 328,
+     "right": 541,
+     "before": "holdar",
+     "after": "otchar"
+    },
+    {
+     "line": 6,
+     "left": 354,
+     "right": 518,
+     "before": "ncthan",
+     "after": "ytchyc"
+    },
+    {
+     "line": 7,
+     "left": 314,
+     "right": 431,
+     "before": "okchol",
+     "after": "darshe"
+    },
+    {
+     "line": 8,
+     "left": 319,
+     "right": 486,
+     "before": "holksh",
+     "after": "cholch"
+    },
+    {
+     "line": 9,
+     "left": 336,
+     "right": 472,
+     "before": "lorchd",
+     "after": "chokch"
+    },
+    {
+     "line": 10,
+     "left": 320,
+     "right": 407,
+     "before": "?orchy",
+     "after": "oeesod"
+    },
+    {
+     "line": 12,
+     "left": 420,
+     "right": 434,
+     "before": "soldal",
+     "after": "shearc"
+    },
+    {
+     "line": 13,
+     "left": 422,
+     "right": 437,
+     "before": "haroky",
+     "after": "chokai"
+    },
+    {
+     "line": 14,
+     "left": 423,
+     "right": 438,
+     "before": "sokain",
+     "after": "sholko"
+    },
+    {
+     "line": 15,
+     "left": 423,
+     "right": 438,
+     "before": "ncheky",
+     "after": "chorch"
+    },
+    {
+     "line": 16,
+     "left": 424,
+     "right": 439,
+     "before": "rchear",
+     "after": "otchyd"
+    }
+   ]
+  },
+  "TZJQUHBJBM": {
+   "id": "TZJQUHBJBM",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 13,
+     "left": 551,
+     "right": 781,
+     "before": "qokedy",
+     "after": "daiinc"
+    },
+    {
+     "line": 14,
+     "left": 563,
+     "right": 776,
+     "before": "eedydy",
+     "after": "qokee?"
+    },
+    {
+     "line": 15,
+     "left": 565,
+     "right": 769,
+     "before": "ockha?",
+     "after": "sheo?c"
+    },
+    {
+     "line": 16,
+     "left": 575,
+     "right": 763,
+     "before": "?kedy?",
+     "after": "y?eeyq"
+    },
+    {
+     "line": 17,
+     "left": 587,
+     "right": 757,
+     "before": "lqokar",
+     "after": "okeela"
+    },
+    {
+     "line": 18,
+     "left": 596,
+     "right": 746,
+     "before": "inalor",
+     "after": "qokeyo"
+    }
+   ]
+  },
+  "CDTEQLCNJK": {
+   "id": "CDTEQLCNJK",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  },
+  "YKMGTKWFAH": {
+   "id": "YKMGTKWFAH",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 238,
+     "right": 272,
+     "before": "o?oay?",
+     "after": "??aoly"
+    },
+    {
+     "line": 1,
+     "left": 622,
+     "right": 655,
+     "before": "ol?y??",
+     "after": "oyll?o"
+    },
+    {
+     "line": 2,
+     "left": 352,
+     "right": 403,
+     "before": "o?o?ao",
+     "after": "??aoy?"
+    },
+    {
+     "line": 2,
+     "left": 526,
+     "right": 580,
+     "before": "?aoy?o",
+     "after": "?loay?"
+    },
+    {
+     "line": 4,
+     "left": 338,
+     "right": 380,
+     "before": "?yoyla",
+     "after": "yylo?a"
+    },
+    {
+     "line": 6,
+     "left": 198,
+     "right": 234,
+     "before": "l?lo??",
+     "after": "?oyao?"
+    },
+    {
+     "line": 6,
+     "left": 381,
+     "right": 429,
+     "before": "ao?loo",
+     "after": "??aa?o"
+    },
+    {
+     "line": 10,
+     "left": 358,
+     "right": 403,
+     "before": "y?l?oa",
+     "after": "ao??a?"
+    },
+    {
+     "line": 13,
+     "left": 181,
+     "right": 233,
+     "before": "yo?a?a",
+     "after": "?ol?ao"
+    },
+    {
+     "line": 17,
+     "left": 233,
+     "right": 267,
+     "before": "?laoo?",
+     "after": "yoo?ao"
+    },
+    {
+     "line": 17,
+     "left": 412,
+     "right": 449,
+     "before": "o?ao?l",
+     "after": "?alooo"
+    },
+    {
+     "line": 17,
+     "left": 611,
+     "right": 658,
+     "before": "oooo?a",
+     "after": "yylolo"
+    },
+    {
+     "line": 19,
+     "left": 184,
+     "right": 225,
+     "before": "o?oo?y",
+     "after": "oao?al"
+    },
+    {
+     "line": 19,
+     "left": 426,
+     "right": 477,
+     "before": "loayal",
+     "after": "y?laly"
+    },
+    {
+     "line": 20,
+     "left": 338,
+     "right": 371,
+     "before": "?oalaa",
+     "after": "aaayy?"
+    },
+    {
+     "line": 20,
+     "left": 510,
+     "right": 548,
+     "before": "ayy?yo",
+     "after": "oa?oa?"
+    },
+    {
+     "line": 21,
+     "left": 258,
+     "right": 307,
+     "before": "o?o?ao",
+     "after": "l??ola"
+    },
+    {
+     "line": 21,
+     "left": 431,
+     "right": 464,
+     "before": "l??ola",
+     "after": "ollo??"
+    },
+    {
+     "line": 21,
+     "left": 672,
+     "right": 719,
+     "before": "lyoooy",
+     "after": "ylollo"
+    },
+    {
+     "line": 23,
+     "left": 521,
+     "right": 577,
+     "before": "?oa?ll",
+     "after": "a???oo"
+    }
+   ]
+  },
+  "KYXMRYMLVU": {
+   "id": "KYXMRYMLVU",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 1,
+     "left": 660,
+     "right": 670,
+     "before": "yrchal",
+     "after": "orkedy"
+    }
+   ]
+  },
+  "RBLJQYUZFY": {
+   "id": "RBLJQYUZFY",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": [
+    {
+     "line": 2,
+     "left": 640,
+     "right": 657,
+     "before": "chydar",
+     "after": "otchor"
+    },
+    {
+     "line": 3,
+     "left": 636,
+     "right": 655,
+     "before": "okeeal",
+     "after": "daiinq"
+    },
+    {
+     "line": 4,
+     "left": 554,
+     "right": 723,
+     "before": "rordar",
+     "after": "otchol"
+    },
+    {
+     "line": 6,
+     "left": 597,
+     "right": 677,
+     "before": "rdaiin",
+     "after": "otshol"
+    },
+    {
+     "line": 7,
+     "left": 583,
+     "right": 696,
+     "before": "rdaiin",
+     "after": "sordai"
+    },
+    {
+     "line": 8,
+     "left": 609,
+     "right": 684,
+     "before": "arydam",
+     "after": "cholor"
+    },
+    {
+     "line": 9,
+     "left": 582,
+     "right": 706,
+     "before": "alalol",
+     "after": "qotorc"
+    },
+    {
+     "line": 10,
+     "left": 559,
+     "right": 704,
+     "before": "rcthor",
+     "after": "otoror"
+    },
+    {
+     "line": 11,
+     "left": 554,
+     "right": 702,
+     "before": "rloiin",
+     "after": "orchee"
+    }
+   ]
+  },
+  "SSCPKXCPMA": {
+   "id": "SSCPKXCPMA",
+   "unclear": false,
+   "recognised": false,
+   "skip": [],
+   "marks": []
+  }
+ }
+}

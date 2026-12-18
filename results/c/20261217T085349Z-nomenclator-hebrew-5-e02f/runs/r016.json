@@ -1,0 +1,6257 @@
+{
+"outcome": "done",
+"why": "",
+"solver_seed": 744640147,
+"input_sha256": "9cfefb257fa3562cfc97237b087e59352aa0aac974f600e423837955e9fc1a4b",
+"solving_sha256": "259d8d01ab6a3aa25955b5e3c75ed8790e5884c8699e2818c80ebad2624ce7ae",
+"keys": {
+"hebrew": {
+"schema_version": 2,
+"space_mode": "hard",
+"language": "hebrew",
+"units": [
+{
+"glyphs": "",
+"out": "ו",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "י",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "G",
+"out": "מ",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "V",
+"out": "ה",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "ב",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "L",
+"out": "ר",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "ל",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "ש",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "f",
+"out": "נ",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "א",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "I",
+"out": "ת",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "ד",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "Q",
+"out": "ע",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "g",
+"out": "ח",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "כ",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "ס",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "ק",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "D",
+"out": "ג",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "פ",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "r",
+"out": "ז",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "O",
+"out": "ט",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "v",
+"out": "צ",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "O",
+"out": "הוא",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gg",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "GD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LG",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "ואינ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "OO",
+"out": "הוא",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "OO",
+"out": "הוא",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "D",
+"out": "אותו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "לא",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "V",
+"out": "אותו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VD",
+"out": "אותו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LO",
+"out": "ולא",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LO",
+"out": "ולא",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rL",
+"out": "זה",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "והנה",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rI",
+"out": "זה",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "והנה",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "והנה",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Vg",
+"out": "אשר",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "v",
+"out": "לומר",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gO",
+"out": "אשר",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LI",
+"out": "זה",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "v",
+"out": "לומר",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "v",
+"out": "לומר",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Or",
+"out": "מנ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "QD",
+"out": "בינ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ID",
+"out": "בינ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rLI",
+"out": "זה",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "IQD",
+"out": "בינ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "OrV",
+"out": "מנ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "OV",
+"out": "מנ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "D",
+"out": "אבל",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "IQ",
+"out": "בינ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "v",
+"out": "והוא",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Dv",
+"out": "והוא",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Dv",
+"out": "והוא",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VD",
+"out": "אותו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "DL",
+"out": "אבל",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "DL",
+"out": "אבל",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "L",
+"out": "אבל",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "D",
+"out": "והוא",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VgO",
+"out": "אשר",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VO",
+"out": "אשר",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "של",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "DL",
+"out": "אבל",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "vQO",
+"out": "גמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "OQL",
+"out": "לי",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "vD",
+"out": "אחר",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "OQ",
+"out": "לי",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "L",
+"out": "וזה",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "V",
+"out": "וזה",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "של",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "QO",
+"out": "עמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "D",
+"out": "אינ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "QOQ",
+"out": "עמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LV",
+"out": "וזה",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "QQ",
+"out": "עמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rD",
+"out": "אחר",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fDD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ffD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rV",
+"out": "מנ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "הנה",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "OGQ",
+"out": "שאינ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "IG",
+"out": "ואמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ggg",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VQ",
+"out": "לפי",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "OL",
+"out": "לי",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "OG",
+"out": "בו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "OG",
+"out": "בו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "OG",
+"out": "בו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "G",
+"out": "בו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "הנה",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "O",
+"out": "בו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LOG",
+"out": "שאינ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gI",
+"out": "שאמר",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gIf",
+"out": "שאמר",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gf",
+"out": "שאמר",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fDv",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "QQO",
+"out": "גמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gIf",
+"out": "שאמר",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "vQQ",
+"out": "גמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fDD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "OD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gIf",
+"out": "שאמר",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "vD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "הזה",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "If",
+"out": "שאמר",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "D",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fDI",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Q",
+"out": "כדי",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fDV",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Or",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "vr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Vv",
+"out": "אלא",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "v",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Ir",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VO",
+"out": "אלא",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "QL",
+"out": "לי",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Or",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Vr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Vr",
+"out": "אלא",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gg",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Lr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fDO",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Q",
+"out": "כדי",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "בהמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGDD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LLGD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGGD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LOQ",
+"out": "שאינ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "OOO",
+"out": "הוא",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "O",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "vO",
+"out": "אסור",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "OQ",
+"out": "עמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Ir",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "vr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fDv",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fDv",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "vfD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fDg",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fvD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fOD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "DfD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "frD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rfD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fDO",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fLD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fDD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gfD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fDI",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Dr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fgD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "OfD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fg",
+"out": "לא",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fgg",
+"out": "לא",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fQD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fDI",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ffg",
+"out": "לא",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fDf",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fID",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fDV",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "היה",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "QfD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fDO",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fDV",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "GV",
+"out": "יצחק",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "IfD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fDQ",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fDr",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "GfD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fDr",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fDg",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fDG",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "ואינ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rr",
+"out": "ואינ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "ואינ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "vO",
+"out": "אסור",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fDf",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "f",
+"out": "הזה",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "היה",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fGD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rO",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "vr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rg",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Or",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rI",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Or",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Vr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Ir",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "vr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rD",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Or",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Gr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rQ",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Lr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rf",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rv",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Dr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Ir",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Lr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rL",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gGG",
+"out": "בר",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fDL",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "D",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Ir",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Vr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rG",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Lr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Qr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Dr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Gr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Qr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fDL",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Dr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Qr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "כל",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Gr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "QI",
+"out": "לפי",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gG",
+"out": "בר",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "D",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VfD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Dr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "V",
+"out": "אלא",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fQf",
+"out": "או",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "vr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "V",
+"out": "אלא",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "f",
+"out": "הזה",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fDQ",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "DV",
+"out": "אלא",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Vr",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gIf",
+"out": "שני",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gIf",
+"out": "שני",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gIf",
+"out": "שני",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ggg",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "If",
+"out": "שני",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "QD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ggV",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ggQ",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gg",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "כמו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Og",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rV",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gg",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "vg",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ggD",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rg",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fDf",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gOG",
+"out": "מי",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fDG",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VQI",
+"out": "לפי",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gg",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ggO",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Qg",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ggI",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ggr",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gg",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ggf",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ggv",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "אמנמ",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gg",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "לומר",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gI",
+"out": "שני",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gf",
+"out": "שני",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gv",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "ליה",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Vv",
+"out": "אלא",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gr",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gQ",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gD",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "DD",
+"out": "את",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gg",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGvD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGDD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rGD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "OGD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "GD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LG",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "vGD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "GD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LLD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gGD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LfD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "II",
+"out": "אומר",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGOD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LrD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGID",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGGD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "OO",
+"out": "הוא",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "OO",
+"out": "הוא",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VD",
+"out": "אותו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VVD",
+"out": "אותו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VD",
+"out": "אותו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VDD",
+"out": "אותו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "I",
+"out": "אומר",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "GD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGv",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LOD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gO",
+"out": "עליו",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGgD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LvD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGQD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGO",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "QGD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LID",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "GD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGf",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LG",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LgD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGr",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fGD",
+"out": "על",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "ר",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "ר",
+"cost": 0,
+"pos": "word"
+}
+],
+"codes": [
+{
+"word": "fD",
+"entry": 6
+},
+{
+"word": "V",
+"entry": 11
+},
+{
+"word": "r",
+"entry": 63
+},
+{
+"word": "LGD",
+"entry": 2
+},
+{
+"word": "gg",
+"entry": 40
+},
+{
+"word": "fg",
+"entry": 0
+},
+{
+"word": "r",
+"entry": 67
+},
+{
+"word": "VD",
+"entry": 60
+},
+{
+"word": "OO",
+"entry": 3
+},
+{
+"word": "f",
+"entry": 64
+},
+{
+"word": "G",
+"entry": 8
+},
+{
+"word": "",
+"entry": 26
+},
+{
+"word": "I",
+"entry": 56
+},
+{
+"word": "LO",
+"entry": 10
+},
+{
+"word": "",
+"entry": 23
+},
+{
+"word": "g",
+"entry": 9
+},
+{
+"word": "",
+"entry": 17
+},
+{
+"word": "Q",
+"entry": 30
+},
+{
+"word": "r",
+"entry": 69
+},
+{
+"word": "LQ",
+"entry": 4
+},
+{
+"word": "LG",
+"entry": 29
+},
+{
+"word": "rLI",
+"entry": 7
+},
+{
+"word": "IG",
+"entry": 48
+},
+{
+"word": "",
+"entry": 72
+},
+{
+"word": "Q",
+"entry": 16
+},
+{
+"word": "Qr",
+"entry": 1
+},
+{
+"word": "DL",
+"entry": 15
+},
+{
+"word": "VgO",
+"entry": 5
+},
+{
+"word": "v",
+"entry": 82
+},
+{
+"word": "G",
+"entry": 35
+},
+{
+"word": "fQ",
+"entry": 94
+},
+{
+"word": "OrV",
+"entry": 34
+},
+{
+"word": "IQD",
+"entry": 49
+},
+{
+"word": "Dv",
+"entry": 38
+},
+{
+"word": "r",
+"entry": 19
+},
+{
+"word": "GQ",
+"entry": 47
+},
+{
+"word": "LV",
+"entry": 77
+},
+{
+"word": "Q",
+"entry": 42
+},
+{
+"word": "DI",
+"entry": 18
+},
+{
+"word": "OQL",
+"entry": 33
+},
+{
+"word": "f",
+"entry": 12
+},
+{
+"word": "G",
+"entry": 84
+},
+{
+"word": "r",
+"entry": 55
+},
+{
+"word": "O",
+"entry": 81
+},
+{
+"word": "LQ",
+"entry": 86
+},
+{
+"word": "G",
+"entry": 92
+},
+{
+"word": "f",
+"entry": 51
+},
+{
+"word": "QV",
+"entry": 73
+},
+{
+"word": "",
+"entry": 71
+},
+{
+"word": "QOQ",
+"entry": 54
+},
+{
+"word": "",
+"entry": 13
+},
+{
+"word": "fQf",
+"entry": 20
+},
+{
+"word": "OG",
+"entry": 24
+},
+{
+"word": "rvD",
+"entry": 43
+},
+{
+"word": "gL",
+"entry": 14
+},
+{
+"word": "If",
+"entry": 57
+},
+{
+"word": "G",
+"entry": 45
+},
+{
+"word": "I",
+"entry": 68
+},
+{
+"word": "VV",
+"entry": 59
+},
+{
+"word": "",
+"entry": 61
+},
+{
+"word": "LOGQ",
+"entry": 53
+},
+{
+"word": "G",
+"entry": 39
+},
+{
+"word": "LQ",
+"entry": 79
+},
+{
+"word": "gIf",
+"entry": 75
+},
+{
+"word": "Q",
+"entry": 31
+},
+{
+"word": "f",
+"entry": 80
+},
+{
+"word": "G",
+"entry": 36
+},
+{
+"word": "",
+"entry": 28
+},
+{
+"word": "VQI",
+"entry": 52
+},
+{
+"word": "Q",
+"entry": 65
+},
+{
+"word": "LQ",
+"entry": 37
+},
+{
+"word": "gVL",
+"entry": 95
+},
+{
+"word": "gfG",
+"entry": 58
+},
+{
+"word": "",
+"entry": 74
+},
+{
+"word": "r",
+"entry": 25
+},
+{
+"word": "",
+"entry": 78
+},
+{
+"word": "D",
+"entry": 89
+},
+{
+"word": "Q",
+"entry": 97
+},
+{
+"word": "G",
+"entry": 21
+},
+{
+"word": "GLV",
+"entry": 62
+},
+{
+"word": "",
+"entry": 93
+},
+{
+"word": "V",
+"entry": 44
+},
+{
+"word": "",
+"entry": 46
+},
+{
+"word": "LG",
+"entry": 66
+},
+{
+"word": "fI",
+"entry": 98
+},
+{
+"word": "",
+"entry": 83
+},
+{
+"word": "vQQO",
+"entry": 88
+},
+{
+"word": "gIf",
+"entry": 91
+},
+{
+"word": "gGG",
+"entry": 27
+},
+{
+"word": "Q",
+"entry": 99
+},
+{
+"word": "VQ",
+"entry": 70
+},
+{
+"word": "L",
+"entry": 76
+},
+{
+"word": "LQV",
+"entry": 50
+},
+{
+"word": "",
+"entry": 87
+},
+{
+"word": "rI",
+"entry": 32
+},
+{
+"word": "vO",
+"entry": 96
+},
+{
+"word": "gG",
+"entry": 90
+},
+{
+"word": "gOG",
+"entry": 85
+},
+{
+"word": "I",
+"entry": 41
+},
+{
+"word": "LQ",
+"entry": 86
+}
+]
+},
+"latin": {
+"schema_version": 2,
+"space_mode": "hard",
+"language": "latin",
+"units": [
+{
+"glyphs": "",
+"out": "a",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "e",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "G",
+"out": "t",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "V",
+"out": "i",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "u",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "L",
+"out": "l",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "s",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "o",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "f",
+"out": "r",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "n",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "I",
+"out": "m",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "d",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "Q",
+"out": "c",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "g",
+"out": "b",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "p",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "y",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "x",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "D",
+"out": "k",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "z",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "r",
+"out": "h",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "O",
+"out": "f",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "v",
+"out": "g",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "g",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "O",
+"out": "esse",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "GD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LG",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "f",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "OO",
+"out": "esse",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VD",
+"out": "eius",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VD",
+"out": "eius",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "D",
+"out": "eius",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "nisi",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "nisi",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "ut",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Q",
+"out": "ut",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "nisi",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "ipse",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "quam",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gL",
+"out": "quam",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "cum",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "ex",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "ex",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "ex",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "G",
+"out": "te",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gL",
+"out": "quam",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "v",
+"out": "qui",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "v",
+"out": "qui",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "v",
+"out": "qui",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Or",
+"out": "enim",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "OrV",
+"out": "enim",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "qui",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "DL",
+"out": "uel",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "D",
+"out": "uel",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "DL",
+"out": "uel",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "DL",
+"out": "uel",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "L",
+"out": "uel",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VG",
+"out": "quod",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "O",
+"out": "eo",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LV",
+"out": "ac",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gL",
+"out": "quam",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "L",
+"out": "te",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "non",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rv",
+"out": "ab",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "vD",
+"out": "ab",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rD",
+"out": "ab",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VGIgL",
+"out": "ipsa",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VGIg",
+"out": "ipsa",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "GIgL",
+"out": "ipsa",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VGgL",
+"out": "ipsa",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VIgL",
+"out": "ipsa",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "L",
+"out": "quam",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "L",
+"out": "ac",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "non",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "V",
+"out": "ac",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "vQO",
+"out": "ne",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "aut",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "L",
+"out": "ita",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VQG",
+"out": "per",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VGIL",
+"out": "ipsa",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Q",
+"out": "ita",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gLI",
+"out": "hoc",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rV",
+"out": "enim",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LQ",
+"out": "ita",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "ego",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "ego",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "OGQ",
+"out": "unde",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "ego",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "se",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "L",
+"out": "his",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "V",
+"out": "de",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "de",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Q",
+"out": "his",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Q",
+"out": "se",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VOG",
+"out": "que",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VOG",
+"out": "que",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VOG",
+"out": "que",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "OG",
+"out": "que",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VO",
+"out": "que",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VG",
+"out": "que",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LI",
+"out": "hoc",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "V",
+"out": "de",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LOQ",
+"out": "unde",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VG",
+"out": "per",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "G",
+"out": "quia",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "G",
+"out": "qua",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LOG",
+"out": "unde",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGQ",
+"out": "unde",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ggg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fG",
+"out": "erat",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fG",
+"out": "erat",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gI",
+"out": "id",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "aut",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "nec",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "GG",
+"out": "qua",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gIf",
+"out": "quid",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gIf",
+"out": "quid",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gIf",
+"out": "quid",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "If",
+"out": "quid",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gI",
+"out": "quid",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gf",
+"out": "quid",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "vQQ",
+"out": "ne",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "QQO",
+"out": "ne",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "G",
+"out": "quod",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "f",
+"out": "hec",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "sed",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gL",
+"out": "sed",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Q",
+"out": "pro",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gL",
+"out": "sed",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "hec",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fIgL",
+"out": "dei",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fIg",
+"out": "dei",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "IgL",
+"out": "dei",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fgL",
+"out": "dei",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "G",
+"out": "qua",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "quia",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "IQG",
+"out": "eos",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "GLI",
+"out": "quo",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LI",
+"out": "quo",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "GLI",
+"out": "quo",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "IQG",
+"out": "eos",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fIL",
+"out": "dei",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGGD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LLGD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGDD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VQ",
+"out": "per",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "OOO",
+"out": "esse",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gO",
+"out": "eum",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "IG",
+"out": "eos",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fg",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ffg",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fgg",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gOG",
+"out": "eum",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rr",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "IQ",
+"out": "eos",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "ipse",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "D",
+"out": "nos",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "D",
+"out": "nos",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "D",
+"out": "nos",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "D",
+"out": "nos",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "nos",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "in",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "in",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ggD",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gO",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gD",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gV",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ggv",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ggO",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "vg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ggQ",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Og",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ggg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gQ",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ggr",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Lg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gv",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ggL",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gL",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ff",
+"out": "et",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "f",
+"out": "et",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Qg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gr",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "GL",
+"out": "quo",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "f",
+"out": "et",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "non",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Gg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ggf",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Ig",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ggV",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "QG",
+"out": "eos",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "I",
+"out": "eam",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "I",
+"out": "eam",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "II",
+"out": "eam",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGvD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGOD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGrD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGgD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "DGD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "OGD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "GD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "vGD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LOD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rGD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gGD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "GD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "GD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "GD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "IGD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LfD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "GGD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LvD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "GD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LID",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGfD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LgD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGQD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "QGD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGGD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGID",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LQD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGLD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LDD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LVD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "GD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fGD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "GD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "GD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "GD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "GD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "GD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VGD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGVD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LLD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGDD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LrD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LG",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LG",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGg",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGf",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGv",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGr",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGO",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGL",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LG",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LG",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGD",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGI",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LG",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LG",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LG",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LG",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGG",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGQ",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VD",
+"out": "eius",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VD",
+"out": "eius",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "OO",
+"out": "esse",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VDD",
+"out": "eius",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "OO",
+"out": "esse",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VVD",
+"out": "eius",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LGV",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LG",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LG",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VDQ",
+"out": "me",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VDQ",
+"out": "me",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "nisi",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "DQ",
+"out": "me",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VDQ",
+"out": "me",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "nisi",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "O",
+"out": "ipse",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "v",
+"out": "ipse",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "nisi",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "ipse",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "LG",
+"out": "a",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fD",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "f",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Og",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fg",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fOg",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fvg",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "frg",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Dg",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fO",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fQg",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fr",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fg",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Vg",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fg",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fgg",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ggG",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "vg",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fLg",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Ig",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "f",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fg",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ffg",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "f",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Q",
+"out": "ipse",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Gg",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gg",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "f",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "f",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rg",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fGg",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fV",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fg",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ggI",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Qg",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Vg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rD",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rr",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "D",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "O",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "v",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rL",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rg",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rv",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rG",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rO",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rI",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rf",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rV",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Q",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "f",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rO",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "O",
+"out": "in",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gf",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rQ",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fL",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rr",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "in",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rg",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "L",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "fQ",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VGIgL",
+"out": "deo",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VGIg",
+"out": "deo",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Dg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VGgL",
+"out": "deo",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VIgL",
+"out": "deo",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VD",
+"out": "me",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VQ",
+"out": "me",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gI",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "r",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "OG",
+"out": "eum",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "f",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "rG",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "sunt",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "VGIL",
+"out": "deo",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "g",
+"out": "ad",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "",
+"out": "in",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ggD",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ggO",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ggD",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gDg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ggV",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Dgg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "ggO",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "vgg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gvg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "Ogg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+},
+{
+"glyphs": "gg",
+"out": "si",
+"cost": 0,
+"pos": "word"
+}
+],
+"codes": [
+{
+"word": "fD",
+"entry": 58
+},
+{
+"word": "V",
+"entry": 35
+},
+{
+"word": "r",
+"entry": 27
+},
+{
+"word": "LGD",
+"entry": 14
+},
+{
+"word": "gg",
+"entry": 13
+},
+{
+"word": "fg",
+"entry": 4
+},
+{
+"word": "r",
+"entry": 16
+},
+{
+"word": "VD",
+"entry": 18
+},
+{
+"word": "OO",
+"entry": 21
+},
+{
+"word": "f",
+"entry": 0
+},
+{
+"word": "G",
+"entry": 37
+},
+{
+"word": "",
+"entry": 71
+},
+{
+"word": "gL",
+"entry": 22
+},
+{
+"word": "I",
+"entry": 81
+},
+{
+"word": "LO",
+"entry": 63
+},
+{
+"word": "",
+"entry": 77
+},
+{
+"word": "g",
+"entry": 57
+},
+{
+"word": "",
+"entry": 1
+},
+{
+"word": "Q",
+"entry": 6
+},
+{
+"word": "r",
+"entry": 12
+},
+{
+"word": "LQ",
+"entry": 53
+},
+{
+"word": "LG",
+"entry": 51
+},
+{
+"word": "rI",
+"entry": 74
+},
+{
+"word": "rLI",
+"entry": 84
+},
+{
+"word": "IG",
+"entry": 65
+},
+{
+"word": "",
+"entry": 99
+},
+{
+"word": "Q",
+"entry": 29
+},
+{
+"word": "Qr",
+"entry": 59
+},
+{
+"word": "",
+"entry": 7
+},
+{
+"word": "DL",
+"entry": 23
+},
+{
+"word": "VgO",
+"entry": 47
+},
+{
+"word": "v",
+"entry": 9
+},
+{
+"word": "G",
+"entry": 68
+},
+{
+"word": "fQ",
+"entry": 90
+},
+{
+"word": "VGIgL",
+"entry": 93
+},
+{
+"word": "GVG",
+"entry": 34
+},
+{
+"word": "VG",
+"entry": 5
+},
+{
+"word": "OrV",
+"entry": 20
+},
+{
+"word": "IQD",
+"entry": 96
+},
+{
+"word": "Dv",
+"entry": 11
+},
+{
+"word": "LQG",
+"entry": 42
+},
+{
+"word": "r",
+"entry": 3
+},
+{
+"word": "GQ",
+"entry": 62
+},
+{
+"word": "VQG",
+"entry": 19
+},
+{
+"word": "L",
+"entry": 85
+},
+{
+"word": "LV",
+"entry": 48
+},
+{
+"word": "Q",
+"entry": 2
+},
+{
+"word": "DI",
+"entry": 60
+},
+{
+"word": "VLQ",
+"entry": 97
+},
+{
+"word": "OQL",
+"entry": 82
+},
+{
+"word": "f",
+"entry": 40
+},
+{
+"word": "G",
+"entry": 55
+},
+{
+"word": "",
+"entry": 46
+},
+{
+"word": "V",
+"entry": 8
+},
+{
+"word": "r",
+"entry": 38
+},
+{
+"word": "O",
+"entry": 43
+},
+{
+"word": "VOG",
+"entry": 10
+},
+{
+"word": "LQ",
+"entry": 45
+},
+{
+"word": "fIf",
+"entry": 33
+},
+{
+"word": "G",
+"entry": 92
+},
+{
+"word": "O",
+"entry": 72
+},
+{
+"word": "QOQ",
+"entry": 78
+},
+{
+"word": "rvD",
+"entry": 28
+},
+{
+"word": "gLI",
+"entry": 17
+},
+{
+"word": "IG",
+"entry": 94
+},
+{
+"word": "If",
+"entry": 95
+},
+{
+"word": "Iff",
+"entry": 75
+},
+{
+"word": "VgG",
+"entry": 88
+},
+{
+"word": "LQ",
+"entry": 50
+},
+{
+"word": "LOGQ",
+"entry": 61
+},
+{
+"word": "V",
+"entry": 83
+},
+{
+"word": "fG",
+"entry": 89
+},
+{
+"word": "gI",
+"entry": 30
+},
+{
+"word": "GfV",
+"entry": 80
+},
+{
+"word": "LQ",
+"entry": 70
+},
+{
+"word": "LQ",
+"entry": 73
+},
+{
+"word": "gIf",
+"entry": 67
+},
+{
+"word": "Q",
+"entry": 31
+},
+{
+"word": "",
+"entry": 79
+},
+{
+"word": "fIgL",
+"entry": 44
+},
+{
+"word": "GG",
+"entry": 87
+},
+{
+"word": "L",
+"entry": 66
+},
+{
+"word": "VQI",
+"entry": 86
+},
+{
+"word": "Q",
+"entry": 56
+},
+{
+"word": "LV",
+"entry": 41
+},
+{
+"word": "gLG",
+"entry": 91
+},
+{
+"word": "G",
+"entry": 24
+},
+{
+"word": "gL",
+"entry": 15
+},
+{
+"word": "gfG",
+"entry": 54
+},
+{
+"word": "D",
+"entry": 98
+},
+{
+"word": "GLI",
+"entry": 49
+},
+{
+"word": "f",
+"entry": 36
+},
+{
+"word": "g",
+"entry": 26
+},
+{
+"word": "vQQO",
+"entry": 64
+},
+{
+"word": "gGL",
+"entry": 25
+},
+{
+"word": "IQG",
+"entry": 52
+},
+{
+"word": "VDQ",
+"entry": 39
+},
+{
+"word": "VGIgL",
+"entry": 76
+},
+{
+"word": "D",
+"entry": 69
+},
+{
+"word": "gOG",
+"entry": 32
+}
+]
+}
+},
+"signs": {
+"A": "D",
+"B": "",
+"C": "G",
+"D": "",
+"E": "",
+"F": "",
+"G": "V",
+"H": "",
+"I": "Q",
+"J": "L",
+"K": "O",
+"L": "",
+"M": "f",
+"N": "",
+"O": "r",
+"P": "v",
+"Q": "",
+"R": "g",
+"S": "",
+"T": "",
+"U": "",
+"V": "I"
+},
+"output_sha256": "814cb42cc356acca6bbff6b7c53c29f2bb42c18552c08732422e2d392276c8f9",
+"seconds_by_language": {
+"hebrew": 4.875,
+"latin": 4.407000000006519
+},
+"seconds": 9.28200000000652
+}

@@ -1,0 +1,270 @@
+{
+ "20261217T083438Z-known-latin-19af": {
+  "cell": "known-latin",
+  "state": "complete",
+  "inventory": "A key can use the 414 published rows only. The two whole-word rows dar give one unit when they have a letter. A row without a letter gives none.",
+  "needed_percent_of_judged_glyphs": 95,
+  "ceiling": {
+   "share_of_glyphs_by_text": {
+    "A": {
+     "judged_glyphs": 9919,
+     "dictionary_judged": 0.634,
+     "dictionary_whole": 0.6374,
+     "encoder_may_write_judged": 0.6028,
+     "encoder_may_write_whole": 0.6113,
+     "units_in_key": {
+      "latin": 413,
+      "italian": 377
+     },
+     "consumed_judged_glyphs": {
+      "latin": 6305,
+      "italian": 6248
+     },
+     "consumed_judged": {
+      "latin": 0.6356,
+      "italian": 0.6299
+     }
+    },
+    "B": {
+     "judged_glyphs": 19811,
+     "dictionary_judged": 0.7183,
+     "dictionary_whole": 0.7411,
+     "encoder_may_write_judged": 0.7013,
+     "encoder_may_write_whole": 0.7256,
+     "units_in_key": {
+      "latin": 413,
+      "italian": 377
+     },
+     "consumed_judged_glyphs": {
+      "latin": 14231,
+      "italian": 14119
+     },
+     "consumed_judged": {
+      "latin": 0.7183,
+      "italian": 0.7127
+     }
+    }
+   },
+   "most_consumed": 0.7183,
+   "d_could_be_true": false
+  },
+  "reference_only": true,
+  "given": [
+   "the list of the published table, 414 rows",
+   "the role and the sub-table of each string (18 groups of 23)",
+   "the set of written words that these strings can make, and how the judge cuts each one",
+   "no letter of the alphabet has two strings in one group; strings left over have none",
+   "the two whole-word rows dar share one letter; dar as a prefix and dar as a suffix are assigned apart from them and from each other; when letters are fewer than strings, each of the three can be without a letter",
+   "the share of one-letter words (17 of 36) and the card weights of the sub-tables, the same constants as in the generator of the controls",
+   "written spaces that are all kept",
+   "no copying errors in the controls",
+   "the published letter of each string, and the alphabet of each language searched; no letter model is used"
+  ],
+  "not_given": [
+   "which sign of the text is which glyph of the list"
+  ],
+  "print_beside_status": "A reference, not the result of a solver. The decoder holds the published letters; only the signs are searched. The 20 controls share one key, so they are 20 texts and not 20 ciphers. On the manuscript the keys use at most 71.8% of the judged glyphs, and D needs 95%. So D could not be true, whatever letters the strings have."
+ },
+ "20261217T083806Z-known-italian-41d1": {
+  "cell": "known-italian",
+  "state": "complete",
+  "inventory": "A key can use the 414 published rows only. The two whole-word rows dar give one unit when they have a letter. A row without a letter gives none.",
+  "needed_percent_of_judged_glyphs": 95,
+  "ceiling": {
+   "share_of_glyphs_by_text": {
+    "A": {
+     "judged_glyphs": 9919,
+     "dictionary_judged": 0.634,
+     "dictionary_whole": 0.6374,
+     "encoder_may_write_judged": 0.6028,
+     "encoder_may_write_whole": 0.6113,
+     "units_in_key": {
+      "latin": 413,
+      "italian": 377
+     },
+     "consumed_judged_glyphs": {
+      "latin": 6305,
+      "italian": 6248
+     },
+     "consumed_judged": {
+      "latin": 0.6356,
+      "italian": 0.6299
+     }
+    },
+    "B": {
+     "judged_glyphs": 19811,
+     "dictionary_judged": 0.7183,
+     "dictionary_whole": 0.7411,
+     "encoder_may_write_judged": 0.7013,
+     "encoder_may_write_whole": 0.7256,
+     "units_in_key": {
+      "latin": 413,
+      "italian": 377
+     },
+     "consumed_judged_glyphs": {
+      "latin": 14231,
+      "italian": 14119
+     },
+     "consumed_judged": {
+      "latin": 0.7183,
+      "italian": 0.7127
+     }
+    }
+   },
+   "most_consumed": 0.7183,
+   "d_could_be_true": false
+  },
+  "reference_only": true,
+  "given": [
+   "the list of the published table, 414 rows",
+   "the role and the sub-table of each string (18 groups of 23)",
+   "the set of written words that these strings can make, and how the judge cuts each one",
+   "no letter of the alphabet has two strings in one group; strings left over have none",
+   "the two whole-word rows dar share one letter; dar as a prefix and dar as a suffix are assigned apart from them and from each other; when letters are fewer than strings, each of the three can be without a letter",
+   "the share of one-letter words (17 of 36) and the card weights of the sub-tables, the same constants as in the generator of the controls",
+   "written spaces that are all kept",
+   "no copying errors in the controls",
+   "the published letter of each string, and the alphabet of each language searched; no letter model is used"
+  ],
+  "not_given": [
+   "which sign of the text is which glyph of the list"
+  ],
+  "print_beside_status": "A reference, not the result of a solver. The decoder holds the published letters; only the signs are searched. The 20 controls share one key, so they are 20 texts and not 20 ciphers. On the manuscript the keys use at most 71.8% of the judged glyphs, and D needs 95%. So D could not be true, whatever letters the strings have."
+ },
+ "20261217T084241Z-random-latin-fc5e": {
+  "cell": "random-latin",
+  "state": "complete",
+  "inventory": "A key can use the 414 published rows only. The two whole-word rows dar give one unit when they have a letter. A row without a letter gives none.",
+  "needed_percent_of_judged_glyphs": 95,
+  "ceiling": {
+   "share_of_glyphs_by_text": {
+    "A": {
+     "judged_glyphs": 9919,
+     "dictionary_judged": 0.634,
+     "dictionary_whole": 0.6374,
+     "encoder_may_write_judged": 0.6028,
+     "encoder_may_write_whole": 0.6113,
+     "units_in_key": {
+      "latin": 413,
+      "italian": 377
+     },
+     "consumed_judged_glyphs": {
+      "latin": 6305,
+      "italian": 6201
+     },
+     "consumed_judged": {
+      "latin": 0.6356,
+      "italian": 0.6252
+     }
+    },
+    "B": {
+     "judged_glyphs": 19811,
+     "dictionary_judged": 0.7183,
+     "dictionary_whole": 0.7411,
+     "encoder_may_write_judged": 0.7013,
+     "encoder_may_write_whole": 0.7256,
+     "units_in_key": {
+      "latin": 413,
+      "italian": 377
+     },
+     "consumed_judged_glyphs": {
+      "latin": 14231,
+      "italian": 13675
+     },
+     "consumed_judged": {
+      "latin": 0.7183,
+      "italian": 0.6903
+     }
+    }
+   },
+   "most_consumed": 0.7183,
+   "d_could_be_true": false
+  },
+  "reference_only": false,
+  "given": [
+   "the list of the published table, 414 rows",
+   "the role and the sub-table of each string (18 groups of 23)",
+   "the set of written words that these strings can make, and how the judge cuts each one",
+   "no letter of the alphabet has two strings in one group; strings left over have none",
+   "the two whole-word rows dar share one letter; dar as a prefix and dar as a suffix are assigned apart from them and from each other; when letters are fewer than strings, each of the three can be without a letter",
+   "the share of one-letter words (17 of 36) and the card weights of the sub-tables, the same constants as in the generator of the controls",
+   "written spaces that are all kept",
+   "no copying errors in the controls",
+   "a letter model of each language searched, one of them the language of the controls"
+  ],
+  "not_given": [
+   "the letters of the strings",
+   "the row order of the published file",
+   "which sign of the text is which glyph of the list"
+  ],
+  "print_beside_status": "On the manuscript the keys use at most 71.8% of the judged glyphs, and D needs 95%. So D could not be true, whatever letters the strings have."
+ },
+ "20261217T085342Z-random-italian-81c0": {
+  "cell": "random-italian",
+  "state": "complete",
+  "inventory": "A key can use the 414 published rows only. The two whole-word rows dar give one unit when they have a letter. A row without a letter gives none.",
+  "needed_percent_of_judged_glyphs": 95,
+  "ceiling": {
+   "share_of_glyphs_by_text": {
+    "A": {
+     "judged_glyphs": 9919,
+     "dictionary_judged": 0.634,
+     "dictionary_whole": 0.6374,
+     "encoder_may_write_judged": 0.6028,
+     "encoder_may_write_whole": 0.6113,
+     "units_in_key": {
+      "latin": 413,
+      "italian": 377
+     },
+     "consumed_judged_glyphs": {
+      "latin": 6305,
+      "italian": 6243
+     },
+     "consumed_judged": {
+      "latin": 0.6356,
+      "italian": 0.6294
+     }
+    },
+    "B": {
+     "judged_glyphs": 19811,
+     "dictionary_judged": 0.7183,
+     "dictionary_whole": 0.7411,
+     "encoder_may_write_judged": 0.7013,
+     "encoder_may_write_whole": 0.7256,
+     "units_in_key": {
+      "latin": 413,
+      "italian": 377
+     },
+     "consumed_judged_glyphs": {
+      "latin": 14231,
+      "italian": 13486
+     },
+     "consumed_judged": {
+      "latin": 0.7183,
+      "italian": 0.6807
+     }
+    }
+   },
+   "most_consumed": 0.7183,
+   "d_could_be_true": false
+  },
+  "reference_only": false,
+  "given": [
+   "the list of the published table, 414 rows",
+   "the role and the sub-table of each string (18 groups of 23)",
+   "the set of written words that these strings can make, and how the judge cuts each one",
+   "no letter of the alphabet has two strings in one group; strings left over have none",
+   "the two whole-word rows dar share one letter; dar as a prefix and dar as a suffix are assigned apart from them and from each other; when letters are fewer than strings, each of the three can be without a letter",
+   "the share of one-letter words (17 of 36) and the card weights of the sub-tables, the same constants as in the generator of the controls",
+   "written spaces that are all kept",
+   "no copying errors in the controls",
+   "a letter model of each language searched, one of them the language of the controls"
+  ],
+  "not_given": [
+   "the letters of the strings",
+   "the row order of the published file",
+   "which sign of the text is which glyph of the list"
+  ],
+  "print_beside_status": "On the manuscript the keys use at most 71.8% of the judged glyphs, and D needs 95%. So D could not be true, whatever letters the strings have."
+ }
+}

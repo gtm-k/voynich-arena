@@ -1,0 +1,314 @@
+{
+"status": "unspecific",
+"solver_seconds": {
+"runs": 102,
+"median": 45.39900000000489,
+"longest": 73.31199999997625
+},
+"rules": [
+{
+"rule": "2.1",
+"standing": "official",
+"note": "",
+"status": "unspecific",
+"text": [
+"unspecific. False alarms: twin: 20 of 20; markov: 20 of 20; copying: 20 of 20; scrambled: 20 of 20.",
+"The manuscript result carries no weight."
+],
+"cell": {
+"name": "latin-abbr-0-hard",
+"route": "a",
+"family": "verbose_free",
+"language": "latin_abbr",
+"error": 0.0,
+"languages": [
+"latin_abbr",
+"latin"
+],
+"solver": "routes.a.solver",
+"settings": {
+"space_mode": "hard",
+"losses": [
+6,
+14,
+30
+],
+"starts": 4
+},
+"threads": 10,
+"time_limit_s": 600,
+"uses_model": false
+},
+"groups": {
+"control": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0,
+"interval": [
+0.0,
+0.1684
+]
+},
+"true_key": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 20,
+"interval": [
+0.8316,
+1.0
+]
+},
+"twin": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 20,
+"interval": [
+0.8316,
+1.0
+]
+},
+"markov": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 20,
+"interval": [
+0.8316,
+1.0
+]
+},
+"copying": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 20,
+"interval": [
+0.8316,
+1.0
+]
+},
+"scrambled": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 20,
+"interval": [
+0.8316,
+1.0
+]
+},
+"manuscript": {
+"required": 2,
+"valid": 2,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0
+}
+},
+"manuscript": {
+"A": {
+"outcome": "valid",
+"d": true,
+"language": "latin",
+"over": 0.718353917241604,
+"margin": 0.060106796902023696,
+"why": ""
+},
+"B": {
+"outcome": "valid",
+"d": true,
+"language": "latin",
+"over": 0.8982709488205716,
+"margin": 0.2222853080878524,
+"why": ""
+}
+},
+"misses_with_d": [
+"A 0: latin_abbr",
+"A 1: latin_abbr",
+"A 2: latin_abbr",
+"A 3: latin_abbr",
+"A 4: latin_abbr",
+"A 5: latin_abbr",
+"A 6: latin_abbr",
+"A 7: latin_abbr",
+"A 8: latin_abbr",
+"A 9: latin_abbr",
+"B 10: latin_abbr",
+"B 11: latin_abbr",
+"B 12: latin",
+"B 13: latin_abbr",
+"B 14: latin",
+"B 15: latin_abbr",
+"B 16: latin_abbr",
+"B 17: latin_abbr",
+"B 18: latin",
+"B 19: latin_abbr"
+],
+"not_valid": [],
+"notes": [
+"With 20 draws, a solver with a true false-alarm rate of 10% still passes one family with probability 0.39.",
+"False alarms say nothing about text of a kind that no negative family imitates.",
+"Intervals are conditional on the corpus. When its texts are shorter than 20 separate draws, the plaintext starts of the controls may overlap.",
+"Start number in this route's log: 8."
+]
+},
+{
+"rule": "2.2",
+"standing": "proposed, the owner has not decided",
+"note": "A detection means that the language score reaches or beats the same output strings drawn independently. It is not evidence of meaning by itself.",
+"status": "solver blind",
+"text": [
+"solver blind. Fewer than 10 of 20 controls were read.",
+"Controls read: 0 of 20. True-key decodes accepted: 20 of 20.",
+"The absence of a detection carries no weight."
+],
+"cell": {
+"name": "latin-abbr-0-hard",
+"route": "a",
+"family": "verbose_free",
+"language": "latin_abbr",
+"error": 0.0,
+"languages": [
+"latin_abbr",
+"latin"
+],
+"solver": "routes.a.solver",
+"settings": {
+"space_mode": "hard",
+"losses": [
+6,
+14,
+30
+],
+"starts": 4
+},
+"threads": 10,
+"time_limit_s": 600,
+"uses_model": false
+},
+"groups": {
+"control": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0,
+"interval": [
+0.0,
+0.1684
+]
+},
+"true_key": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 20,
+"interval": [
+0.8316,
+1.0
+]
+},
+"twin": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0,
+"interval": [
+0.0,
+0.1684
+]
+},
+"markov": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0,
+"interval": [
+0.0,
+0.1684
+]
+},
+"copying": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0,
+"interval": [
+0.0,
+0.1684
+]
+},
+"scrambled": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0,
+"interval": [
+0.0,
+0.1684
+]
+},
+"manuscript": {
+"required": 2,
+"valid": 2,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0
+}
+},
+"manuscript": {
+"A": {
+"outcome": "valid",
+"d": false,
+"language": "latin_abbr",
+"over": -0.6485229992472923,
+"margin": 0.8699219582385895,
+"why": ""
+},
+"B": {
+"outcome": "valid",
+"d": false,
+"language": "latin_abbr",
+"over": -0.5886965938122062,
+"margin": 0.6576350380636575,
+"why": ""
+}
+},
+"misses_with_d": [],
+"not_valid": [],
+"notes": [
+"With 20 draws, a solver with a true false-alarm rate of 10% still passes one family with probability 0.39.",
+"False alarms say nothing about text of a kind that no negative family imitates.",
+"Intervals are conditional on the corpus. When its texts are shorter than 20 separate draws, the plaintext starts of the controls may overlap.",
+"Start number in this route's log: 8."
+]
+}
+]
+}

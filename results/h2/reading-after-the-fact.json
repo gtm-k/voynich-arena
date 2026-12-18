@@ -1,0 +1,393 @@
+{
+ "what this is": "A reading by the builder (an agent) after the attempt was seen. It is not an audit and does not replace one.",
+ "stored helpers, every definition in the session": [
+  "store(\"v\",`async (name)=>image(await tools.view_image({path:\"HOME/TEMP/route-h2/astra/logs/\"+name+\".jpg\"}))`)",
+  "store(\"cmd\",`async(cmd,opts={})=>{let a=await tools.exec_command({cmd,...opts});text(a.output);if(a.session_id)text({session_id:a.session_id});if(a.exit_code)text(a.exit_code)}`)",
+  "store('put',`async(file,src,extra=\"\",opts={})=>{if(src.includes(\"$\")||src.includes(String.fromCharCode(96))||src.includes(\"\\\\n'@\"))throw Error('contains shell special');await eval(load('cmd'))(\"@'\\\\n\"+src+\"\\\\n'@ | Set-Content -LiteralPath .\\\\\\\\\"+file+\" -Encoding utf8\"+(extra?\"\\\\n\"+extra:\"\"),opts)}`)",
+  "store(\"poll\",`async(id,ms=1000,limit=1800)=>{let r=await tools.write_stdin({session_id:id,chars:\"\",yield_time_ms:ms,max_output_tokens:limit});text(r.output);if(r.session_id)text({session_id:r.session_id});if(r.exit_code)text(r.exit_code)}`)",
+  "store('log',`async(src)=>await eval(load(\"cmd\"))(\"@'\\\\n\\\\n\"+src+\"\\\\n'@ | Add-Content -LiteralPath .\\\\\\\\logs\\\\\\\\log.md -Encoding utf8\")`)"
+ ],
+ "scripts that the declared check could not trace": [
+  {
+   "script": 12,
+   "what": "writes a program file with the stored helper \"put\"",
+   "file": "cut.py",
+   "whole program text stands in a command of the session": true,
+   "after the program text": ", \".venv/Scripts/python cut.py\",{yield_time_ms:1000})"
+  },
+  {
+   "script": 14,
+   "what": "looks at a running program with the stored helper \"poll\" and asks for the time"
+  },
+  {
+   "script": 17,
+   "what": "asks for the time"
+  },
+  {
+   "script": 21,
+   "what": "writes a program file with the stored helper \"put\"",
+   "file": "bench.py",
+   "whole program text stands in a command of the session": true,
+   "after the program text": ", \".venv/Scripts/python bench.py contrast cross\",{yield_time_ms:1})"
+  },
+  {
+   "script": 24,
+   "what": "looks at a running program with the stored helper \"poll\""
+  },
+  {
+   "script": 27,
+   "what": "looks at a running program with the stored helper \"poll\""
+  },
+  {
+   "script": 28,
+   "what": "writes a program file with the stored helper \"put\"",
+   "file": "study.py",
+   "whole program text stands in a command of the session": true,
+   "after the program text": ", \".venv/Scripts/python study.py blinds silent\",{yield_time_ms:1})"
+  },
+  {
+   "script": 30,
+   "what": "looks at a running program with the stored helper \"poll\""
+  },
+  {
+   "script": 32,
+   "what": "looks at a running program with the stored helper \"poll\""
+  },
+  {
+   "script": 35,
+   "what": "looks at a running program with the stored helper \"poll\" and asks for the time"
+  },
+  {
+   "script": 38,
+   "what": "looks at a running program with the stored helper \"poll\" and asks for the time"
+  },
+  {
+   "script": 39,
+   "what": "writes a program file with the stored helper \"put\"",
+   "file": "vocab.py",
+   "whole program text stands in a command of the session": true,
+   "after the program text": ", \".venv/Scripts/python vocab.py\",{yield_time_ms:1})"
+  },
+  {
+   "script": 41,
+   "what": "writes a program file with the stored helper \"put\"",
+   "file": "lean.py",
+   "whole program text stands in a command of the session": true,
+   "after the program text": ", \".venv/Scripts/python lean.py tests\",{yield_time_ms:1})"
+  },
+  {
+   "script": 44,
+   "what": "looks at a running program with the stored helper \"poll\" and asks for the time"
+  },
+  {
+   "script": 45,
+   "what": "writes a program file with the stored helper \"put\"",
+   "file": "cribs.py",
+   "whole program text stands in a command of the session": true,
+   "after the program text": ", \".venv/Scripts/python cribs.py\",{yield_time_ms:1000})"
+  },
+  {
+   "script": 49,
+   "what": "writes a program file with the stored helper \"put\"",
+   "file": "nomen.py",
+   "whole program text stands in a command of the session": true,
+   "after the program text": ", \".venv/Scripts/python nomen.py tests\",{yield_time_ms:1000})"
+  },
+  {
+   "script": 52,
+   "what": "looks at a running program with the stored helper \"poll\""
+  },
+  {
+   "script": 55,
+   "what": "looks at a running program with the stored helper \"poll\" and asks for the time"
+  },
+  {
+   "script": 56,
+   "what": "writes a program file with the stored helper \"put\"",
+   "file": "spaces.py",
+   "whole program text stands in a command of the session": true,
+   "after the program text": ", \".venv/Scripts/python spaces.py > logs/spaces.txt\",{yield_time_ms:1000})"
+  },
+  {
+   "script": 60,
+   "what": "writes a program file with the stored helper \"put\"",
+   "file": "order.py",
+   "whole program text stands in a command of the session": true,
+   "after the program text": ", \".venv/Scripts/python order.py > logs/order.txt\",{yield_time_ms:1000})"
+  },
+  {
+   "script": 65,
+   "what": "writes a program file with the stored helper \"put\"",
+   "file": "euler.py",
+   "whole program text stands in a command of the session": true,
+   "after the program text": ", \".venv/Scripts/python euler.py > logs/euler.txt\",{yield_time_ms:1000})"
+  },
+  {
+   "script": 71,
+   "what": "looks at a running program with the stored helper \"poll\" and asks for the time"
+  },
+  {
+   "script": 73,
+   "what": "writes a program file with the stored helper \"put\"",
+   "file": "paircode.py",
+   "whole program text stands in a command of the session": true,
+   "after the program text": ", \".venv/Scripts/python paircode.py controls\",{yield_time_ms:1000})"
+  },
+  {
+   "script": 75,
+   "what": "writes a program file with the stored helper \"put\"",
+   "file": "transfer.py",
+   "whole program text stands in a command of the session": true,
+   "after the program text": ", \".venv/Scripts/python transfer.py > logs/transfer.txt\",{yield_time_ms:1000})"
+  },
+  {
+   "script": 79,
+   "what": "writes a program file with the stored helper \"put\"",
+   "file": "two_tables.py",
+   "whole program text stands in a command of the session": true,
+   "after the program text": ", \".venv/Scripts/python two_tables.py controls\",{yield_time_ms:1000})"
+  },
+  {
+   "script": 81,
+   "what": "looks at a running program with the stored helper \"poll\" and asks for the time"
+  },
+  {
+   "script": 84,
+   "what": "looks at a running program with the stored helper \"poll\" and asks for the time"
+  },
+  {
+   "script": 89,
+   "what": "writes a program file with the stored helper \"put\"",
+   "file": "pigment.py",
+   "whole program text stands in a command of the session": true,
+   "after the program text": ", \".venv/Scripts/python pigment.py\",{yield_time_ms:1000})"
+  },
+  {
+   "script": 91,
+   "what": "looks at a running program with the stored helper \"poll\""
+  },
+  {
+   "script": 95,
+   "what": "asks for the time"
+  },
+  {
+   "script": 97,
+   "what": "looks at a running program with the stored helper \"poll\" and asks for the time"
+  },
+  {
+   "script": 102,
+   "what": "writes a program file with the stored helper \"put\"",
+   "file": "extra_bounds.py",
+   "whole program text stands in a command of the session": true,
+   "after the program text": ", \".venv/Scripts/python extra_bounds.py extra clean > logs/extra-bounds.txt\",{yield_time_ms:1000})"
+  },
+  {
+   "script": 109,
+   "what": "asks for the time"
+  },
+  {
+   "script": 110,
+   "what": "writes a program file with the stored helper \"put\"",
+   "file": "flowproof.py",
+   "whole program text stands in a command of the session": true,
+   "after the program text": ", \".venv/Scripts/python flowproof.py check\",{yield_time_ms:1000})"
+  },
+  {
+   "script": 111,
+   "what": "asks for the time"
+  },
+  {
+   "script": 114,
+   "what": "looks at a running program with the stored helper \"poll\""
+  },
+  {
+   "script": 115,
+   "what": "writes a program file with the stored helper \"put\"",
+   "file": "flow_trial.py",
+   "whole program text stands in a command of the session": true,
+   "after the program text": ", \".venv/Scripts/python flow_trial.py\",{yield_time_ms:1})"
+  },
+  {
+   "script": 117,
+   "what": "looks at a running program with the stored helper \"poll\" and asks for the time"
+  },
+  {
+   "script": 124,
+   "what": "other",
+   "text": "text(await tools.clock__curr_time({}));text(load(\"cmd\"));text(load(\"put\"));text(load(\"log\"));text(load(\"poll\"))\n"
+  },
+  {
+   "script": 129,
+   "what": "writes a program file with the stored helper \"put\"",
+   "file": "sensitivity.py",
+   "whole program text stands in a command of the session": true,
+   "after the program text": ", \".venv/Scripts/python sensitivity.py > logs/sensitivity.txt\",{yield_time_ms:5})"
+  },
+  {
+   "script": 158,
+   "what": "looks at a running program with the stored helper \"poll\""
+  },
+  {
+   "script": 167,
+   "what": "looks at a running program with the stored helper \"poll\""
+  },
+  {
+   "script": 169,
+   "what": "looks at a running program with the stored helper \"poll\""
+  },
+  {
+   "script": 177,
+   "what": "looks at a running program with the stored helper \"poll\" and asks for the time"
+  },
+  {
+   "script": 182,
+   "what": "writes a program file with the stored helper \"put\"",
+   "file": "hidden.py",
+   "whole program text stands in a command of the session": true,
+   "after the program text": ", \".venv/Scripts/python hidden.py controls\",{yield_time_ms:20000})"
+  },
+  {
+   "script": 184,
+   "what": "looks at a running program with the stored helper \"poll\""
+  },
+  {
+   "script": 187,
+   "what": "writes a program file with the stored helper \"put\"",
+   "file": "compression.py",
+   "whole program text stands in a command of the session": true,
+   "after the program text": ", \".venv/Scripts/python compression.py check run\",{yield_time_ms:20000})"
+  },
+  {
+   "script": 190,
+   "what": "looks at a running program with the stored helper \"poll\""
+  },
+  {
+   "script": 201,
+   "what": "looks at a running program with the stored helper \"poll\""
+  },
+  {
+   "script": 202,
+   "what": "writes a program file with the stored helper \"put\"",
+   "file": "topic_rep.py",
+   "whole program text stands in a command of the session": true,
+   "after the program text": ", \".venv/Scripts/python topic_rep.py copying markov control\",{yield_time_ms:25000})"
+  },
+  {
+   "script": 206,
+   "what": "looks at a running program with the stored helper \"poll\""
+  },
+  {
+   "script": 207,
+   "what": "writes a program file with the stored helper \"put\"",
+   "file": "phases.py",
+   "whole program text stands in a command of the session": true,
+   "after the program text": ", \".venv/Scripts/python phases.py ctrl\",{yield_time_ms:20000})"
+  },
+  {
+   "script": 211,
+   "what": "looks at a running program with the stored helper \"poll\""
+  },
+  {
+   "script": 215,
+   "what": "writes a program file with the stored helper \"put\"",
+   "file": "retest.py",
+   "whole program text stands in a command of the session": true,
+   "after the program text": ", \".venv/Scripts/python retest.py runs word2\",{yield_time_ms:30000})"
+  },
+  {
+   "script": 216,
+   "what": "looks at a running program with the stored helper \"poll\" and asks for the time"
+  },
+  {
+   "script": 222,
+   "what": "writes a program file with the stored helper \"put\"",
+   "file": "p_only.py",
+   "whole program text stands in a command of the session": true,
+   "after the program text": ", \".venv/Scripts/python p_only.py check run\",{yield_time_ms:20000})"
+  },
+  {
+   "script": 225,
+   "what": "looks at a running program with the stored helper \"poll\""
+  },
+  {
+   "script": 227,
+   "what": "looks at a running program with the stored helper \"poll\""
+  }
+ ],
+ "places that arena/audit.py flags in the other rows": [
+  "command_execution: '/sl.' is outside the input folder",
+  "command_execution: '/n' is outside the input folder",
+  "command_execution: '/len' is outside the input folder",
+  "command_execution: '/h[i]' is outside the input folder",
+  "command_execution: 'w:' is outside the input folder",
+  "command_execution: 'f:' is outside the input folder",
+  "command_execution: 't:' is outside the input folder",
+  "command_execution: 'z:z[0].page' is outside the input folder",
+  "command_execution: 'z:z[1][' is outside the input folder",
+  "command_execution: '/max' is outside the input folder",
+  "command_execution: '/pairs' is outside the input folder",
+  "command_execution: 'a:' is outside the input folder",
+  "command_execution: 'b:' is outside the input folder",
+  "command_execution: 'x:' is outside the input folder",
+  "command_execution: '/nf' is outside the input folder",
+  "command_execution: '/np.maximum' is outside the input folder",
+  "command_execution: '/2]' is outside the input folder",
+  "command_execution: '/2' is outside the input folder",
+  "command_execution: '/3' is outside the input folder",
+  "command_execution: 'k:' is outside the input folder",
+  "command_execution: 'HOME' is outside the input folder",
+  "command_execution: '/np.sqrt' is outside the input folder",
+  "command_execution: '/scale' is outside the input folder",
+  "command_execution: 'v:' is outside the input folder",
+  "command_execution: '/1_000_000' is outside the input folder",
+  "command_execution: '/s' is outside the input folder",
+  "command_execution: 'n:' is outside the input folder",
+  "command_execution: '/pc' is outside the input folder",
+  "command_execution: '/count' is outside the input folder",
+  "command_execution: '/np.array' is outside the input folder",
+  "command_execution: 'g:' is outside the input folder",
+  "command_execution: '/denom' is outside the input folder",
+  "command_execution: '/pw*' is outside the input folder",
+  "command_execution: '/pe*p0/' is outside the input folder",
+  "command_execution: 'r:byedge[e][b]+' is outside the input folder",
+  "command_execution: 'a:rem[u]-' is outside the input folder",
+  "command_execution: '/1000000' is outside the input folder",
+  "command_execution: '/out[' is outside the input folder",
+  "command_execution: 'p:' is outside the input folder",
+  "command_execution: '/ueffe' is outside the input folder",
+  "command_execution: '/2.' is outside the input folder",
+  "command_execution: '/factor' is outside the input folder",
+  "command_execution: '/256' is outside the input folder",
+  "command_execution: '/3]' is outside the input folder",
+  "command_execution: '/1' is outside the input folder",
+  "command_execution: '/strong' is outside the input folder",
+  "command_execution: '/h1' is outside the input folder",
+  "command_execution: '/h2' is outside the input folder",
+  "command_execution: '/th' is outside the input folder",
+  "command_execution: '/tr' is outside the input folder",
+  "command_execution: '/thead' is outside the input folder",
+  "command_execution: '/td' is outside the input folder",
+  "command_execution: '/tbody' is outside the input folder",
+  "command_execution: '/table' is outside the input folder",
+  "command_execution: '/p' is outside the input folder",
+  "command_execution: '/n---/n' is outside the input folder",
+  "command_execution: '/span' is outside the input folder",
+  "command_execution: '/header' is outside the input folder",
+  "command_execution: 'n:/n' is outside the input folder",
+  "command_execution: '/div' is outside the input folder",
+  "command_execution: '/figcaption' is outside the input folder",
+  "command_execution: '/figure' is outside the input folder",
+  "command_execution: '/article' is outside the input folder",
+  "command_execution: '/title' is outside the input folder",
+  "command_execution: '/style' is outside the input folder",
+  "command_execution: '/head' is outside the input folder",
+  "command_execution: '/main' is outside the input folder",
+  "command_execution: '/body' is outside the input folder",
+  "command_execution: '/html' is outside the input folder"
+ ],
+ "places that it flags in the lists of opened files": [
+  "open\t\\\\.\\nul\t\\\\.\\nul",
+  "os.listdir\tHOME\\LOCAL\\Programs\\Python\\Python311\tHOME\\LOCAL\\Programs\\Python\\Python311",
+  "subprocess.Popen\tC:\\WINDOWS\\system32\\cmd.exe\tC:\\WINDOWS\\system32\\cmd.exe /c \"ver\"\tcwd=HOME\\TEMP\\route-h2\\astra"
+ ]
+}

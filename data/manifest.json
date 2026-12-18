@@ -1,0 +1,3359 @@
+{
+ "version": 1,
+ "state": "built",
+ "licences": {
+  "transliterations": {
+   "status": "CC0, stated on the site",
+   "sentence": "The transliterations \"have always been in the public domain\" and are made available \"in accordance with the Creative Commons CC0 licence\".",
+   "url": "https://www.voynich.nu/roadmap.html",
+   "section": "Licences and copyright",
+   "page_dated": "06/10/2026",
+   "checked": "2026-12-17",
+   "page_sha256": null,
+   "note": "Read on the page itself. There is no page hash, because the page refuses plain scripts (HTTP 406)."
+  },
+  "images": {
+   "status": "rights statement of the source",
+   "sentence": "The use of this image may be subject to the copyright law of the United States (Title 17, United States Code) or to site license or other rights management terms and conditions. The person using the image is liable for any infringement.",
+   "url": "https://collections.library.yale.edu/manifests/2002046",
+   "checked": "2026-12-17T04:39:05Z",
+   "page_sha256": "317d58fd9ea90392a83d9858a91eada3d0b41416a3c835857dc0154bd123a309",
+   "note": "The sentence is the Rights field of data/yale-manifest.json. The photos are not in git."
+  }
+ },
+ "required": [
+  {
+   "path": "data/sheets.csv",
+   "sha256": "72c1194cc54350bb8b63d499de284440f6805e15e03d4b6b69a8482c1cd26c26"
+  },
+  {
+   "path": "data/yale-manifest.json",
+   "sha256": "317d58fd9ea90392a83d9858a91eada3d0b41416a3c835857dc0154bd123a309"
+  },
+  {
+   "path": "data/image_pages.csv",
+   "sha256": "d204034425fd505fc81cffe54123c8611d8859e901a3f3d4e84240e8f2a0e223"
+  },
+  {
+   "path": "data/open/text/ZL3b-n.txt",
+   "sha256": "f8a1be3e4a46b0b646013dd1020eeb9d9f998e5521b1bed4e8ff5c2caaa4d9fb"
+  },
+  {
+   "path": "data/open/text/IT2a-n.txt",
+   "sha256": "690e785c765f51426d74fe14d6d9c3c20c8a9da392bc67e6bad0c791f23d8893"
+  },
+  {
+   "path": "data/open/text/GC2a-n.txt",
+   "sha256": "20acafdcdf98f60070fd0c4b3ca5811b52575496c2c4e0e80d61d4470a4adc15"
+  },
+  {
+   "path": "data/corpora/SOURCES.md",
+   "sha256": "13a849fc2fd77398c63ab75f683ea38b68c2f1148980c698072e9f645752b7bf"
+  },
+  {
+   "path": "data/corpora/latin/config.json",
+   "sha256": "2d2e7003b3d1d8532ea90cf23843d40cfe37283f47df27cf38ae39c0c4437b77"
+  },
+  {
+   "path": "data/corpora/latin/frozen.json",
+   "sha256": "ee22b6f197c4973e39e61b573d3e1c673b1ba99529bbe48846045395fabfc36b"
+  },
+  {
+   "path": "data/corpora/latin/model.npz",
+   "sha256": "4b983dd498fa0eed652639d744577d9a2d2a6efde857e11158a38cd7ade58359"
+  },
+  {
+   "path": "data/corpora/latin/controls.npz",
+   "sha256": "e6ce958664d2336b974a29e414f00549a7d98afd157becfbfaf9233bdc95b431"
+  },
+  {
+   "path": "data/corpora/italian/config.json",
+   "sha256": "abc26c465444c0ac50c59e41242fe349e83dca4eed4251adf0fc680976008c61"
+  },
+  {
+   "path": "data/corpora/italian/frozen.json",
+   "sha256": "32a014dd16cb84763302bf655f50d7b4ef654fa3db1a2ef864a2b95749491b37"
+  },
+  {
+   "path": "data/corpora/italian/model.npz",
+   "sha256": "95366ad0339cd547e52979440344b153800546654aebe26389cb04c43bd43abb"
+  },
+  {
+   "path": "data/corpora/italian/controls.npz",
+   "sha256": "446a0beb6d8780cc10dc60303ffd9386892ac77c152dee02dd92c294db4aa062"
+  },
+  {
+   "path": "data/corpora/german/config.json",
+   "sha256": "bfbadb2add407bd5c6b5c3e9878820812c9a5bff4b7251307ee89ae24d0f0fcc"
+  },
+  {
+   "path": "data/corpora/german/frozen.json",
+   "sha256": "d6c66a5becde9f9e266ae16e692b519199544fe31e1b4fd72fa53d9fcf08de3f"
+  },
+  {
+   "path": "data/corpora/german/model.npz",
+   "sha256": "9f4eff984d762251eedf6b4709a977e34cd44c1219dc6219d91f75475e67ce14"
+  },
+  {
+   "path": "data/corpora/german/controls.npz",
+   "sha256": "f4edc44008a7473903fc8ce5782dee5b7923f67c4977888c862a221882075da5"
+  },
+  {
+   "path": "data/corpora/latin_abbr/config.json",
+   "sha256": "4aea25bf5eac49e6eba1adeab6e4b551bccac4f9467e2795025c4a62befb4ea6"
+  },
+  {
+   "path": "data/corpora/latin_abbr/frozen.json",
+   "sha256": "4b1d37661c0fa3a2047611bea03f3fb851d9f874852deee562546fdc0b1cf124"
+  },
+  {
+   "path": "data/corpora/latin_abbr/model.npz",
+   "sha256": "c32902416a9aa95542de916cca6b6aaea731783cdcc5fd4c7eaf201e61942d3b"
+  },
+  {
+   "path": "data/corpora/latin_abbr/controls.npz",
+   "sha256": "15d91ed940bcadfc36291fc7c6859d1a57f2b6758df43c754897ed8252622f27"
+  },
+  {
+   "path": "data/corpora/german/ids.json",
+   "sha256": "e39948852ed0855b2edd136da1aefa73eda91c494f254f8943532e3916dd8c43"
+  },
+  {
+   "path": "data/corpora/latin_abbr/ids.json",
+   "sha256": "83e785f7ed618c0984bac40d5a5d3a98a20684563e3c52d959d3c8bea8c4a630"
+  }
+ ],
+ "optional": [
+  {
+   "path": "data/images/002_Front-cover.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006074/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "a2af37b5735b76e49a4fb2033f3ac54187d08aee7d910479c1fd04cb4e8b8a14"
+  },
+  {
+   "path": "data/images/003_Inside-front-cover.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006075/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "1f609ec3e91977e339099d1f864993f985246ac345e89896427392078b601dd2"
+  },
+  {
+   "path": "data/images/004_1r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006076/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "d02e73e9d81daa461d39beda0340b2acccadcd9db898605fc00b4f126e3e60bf"
+  },
+  {
+   "path": "data/images/005_1v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006077/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "43065eacad8a743816eb2b7d9acd8cf882a9bb498f1cea84602d12fede99f77d"
+  },
+  {
+   "path": "data/images/006_2r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006078/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "826533a0760798acf5a4caa01ac29fe95eb1ed13a9fb26ac82900a8aea11d53f"
+  },
+  {
+   "path": "data/images/007_2v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006079/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "ae2e9591c75389fe093e7f35d5c670781d196c253d472030dd4a1d1c86ae1cb7"
+  },
+  {
+   "path": "data/images/008_3r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006080/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "6ea4d4023a3b199463eee9e30508726a9314391f05a613bce3f87ae8d23fd151"
+  },
+  {
+   "path": "data/images/009_3v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006081/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "b9c19a872d6456fa58f76f15dec1d61bc80cc353fceff33f11abdaae87ce199e"
+  },
+  {
+   "path": "data/images/010_4r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006082/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "fb166d0fe36d8cb635bb73b1d70b7d62e51a5f1ebf896f51921bd1854a06d904"
+  },
+  {
+   "path": "data/images/011_4v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006083/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "afec0f17556cb8cec1f1bc529ba4b572fc32363702091bacda4c7c1e0ebf37bc"
+  },
+  {
+   "path": "data/images/012_5r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006084/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "e0e966c2a24f6b434b34cd1e1d4ee9aef2cec281c6ad071847e8e8b50d799acb"
+  },
+  {
+   "path": "data/images/013_5v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006085/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "c294a7576438c7673149f7b6294378127721daa5a48d045643feb812a6c49f40"
+  },
+  {
+   "path": "data/images/014_6r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006086/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "2e9e318c945c1a961ab676c81827b4ee71c993d3d02a1adb9365bbb007ffa4dc"
+  },
+  {
+   "path": "data/images/015_6v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006087/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "c05ffc33745eca87cb0387cf47868f2a0a62f2cf6c3f7929a35a2e64834c40dc"
+  },
+  {
+   "path": "data/images/016_7r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006088/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "fd4529ff994cfaefe9bf75966a59eede9ab0ea59e3514bf3aaf0a45c0df0e2a0"
+  },
+  {
+   "path": "data/images/017_7v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006089/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "81fed5fa8e1b174ff1176899b76d08003148445bdc6f68f3c7f59f8c6729e841"
+  },
+  {
+   "path": "data/images/018_8r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006090/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "2dfbbfab02ca4220a7ad1ade4b6be69d0401df9a64762e3883ffa87640e07e7e"
+  },
+  {
+   "path": "data/images/019_8v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006091/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "726c5a8de19709f2286423802e7d1e18f2c58cc558d5680e57a3377e9623ca1c"
+  },
+  {
+   "path": "data/images/020_9r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006092/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "a5f3a7b1a3f9c0e791a3365d801884c64d996749719d84ffb11f0f06fbb30925"
+  },
+  {
+   "path": "data/images/021_9v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006093/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "790a7493a31133cf9375fb7471d1d1167df4988bcadeb74ea2528a0ba562e693"
+  },
+  {
+   "path": "data/images/022_10r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006094/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "8d8d5636691bae1be1ff908afad1388c25c53154e8808be572675ae8500c2ac5"
+  },
+  {
+   "path": "data/images/023_10v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006095/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "5cff25a923f5e8173a2a8ad21ec247d7c9bd090ac379322d5dda4d17be916403"
+  },
+  {
+   "path": "data/images/024_11r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006096/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "5307f28c9c4f65506ea6ce6c46182de03463afc0a5cdcb59ca67453a2f18f811"
+  },
+  {
+   "path": "data/images/025_11v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006097/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "896a5297fd4ac6a4ca215ae5e000ac8d6a50ea6063283a28b42ba1974d681d51"
+  },
+  {
+   "path": "data/images/026_13r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006098/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "454eb5f05db936ed0cf729c3881af0ded0993bc116246c6c8fd0c2789f4e9833"
+  },
+  {
+   "path": "data/images/027_13v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006099/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "79ac3ff85ed178229cd4bafc6332c606684dd0eba37221758a7ec430c86544f0"
+  },
+  {
+   "path": "data/images/028_14r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006100/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "1c2b3a255fc01cb6db6f1c2e971ee93e6911ef1acc2ef0800a6a7eae2572945c"
+  },
+  {
+   "path": "data/images/029_14v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006101/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "97dbdbe273597957d62db2cf3a6d9769a0121cba1d0bb682c8008a6d2de622a6"
+  },
+  {
+   "path": "data/images/030_15r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006102/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "94d811f32199d1a092ff7eedb50ef6b7d3e35fa609093a55cdd3937a056b0edf"
+  },
+  {
+   "path": "data/images/031_15v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006103/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "d224773e2e39ef02719c25560e8072e6407bdea9f8d1bdf8da515adb5c2fc127"
+  },
+  {
+   "path": "data/images/032_16r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006104/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "1a7e9d3d9e6c647d73899317cf21c2967ded0e30517c5020e7c2093f6d99f265"
+  },
+  {
+   "path": "data/images/033_16v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006105/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "0001f9fb64430a47afa2c9dfa94e8eba1b6423ab0d3c3b9ae2a7c43e406d3a5e"
+  },
+  {
+   "path": "data/images/034_17r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006106/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "9ed091881b24f31504a5daa064c131f06b0bce10e8346f3dbe20de6cdaf2452f"
+  },
+  {
+   "path": "data/images/035_17v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006107/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "61070cc9fb18d90711adcab577dee66e7e7958b6733dcddb0b484d01388979ec"
+  },
+  {
+   "path": "data/images/036_18r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006108/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "01659aa94a6176b56c621f50c9cbe8c467836d6265a03d8edb1e97e236126e78"
+  },
+  {
+   "path": "data/images/037_18v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006109/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "a0f14ccc11f76d832def734e32e33dccea82222e0b198ac3d73c93e8d1fcc47f"
+  },
+  {
+   "path": "data/images/038_19r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006110/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "c05e13bd154a93d77e2f601f11d9bd886fdf4524a49dbae0339b0bd864f7283c"
+  },
+  {
+   "path": "data/images/039_19v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006111/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "7a64b4d65a273b4974ba51828e697f4053862975f826c13308421a1fcce0bcd3"
+  },
+  {
+   "path": "data/images/040_20r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006112/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "2090ee8a14985ae1db08d465bb9229a7490620ac9f5c288118f3c37cc4c9398e"
+  },
+  {
+   "path": "data/images/041_20v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006113/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "472ca57a0abf61ab000cd26c6065b007073a95a0cf662ff4cc7d4158c94b52b7"
+  },
+  {
+   "path": "data/images/042_21r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006114/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "0d28a9ed56ad63a46a0fa8be769600b635ea6cd703989016f1d07308cc067c88"
+  },
+  {
+   "path": "data/images/043_21v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006115/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "f10bf37a910e69fb8ea1f34d74b79522b6c7d0bebed77fe13ce40240f792ab53"
+  },
+  {
+   "path": "data/images/044_22r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006116/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "7bfb7bf49850d6d8df30ebae5a1ea8adc7b27bb714cb0e24453724805bd72a3e"
+  },
+  {
+   "path": "data/images/045_22v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006117/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "0243271c28759a1a45350cd058270a12ea131860652cf1a3f7c14e47fe4ed6b2"
+  },
+  {
+   "path": "data/images/046_23r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006118/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "accaf5bdc2bcbbb97171d591f8352258329671eb68d095f4fe3f556979ff2e07"
+  },
+  {
+   "path": "data/images/047_23v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006119/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "4ce0750cd5118df63ca35fe955dcf3add4160d2ddb5e2770e47bb9930e992fc3"
+  },
+  {
+   "path": "data/images/048_24r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006120/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "3700fe396154e836b0acd3da86aef1d307f9d2da773208e476ee9db2e80de9e6"
+  },
+  {
+   "path": "data/images/049_24v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006121/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "0b814f58b56dff9351ae0d2f0db18a965fd6d67bb9f8302265b76f8ce5cd9f87"
+  },
+  {
+   "path": "data/images/050_25r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006122/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "1089c404ba05823109860af916e7dba2833cf99b98834c1534f3c66fcfaad1a4"
+  },
+  {
+   "path": "data/images/051_25v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006123/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "0f135a9525a84dfccf038a2221c7178dfbfb3b1a1fe4b6d0f62aeb6e8b655d73"
+  },
+  {
+   "path": "data/images/052_26r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006124/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "a593efb741d70ec23ae25c3725dbf2c8e8b3f8d2392cea6eb06921ac5949a6db"
+  },
+  {
+   "path": "data/images/053_26v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006125/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "3378e154f7ef8a45405cb008277aa1dc2229388c456cd3c66438bcca54d02c6b"
+  },
+  {
+   "path": "data/images/054_27r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006126/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "978616e82efb3a452075ab98f7cde7351c373af0ecf668896c77af4f48abb9d5"
+  },
+  {
+   "path": "data/images/055_27v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006127/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "a84bedb17fc768a2e3c5e335b158c86cbef92636d010ef5811fa90b68951d608"
+  },
+  {
+   "path": "data/images/056_28r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006128/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "b7c3fa283b7d2647e512dac6a665c5d37945e5aab8e21798292069ef26d67c04"
+  },
+  {
+   "path": "data/images/057_28v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006129/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "2d325310e4ec264132340974cb71ec7f0cdb2f62820f97e644145dec72d84605"
+  },
+  {
+   "path": "data/images/058_29r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006130/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "ea8217a4cea6a3861e183a95e82d3e4ee3308aef8025bc2e9c9bce8a7a0c92d6"
+  },
+  {
+   "path": "data/images/059_29v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006131/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "1739f36ccfddb9121b2acec4faea712136aeeb4ad5fb2889ba5484549d791503"
+  },
+  {
+   "path": "data/images/060_30r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006132/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "df1a0812c502a83e77529d664416c5fec91f23353fd83f75f9d40c12fceb03b6"
+  },
+  {
+   "path": "data/images/061_30v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006133/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "d6eed32377c25b7c13b88e83cb6981a9d16b5dcbe3c433b7611c4e0105cb0035"
+  },
+  {
+   "path": "data/images/062_31r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006134/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "3968b083d7346a556796d60e97a9ea66a4bb911fa1d085cfa046e9e0b37edc64"
+  },
+  {
+   "path": "data/images/063_31v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006135/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "666bd3a13edd196866270ff7d8034b8c65695139087cd4ae0da6fdfa31133921"
+  },
+  {
+   "path": "data/images/064_32r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006136/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "fd6f925e17822b61b6339a768dff769f29b132ed6cb0ccb7efee616a1d4db26b"
+  },
+  {
+   "path": "data/images/065_32v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006137/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "e664856322574dcfb8bcf225a9d880ce28ab6d65bf6236e47624ae05c7d3764b"
+  },
+  {
+   "path": "data/images/066_33r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006138/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "28e6d9f02b9ca96b85275b7c6dd6e94453d3a2f5c6038d9966933d0229da9e74"
+  },
+  {
+   "path": "data/images/067_33v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006139/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "41b148c40e9cf73c63044c5415d3c2bbeebffc20153a36762f35e8134da42941"
+  },
+  {
+   "path": "data/images/068_34r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006140/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "4108828356258d68d2b53ef29d484f0648c269ecc4984781248e7803ba51e353"
+  },
+  {
+   "path": "data/images/069_34v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006141/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "2f68183982075a405f7e2cc11ea06b76b263f80f20f01083279e7f03dcb4f78a"
+  },
+  {
+   "path": "data/images/070_35r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006142/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "d190cd19497ea5e59b702d3abaf8513b3b706b79f16cd24947b5615efa455d71"
+  },
+  {
+   "path": "data/images/071_35v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006143/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "564412e99b04406f51afe2c8f9ab20320518b3e71b91deee48fb16ee1ad3ffbd"
+  },
+  {
+   "path": "data/images/072_36r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006144/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "807e9b5aa1ea72b90c39f71c5ae1cfa4aa0c303b4dd889340c2814f1cff62da2"
+  },
+  {
+   "path": "data/images/073_36v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006145/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "fbbf69e740ae7a922f7e4f6cff836004827df15ab917eb6bcc43430a5c89edc2"
+  },
+  {
+   "path": "data/images/074_37r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006146/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "4daf7373cfed96fcd9e3d6cb6a9a50cf413e27cc93cf507fee17bee93d8f6d28"
+  },
+  {
+   "path": "data/images/075_37v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006147/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "56d2086b7ce7a126a494d472276b0f5fe025775604a9afd55e5bd8e2ef6f8649"
+  },
+  {
+   "path": "data/images/076_38r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006148/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "9e4ea17ac6b9b184dae0a423bea8feab3eab48eb203dddcf786b3201e6e76b2a"
+  },
+  {
+   "path": "data/images/077_38v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006149/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "4a24360ad6ad267cbc3f8cc3b50a5b84e332b8d2bb655e85683e8b5de2768161"
+  },
+  {
+   "path": "data/images/078_39r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006150/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "c86b9bc0182e1385136465d92ce9c43f31320bfab55d7b2e87e1ea81a7330bf0"
+  },
+  {
+   "path": "data/images/079_39v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006151/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "13cafc785fd69c7471bc670480becc6338cf20682e1d196c2ef14f03abee8586"
+  },
+  {
+   "path": "data/images/080_40r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006152/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "540cff9e3a031c5de5ba9d5c7e388cd50980b0d225a1f89b97bda2c6f0de60b7"
+  },
+  {
+   "path": "data/images/081_40v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006153/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "bce0c42319b096126ad9fe0558ecfb8a61335867cbd1869e0865eaacf54c1087"
+  },
+  {
+   "path": "data/images/082_41r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006154/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "7631b874dbb3e2f48ade864485a0210cb207f2c7878181e458582beba86877ba"
+  },
+  {
+   "path": "data/images/083_41v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006155/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "bc753d5f30cfcbd5ad6479bb16205652d55b94da16fcbba1d78574674e3743ea"
+  },
+  {
+   "path": "data/images/084_42r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006156/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "5e86508e3ecdb425b791fdcba0305f51cdf9a78182d082055a3da0b55012660a"
+  },
+  {
+   "path": "data/images/085_42v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006157/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "bd2a7f2bbaf4c789d51f239248d81c151f4fc1c9f5ab6f51c148646a9d301f66"
+  },
+  {
+   "path": "data/images/086_43r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006158/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "cf92565c8f400c987e59359d77c297fc52afc2f6996bd60e5421cbc1074a4bd2"
+  },
+  {
+   "path": "data/images/087_43v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006159/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "13c816595b0ec2ae3ed702ff1b17fe1b3756faec0dbc51ca95ca04873206c133"
+  },
+  {
+   "path": "data/images/088_44r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006160/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "f9cd059bb34057bf9635a1d1443cafd3b358cdb64ec0c5e1ff73bfc091da0eb3"
+  },
+  {
+   "path": "data/images/089_44v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006161/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "dd57f4055f9c933913cf550f76b2786cdeeeeea74fd9641c55f148903e4cd3db"
+  },
+  {
+   "path": "data/images/090_45r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006162/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "32afa9bda4154db2e3236081b0d7603dfc34bf11b1844a5084881b764dafe4f8"
+  },
+  {
+   "path": "data/images/091_45v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006163/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "f49fcf1b8abb327483cdf272104a0dc628f31394a413908c866eb0094bd2d224"
+  },
+  {
+   "path": "data/images/092_46r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006164/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "bc11de34e89d67f2b61c63473c3273256aa45d3d6beac4195c95625c07422740"
+  },
+  {
+   "path": "data/images/093_46v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006165/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "bee511bff7d50d8ef83a70b598e1c2d8733cd1e6ad72b070f7fbd4e2171cb0ec"
+  },
+  {
+   "path": "data/images/094_47r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006166/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "5a0a7f262b1fbccb44cd7e6ae69097476b92ff38f4124a50532a79e4f2619033"
+  },
+  {
+   "path": "data/images/095_47v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006167/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "bcdae68e9bf1f172ad100b598b3189a2eff85cb7b67a151f7bb4a44f1f56f94e"
+  },
+  {
+   "path": "data/images/096_48r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006168/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "f34ccbd6fbb72b5a469ca16b1b07ded862be76e01e0dcf9133940ffdd10c672e"
+  },
+  {
+   "path": "data/images/097_48v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006169/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "c0ecc85912878c5c27ad64d560dd088e703ea95e68a87aaecb112a4aabcbe516"
+  },
+  {
+   "path": "data/images/098_49r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006170/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "c125a5ffc5121e31e07dbaebd4515d6375e2f71feff312690dc943e62e0d8d56"
+  },
+  {
+   "path": "data/images/099_49v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006171/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "3c03e0e8b3d3e75f93ba7a7619a029b7ffbe33d7243f32222ad59ac7555dfd96"
+  },
+  {
+   "path": "data/images/100_50r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006172/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "a48565bbb583e5b9564f7ad0754d1cbe5802a9d8af48e64825434ad1b05ad70d"
+  },
+  {
+   "path": "data/images/101_50v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006173/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "bbd4d60e069704fdfe91394ac07387022341c6cf08eb7d6d2160a34ea5b7677d"
+  },
+  {
+   "path": "data/images/102_51r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006174/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "d3335f9fe15abe0d4473e881f411f658fe7a4db70fcb03c13dad8a2f49cf6cc1"
+  },
+  {
+   "path": "data/images/103_51v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006175/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "7e794abb1dfddce9f2cee013a7f1aaec880b86e884ae17298354863b0108734e"
+  },
+  {
+   "path": "data/images/104_52r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006176/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "002748147666ab2ec1d81be186248a7a9b58e001a8b61a53498b8d7f49193206"
+  },
+  {
+   "path": "data/images/105_52v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006177/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "9792c5070fa339a220781439d0b8864d48b2e2dc071cd051b24e501d565ddb39"
+  },
+  {
+   "path": "data/images/106_53r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006178/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "a415de024d9cf57a8a607c764d9a8d038803dcaabda8a77f7325645fa0c73f89"
+  },
+  {
+   "path": "data/images/107_53v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006179/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "717481f74b5552c603f38ec3b2ae4de2f447320e18d3aaf368a8ccd211e1df11"
+  },
+  {
+   "path": "data/images/108_54r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006180/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "471b393530cf2f80116e8bcfb9712b43e991db175b919e594a1587cca21f2eaa"
+  },
+  {
+   "path": "data/images/109_54v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006181/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "97c02cfada6ad1c2450bdac0e345cddc4d4788570813b84ac65ccdcd360dbc13"
+  },
+  {
+   "path": "data/images/110_55r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006182/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "24e4b496a7e198a6bcd8d98044112d45418c157f2f2a54fdf997e01de6d53126"
+  },
+  {
+   "path": "data/images/111_55v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006183/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "0e9b1dac025cad189bc7258f41fb8cafc6fcff70f9c4e5bb4f85c9bb79ad5a80"
+  },
+  {
+   "path": "data/images/112_56r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006184/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "d81272aa14671b1b6672fe7556c15ac177c734685d9ef7448237a2cc08dc899d"
+  },
+  {
+   "path": "data/images/113_56v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006185/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "d92ba733bf53dc49e8d81df2d1873d5f36c52f98cf67292ea43e66a844a61cc9"
+  },
+  {
+   "path": "data/images/114_57r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006186/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "473727b2ea1dd000a4a15eaa57302a48c410d4f6e670abdd607cd7c7461ff98c"
+  },
+  {
+   "path": "data/images/115_57v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006187/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "2bf46dbeaaaab4a97075f46f503582da0eef2b352eb92277d7a3b6db1a3a0b8c"
+  },
+  {
+   "path": "data/images/116_58r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006188/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "2897cf3214d13176c9d708a9f4f9030752a50922271ade7286c0c2cd73b811fd"
+  },
+  {
+   "path": "data/images/117_58v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006189/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "7319cd29982e6ac56192d02b8546a4b65aace9f2e65f3c782a1c019a94d3b3fc"
+  },
+  {
+   "path": "data/images/118_65r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006190/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "dc7a0c45454665f33287804ec56f8eaa952a691540fc6fd434e79d75c7ce597f"
+  },
+  {
+   "path": "data/images/119_65v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006191/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "d3ebd8bfcf12a0a98f9ecc96ee345e82c7cc15d5c786c93c63ccd2f923ea1714"
+  },
+  {
+   "path": "data/images/120_66r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006192/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "47d6a239bb7dbdc8d5e1a2238f2e10cf533d8abb409338017761bd3aed0a7554"
+  },
+  {
+   "path": "data/images/121_66v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006193/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "8304c6ba3605207c67f4f843974e60e947b423f21255a06656d6af3055fa53ce"
+  },
+  {
+   "path": "data/images/122_67r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006194/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "0518312a566ee713a46c9887d8b8b9d7141d14095e360661789c1dad9b5c0d1c"
+  },
+  {
+   "path": "data/images/123_67v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006195/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "4799e8ebd8d968ea28dae919cfb86065566662b4e77c8b429d12e3e6e685638b"
+  },
+  {
+   "path": "data/images/124_68r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006196/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "4b0f31d1e08b8f026886aa599232b7dfcd33417b1eef43a44e619c3ebd21faa5"
+  },
+  {
+   "path": "data/images/125_68v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006197/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "06d33798cd4f901771b9869078d3f29f7e7ef5a490a9abc6dd09f3a3adec867f"
+  },
+  {
+   "path": "data/images/126_69r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006198/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "b830e74480830c0d5e8f7b56025473e051743f9ec50685b6fe316ecd493f0f01"
+  },
+  {
+   "path": "data/images/127_69v-and-70r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006199/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "709419c3c6861c216b1746261884e08a38f1b5a2b052ad129e78cdd73697b5e9"
+  },
+  {
+   "path": "data/images/128_70v-part.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006200/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "062ff6a9f14d0c16eb12dc8f6dc480771b7c19746ebdb20302b998e66181ccea"
+  },
+  {
+   "path": "data/images/129_70v-part.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006201/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "c8f24b6be5451aba49eb793784c43cb7fc8341dca8a58ff43fc1eebf4877b60c"
+  },
+  {
+   "path": "data/images/130_71r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006202/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "6405841a75a8fa24dd9e5c93ad090ee56bf26c77757f3b1634487e27b509e61b"
+  },
+  {
+   "path": "data/images/131_71v-and-72r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006203/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "45f7caf4b58744fdcd4928887661b56a135538a5a40a24fea6ca6c5239898269"
+  },
+  {
+   "path": "data/images/132_72v-part.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006204/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "2552b2eafb7948d182e52ec49e96a5d92a774917924aea594fb1ac3af3bfcdc5"
+  },
+  {
+   "path": "data/images/133_72v-part.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006205/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "c0ac0dbc3e4b4a6eb2b8edf26dc762a7f9bf26ac9c385fa6bdc770725622b1e7"
+  },
+  {
+   "path": "data/images/134_73r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006206/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "5bc8e07dbd61cc1f218cfc4449cd527be118aa7884878ec4c8e568e9c2d89bad"
+  },
+  {
+   "path": "data/images/135_73v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006207/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "4227e5261bb5986e605ddb4f58fa1526640955d778c06916a1c34734bb431141"
+  },
+  {
+   "path": "data/images/136_75r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006208/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "6fd33917722a97ef0c93f905885963332645c1a1c81f60f03a165b12007a7fc3"
+  },
+  {
+   "path": "data/images/137_75v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006209/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "654edf15a65d1a2bb0d7bb4995f8f6fba1625d5eed847c9b6969d1c44e385a23"
+  },
+  {
+   "path": "data/images/138_76r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006210/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "39d264ab4e6fbb9cad1de45b7efedb6f4b9cb497cb587214926fcbaf6590ec68"
+  },
+  {
+   "path": "data/images/139_76v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006211/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "affdb2ff70e84ae277d3d30d18b3a468bd4eded393f70514978ad8b0c48df49e"
+  },
+  {
+   "path": "data/images/140_77r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006212/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "9ad387ccea37cd8a25ce9602817eb19af5105c545a238203715efe454e5b24ad"
+  },
+  {
+   "path": "data/images/141_77v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006213/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "e2e2f629753bfe6a9c111d8157ac63cfc4524966cbf367ddaaffece07cffdab2"
+  },
+  {
+   "path": "data/images/142_78r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006214/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "0054f691ac8fddcac324fba6b385f8ad578cd0f2f9879d5498a325bab0310893"
+  },
+  {
+   "path": "data/images/143_78v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006215/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "9c574f3a564cc55252633174784745a075689be93a9c7249f381f71434f282e0"
+  },
+  {
+   "path": "data/images/144_79r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006216/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "a0f51d21267270b55ac69fc947a4a3443e2a32fc263b162c51a27ad9745eb979"
+  },
+  {
+   "path": "data/images/145_79v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006217/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "81d647bbc752211d5bf671f7791c59fc8dceaa60e20e7f7a075319b44ed879c1"
+  },
+  {
+   "path": "data/images/146_80r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006218/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "81223a0b0aa0a24fe821cf62a9bdf4ac504f222ab3cfcb89fcedd7946bceada0"
+  },
+  {
+   "path": "data/images/147_80v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006219/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "29c94fba8ec872eb71faab93fc4a02e09cd4ef31d1b9001bd44f011d141cfb0b"
+  },
+  {
+   "path": "data/images/148_81r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006220/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "e5e83f606eb9c3089051035f53ea694bcb1dadb5a93ee0064019c903ec6802fe"
+  },
+  {
+   "path": "data/images/149_81v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006221/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "bb1a2316e7fc2966f5761f591d79339c75dcfbc6c2c9ab2b88a37e800266d4bf"
+  },
+  {
+   "path": "data/images/150_82r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006222/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "269cb42307824ab82764f80009429e58d98c649371d8efe10d2a1f54132a21ef"
+  },
+  {
+   "path": "data/images/151_82v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006223/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "4c86853e2d6e62690ec0106dcc3812c95f009022b06e7edfd347386728003142"
+  },
+  {
+   "path": "data/images/152_83r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006224/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "dc353557586906cbe4210f503cc57af58599a3948517fb45b1d222760be96729"
+  },
+  {
+   "path": "data/images/153_83v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006225/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "dc4610b14efc89e3eded3b887b28b95f8c98a07adb4bed6d83a10e37daf0c7e9"
+  },
+  {
+   "path": "data/images/154_84r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006226/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "7e8fa7c29b6c6ab462ad5359bdabfcd60505622700f6e5cb18478d20cbd79fbe"
+  },
+  {
+   "path": "data/images/155_84v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006227/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "e47d19f00b8c50c3216c4e48106c0b229c61091b403f52bb084bf89fa9fe5f6f"
+  },
+  {
+   "path": "data/images/156_85r-part-part-of-85-86-foldout.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006228/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "630363719d71b356384a71aaded860df772fd23ad28dd8e6dc2db9901b6e08a1"
+  },
+  {
+   "path": "data/images/157_85r-part-86v-part-part-of-85-86-foldout.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006229/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "dde619e85e35601b9206051389873f6cb092a17f04a8fcd02b32fe3961ea37ce"
+  },
+  {
+   "path": "data/images/158_86v-part-part-of-85-86-foldout.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006230/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "4c5f7642e7da2be07242968faa92a2d0bb1cb88e8589d30f5d2acbfc3cc7e0be"
+  },
+  {
+   "path": "data/images/159_85v-and-86r-foldout.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006231/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "4b08afeee514691b0a511099ca299aed544d6fd1782b7dee8df163dfc06354ed"
+  },
+  {
+   "path": "data/images/160_87r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006232/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "eb9c7020f670d4d9070a4d37130db9e250b9b4ecf33ab34ffb0596512fa53a6c"
+  },
+  {
+   "path": "data/images/161_87v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1043429/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "3bac9e01c7bd848fa947b4877d1166f8e9f38822c7bd209e9574a88f6cb181c0"
+  },
+  {
+   "path": "data/images/162_88r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1037112/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "a1d21ccad0df430b47f3b3df2829bbefb8c4d1644cb70310e6d1de4b01c20013"
+  },
+  {
+   "path": "data/images/163_88v-and-89r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006233/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "3b553c70d0c068cb39a276d391127165c5d9d868ec08e7f5eb2e73b32bb95d1e"
+  },
+  {
+   "path": "data/images/164_89v-part.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006234/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "b6b0dd8ba7cd316f3b09a8b156d1eed0eb36ad8ec9086b975969f4f8f7dd5406"
+  },
+  {
+   "path": "data/images/165_89v-part-and-90r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006235/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "6aaa777945f288a8ba206921709292eaaf4ea972f9a0bb59cdf3040aaed3e15a"
+  },
+  {
+   "path": "data/images/166_90r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006236/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "f315895bc403e9b78bdda4d207789ed7b5a38654a47715e4571fdfc140c619c6"
+  },
+  {
+   "path": "data/images/167_90v-part.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006237/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "4fe01cc0f7c1424c62cdd0fbd83092ab928493b908970b05eb112ab9d91a7793"
+  },
+  {
+   "path": "data/images/168_93r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006238/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "e8ab4d7dcf7d758e2f0e05f9579ef5366a846c273f309ae603616a5e74bbec3a"
+  },
+  {
+   "path": "data/images/169_93v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006239/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "ed9a4f5e3c4be33611749ce05c303aa7553c5cf3523882d87d05c7aac86e0e32"
+  },
+  {
+   "path": "data/images/170_94r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006240/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "ad33592ad7f29a6e9fc6b9e45444286231f06a903d95b54d1195b17cfdca417b"
+  },
+  {
+   "path": "data/images/171_94v-and-95r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006241/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "04405b1d121a3c73571bad7f5b887b8cf3776a829ee6482e8a82ca095918071d"
+  },
+  {
+   "path": "data/images/172_95v-part.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006242/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "9cdbb63ffcc2b43314bf5b9d812e59f1c0f0ce17c811270bc977a1ae71e7a960"
+  },
+  {
+   "path": "data/images/173_95v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006243/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "e9f7a4ceb162f393086b1f0be4d5c11edf4d72b8e8ea3420fdb13d8ff58efb51"
+  },
+  {
+   "path": "data/images/174_96r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006244/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "3feb9d44f6498e7dc085dd9f3eee9a5f29db941d2d401accd54948d5fae3b613"
+  },
+  {
+   "path": "data/images/175_96v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006245/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "7aad14a896b53ddc78f3c7239d358389f215654c26fd9db7dfc43329439c1f15"
+  },
+  {
+   "path": "data/images/176_99r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006246/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "f17eba5496a1b1d92f589c33ee9be256a379ec8d2bba3da1ebe2ff5a2e3e2901"
+  },
+  {
+   "path": "data/images/177_99v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006247/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "111f6dfc34b8ecb9230cb5a0d144afef4cbd788048ddda2f440108941c91d5e5"
+  },
+  {
+   "path": "data/images/178_100r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006248/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "6dcf72a0d7eac14da2232987c9cc1521e6d70c9f0f92d3eb39b55fc075520429"
+  },
+  {
+   "path": "data/images/179_100v-and-101r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006249/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "72637b9770f40f7a8ff6b96a551e64775e88994ae69bafec0b43d48974364c33"
+  },
+  {
+   "path": "data/images/180_101v-part.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006250/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "1122f1b13afdf1509402334816f95e5e9baa2b6c94aa9e347b04aa2e4e54f36b"
+  },
+  {
+   "path": "data/images/181_101v-part-and-102r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006251/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "30fd529fc6bf8999d5be48024ee6a1676af55e8d66dc0a4f77993fe2565e9d94"
+  },
+  {
+   "path": "data/images/182_102v-part.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006252/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "8cdb1030d805b968932146124915cb0d86f7abf853167ffec028b59599820fad"
+  },
+  {
+   "path": "data/images/183_102v-part.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006253/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "e3ed770ad77b1c1127b8e60b2ee2d9e226ab4089d4861b85dbf22299925397ce"
+  },
+  {
+   "path": "data/images/184_103r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006254/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "28a65644ebf9a16dc41c073e6535117d924765fae6af474dbd1e3fe2b167beda"
+  },
+  {
+   "path": "data/images/185_103v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006255/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "dd2444928b8dd5d1e60fbd58e04e4be38ed877f9d491058a7c6b779ceb18a75b"
+  },
+  {
+   "path": "data/images/186_104r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006256/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "2ee5f2a32ed2e242d60dcb34398c9b8be6af0341872a476e3905f1314ebe716f"
+  },
+  {
+   "path": "data/images/187_104v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006257/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "c6caadfdcdcc2afb0351ecb3b9f94cdc8c61be0cf005aa16d16aea024e336ccd"
+  },
+  {
+   "path": "data/images/188_105r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006258/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "0401750e6d83ed74cd4fea79f99c2aba5e2c8dcd90ed0f2641be81c7b722e82f"
+  },
+  {
+   "path": "data/images/189_105v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006259/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "540787c3d0aa7a13c1cc620fe222a13d0b2409eaa69e19de56d2544cfdf3c678"
+  },
+  {
+   "path": "data/images/190_106r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006260/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "1aad6bd53b227df51ba6f9b19812558a8b4f4313f97dd1a8b272ee4c60fefb31"
+  },
+  {
+   "path": "data/images/191_106v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006261/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "41e4c5cd7a0b171517dea7724fc3b858ffe38293f043f317061e93a99c47ffc5"
+  },
+  {
+   "path": "data/images/192_107r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006262/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "eb97d7b784be55eaa92781031d3ccefc3e37f9eda41314a9ed996e711a041a58"
+  },
+  {
+   "path": "data/images/193_107v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006263/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "46316d4cb82f2ccdd1c8d414ee99ad60f72d6154c28b888d00c484245d75704c"
+  },
+  {
+   "path": "data/images/194_108r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006264/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "afad28189500567259ef2041cd1c591644bf6d6c86ac6a39cd1c09503693ad76"
+  },
+  {
+   "path": "data/images/195_108v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006265/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "df3fce237ad489c5fcdc1c8dab2a5b21b7c338bc3b88ca588cc79434f9499a7b"
+  },
+  {
+   "path": "data/images/196_111r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006266/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "12ea5325dcdc68d0ea9480bb369d1d95b4dc3accd1ff0d9b84beea8827cfdf31"
+  },
+  {
+   "path": "data/images/197_111v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006267/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "00729a36de336f57b387fc364441057b31b4bc51f6c5e915352d9185121cbcbf"
+  },
+  {
+   "path": "data/images/198_112r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006268/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "f59b3420ff3fdbe6f360c12993304a12b11acdef1a2978784efcd77541c0d9b3"
+  },
+  {
+   "path": "data/images/199_112v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006269/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "c421f574928c767cada83c01295370c078b66234610d262e286079a7a5a4cc1a"
+  },
+  {
+   "path": "data/images/200_113r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006270/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "ad748f9012b174be520b7ac837fdadf913e49a696323920ca655ecf5474afb5c"
+  },
+  {
+   "path": "data/images/201_113v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006271/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "d5b4940ea3d934848bf98c751616172339e8f0e587e41aaea15023e1a314eca3"
+  },
+  {
+   "path": "data/images/202_114r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006272/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "fc76cfcb2e6f8911b3928c59772c9c4eca7854dd2a260bec81972f78b883aa37"
+  },
+  {
+   "path": "data/images/203_114v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006273/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "159d08488392d651c1818e825d3defce83187ad6997610d179dbfe76be30e4e3"
+  },
+  {
+   "path": "data/images/204_115r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006274/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "6de34408de10afa401805534c691341824f0660e054d836f9be5e8620cb17668"
+  },
+  {
+   "path": "data/images/205_115v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006275/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "5700486404459fe1abfc11f6347aa0171bd651e39bcf71d594beecfb170ed8a3"
+  },
+  {
+   "path": "data/images/206_116r.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006276/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "4451503bbcbf9f9ab541c65c630bd37bfb06991c708abf29b2ad184ee09ac20c"
+  },
+  {
+   "path": "data/images/207_116v.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006277/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "0f2e8691a66f255159b28f3fc2984633016f96c30c6d4d89cff6396708e5bb17"
+  },
+  {
+   "path": "data/images/208_Back-flyleaf-recto.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1037113/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "0866fe9ca5683fb6f29044fe8ffcbc4c5e76c9e11055868484af57d00d3ab4fb"
+  },
+  {
+   "path": "data/images/209_Back-flyleaf-verso-inside-back-cover.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006278/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "72fea8bb59c1e1164e022f9e41f269a16247b09775228eb3f5f05b494135b7b5"
+  },
+  {
+   "path": "data/images/210_Head.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/11868207/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "5fa43ddc7715b7e339926272bde77de076aadf3e4ab69fcc2a395fa6f8fa791f"
+  },
+  {
+   "path": "data/images/211_Tail.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/11868208/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "4a789f649dfc003ec1f2cc37192700f8faada479909022821d020b3fa0351e5d"
+  },
+  {
+   "path": "data/images/212_Fore-edge.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/11868209/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "dfc7c73ea388977bbb91df85ec7154fddd1890448524a2126745d7e53a6ff4b9"
+  },
+  {
+   "path": "data/images/213_Spine.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/11868210/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "76aed62e4f92adf94b6adedb372e5e3501c4bddef19441d592834b223ae47cfc"
+  },
+  {
+   "path": "data/images/214_Back-cover.jpg",
+   "kind": "image",
+   "url": "https://collections.library.yale.edu/iiif/2/1006279/full/full/0/default.jpg",
+   "licence": "images",
+   "sha256": "1fb21ed63cbf1c99411936a8e0832b3161adfbf2377e0bc202a07578332f290e"
+  },
+  {
+   "path": "data/pages/002_Front-cover.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "aa2ce66366d63d831d4b9545580f75301fc7e2ce0fbdf6c28ce68a96cf3b0171"
+  },
+  {
+   "path": "data/pages/003_Inside-front-cover.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "729268edb8599d9a42ca513104a4cdb1d4a2135228fe18cb414524bb14586b5a"
+  },
+  {
+   "path": "data/pages/004_1r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "2355010b9442b2c1bbf72a9e5107fb27f8ed93a5552de48e59c405531d5f88b8"
+  },
+  {
+   "path": "data/pages/005_1v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "6906c229be0720643e49193952fffa2b759279b057b46af912b17cd9e95cabbc"
+  },
+  {
+   "path": "data/pages/006_2r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "e8bc79ca129e0c4ebd118986916c336ed809c9f278d55976d9d108ea75d44b73"
+  },
+  {
+   "path": "data/pages/007_2v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "c38fdf5792d775dcbfae22069a3085500924094b77f2114dd56d09176aeb42dd"
+  },
+  {
+   "path": "data/pages/008_3r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "7b895b6ba62ad80e68f4a8296698089344e80a88e38ff7b4d944e20e555ac335"
+  },
+  {
+   "path": "data/pages/009_3v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "e191d00c278388752b38e7d0efd196f934e92e8e2cb7ec247deb4297096db081"
+  },
+  {
+   "path": "data/pages/010_4r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "d7038716be7a81642e18691ca1d9cb792995ae2fbfdd37b5c85d6b69e69d7395"
+  },
+  {
+   "path": "data/pages/011_4v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "53e273ee0a6ef0912929ac5e10fcb4a5b18b55265f25cea5a9afabfbe580e9bf"
+  },
+  {
+   "path": "data/pages/012_5r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "8ff036b0a4366fad94c0be7973efc78d82ff363232a5bd599f3e320bd90d2afd"
+  },
+  {
+   "path": "data/pages/013_5v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "35744e25ab6c22abc9d81f2dc718c5f7fb107af120e0e4bc2eb9512e1427d6ea"
+  },
+  {
+   "path": "data/pages/014_6r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "fb8d29cb872a84ac0a1d1352b9d25e4c5cd2b24217d2f1f5a31b2dc2ba7c9988"
+  },
+  {
+   "path": "data/pages/015_6v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "1948536a308797cc9146a8742f0f2e2cdb01865c7ac3e0805e3012277b18bf8c"
+  },
+  {
+   "path": "data/pages/016_7r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "23c6d62116e42e15738dcb76f4474c55d69b543be3f827ee96ed4c072ab083b4"
+  },
+  {
+   "path": "data/pages/017_7v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "86fb879f2dd6582e7c803938824f967578d377a1d4b294e0ca56e59023ff7640"
+  },
+  {
+   "path": "data/pages/018_8r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "a67ba2597dee996c48dd656bdebb84e2e5b01ca04187ba6cff0b79fe03e4b23a"
+  },
+  {
+   "path": "data/pages/019_8v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "e5bf30f1ff7f98c6d6c733bbb7c0d563a3e0c50bc664e873d45cd4f742f46862"
+  },
+  {
+   "path": "data/pages/020_9r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "a146f787d2ef1a12f0afcebbcdb147a64145435838b905f13ba6c6e601805e26"
+  },
+  {
+   "path": "data/pages/021_9v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "664ae437fbce1d4cb8bd790eb36e2ed7250b90658fc0457f488940c1be1e7e54"
+  },
+  {
+   "path": "data/pages/022_10r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "e7fd5d0feee255aa12c9dbd4ebed41f0df87cbc128ffd66f8e2f09deb3d0ca12"
+  },
+  {
+   "path": "data/pages/023_10v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "633baf6fb1e3eef9c96e5910302b4b2cfda0ce329246bf9bb0f7facd3611674b"
+  },
+  {
+   "path": "data/pages/024_11r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "5d58a526ba45b8d61d2c1d686794af5b7835efc0de406e102ac1a7023886b49b"
+  },
+  {
+   "path": "data/pages/025_11v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "1b08b2cf0f1112230fc827cb01d923744b68ff8a47237199bff355c02d2c500d"
+  },
+  {
+   "path": "data/pages/026_13r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "eca4529f34d6b7db9e73bc48772bf36221f9b8441864c790fe3ea429d382338e"
+  },
+  {
+   "path": "data/pages/027_13v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "98d64901a76c63defedad815feb7b001be0e87ccf4262b9935a52e126df604c7"
+  },
+  {
+   "path": "data/pages/028_14r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "7ab015cbe3a75f8acccdbb425c1b12933c96cd7f79f4d7bf6bfac6ffc9ec24ea"
+  },
+  {
+   "path": "data/pages/029_14v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "8c7f6f732140010f2806d2d69c891ad33b0f325c5b331bc4dfcb52a521cc2513"
+  },
+  {
+   "path": "data/pages/030_15r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "f2684ac0a36a983a5adaad8e22b6351f9191c337dbe6bd56ddd7f78082588975"
+  },
+  {
+   "path": "data/pages/031_15v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "901767d15acd78b897dddafb63de213c703d7436346ace9dcf585783558521bf"
+  },
+  {
+   "path": "data/pages/032_16r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "a6d843dc00549b51459d8edc1882e248039b22de912a70466bdfb80743561146"
+  },
+  {
+   "path": "data/pages/033_16v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "ad5e57a3977d07241bf0f6c487316f8515b91a2af8f09f201b5bc8cf654c6eae"
+  },
+  {
+   "path": "data/pages/034_17r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "139ab1a4e45fc2f429e47234af67be6f5a502a65189ea2f00a380774ec3f08ec"
+  },
+  {
+   "path": "data/pages/035_17v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "58761e9c63abcc6a420d3f0026971b65b7c8f2c1cdd3dbe7f8c451199a7e055e"
+  },
+  {
+   "path": "data/pages/036_18r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "e83f67342507ea369ff4fd389e0b994548ca23ad0a8e163d06e2c228d8d99981"
+  },
+  {
+   "path": "data/pages/037_18v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "dfb5b5cc3a40fbfeea0f0a9a2b66eeee4ebdb63a9a1516ac8b59e8ca760ca195"
+  },
+  {
+   "path": "data/pages/038_19r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "21e5221cd9ee940b01603c020cd5ef5189bfccb61034d535f6389f44fb7644ff"
+  },
+  {
+   "path": "data/pages/039_19v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "e6f4f6f83eaac1f8c32e6280a73f6152d64694310734c2fe5c7d4934d4dd3a70"
+  },
+  {
+   "path": "data/pages/040_20r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "ef4f82d6ae08cbaa39ec6d18b5fdeae6dc0cdd1087d456d7fdad1295022f1d75"
+  },
+  {
+   "path": "data/pages/041_20v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "a32ad76b33c80d0f5198f66a1e5a0342272a66ae5671c0e9c8035d3f8b496417"
+  },
+  {
+   "path": "data/pages/042_21r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "d7bd8d513506fb224aac60aacca519e58960aa86a6a7e0a315fdc8e769bd7f9f"
+  },
+  {
+   "path": "data/pages/043_21v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "0709198aac9e0d39186d8c4a3afd2d919ea7ebdf60f2cd666731a10828d73bf7"
+  },
+  {
+   "path": "data/pages/044_22r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "663076c5ec06df4676f48a8f0d668f0248a8b095ed2e782e972d5bffefde1ac2"
+  },
+  {
+   "path": "data/pages/045_22v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "a70b9770efc9727910076e4574d513c704ce8749f8833909247f32bfbb7c1ae6"
+  },
+  {
+   "path": "data/pages/046_23r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "4d493b6158a4ba4af518b1834482a5cafdb0c3fd04189964a7e80ba359155879"
+  },
+  {
+   "path": "data/pages/047_23v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "c7cc000edd1006f833c6d3ba71b6564bddc9d5bc8d6541c1783c8c3f923d8c44"
+  },
+  {
+   "path": "data/pages/048_24r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "8c6ae4a1965184576303d83df6d2d55706eed6c0c8e44ee2069ab8a576b6aa50"
+  },
+  {
+   "path": "data/pages/049_24v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "82e66cef40fea4d99efad7d282af0110005e9b56566daec474dbe30bba917aff"
+  },
+  {
+   "path": "data/pages/050_25r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "3581e3747efdd6aeb100406f0b6a4a1daea20162fdba1cfccdf61e68b0ab3551"
+  },
+  {
+   "path": "data/pages/051_25v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "b2a8a465d30d8ae86ed75a122c47216b5be14510cfc44b409baa6f7511b74def"
+  },
+  {
+   "path": "data/pages/052_26r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "d516da9010b4e94d06c4beac8c438a23ad784eaed906d29d5ce4090165abe18c"
+  },
+  {
+   "path": "data/pages/053_26v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "ca3e0311f96f42bfd577305270aea2fd04efcba048db604f5722fdedcf9af7b0"
+  },
+  {
+   "path": "data/pages/054_27r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "f7744b82905953f2cfcf5d8273083c179d997e22658013a466747833b6b08916"
+  },
+  {
+   "path": "data/pages/055_27v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "640cc2debc59996eb46254348d1607db97096bda126fa83874e6070537eff60d"
+  },
+  {
+   "path": "data/pages/056_28r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "0d6a6d8858b8431e5fdb8aec05f4d3d50babcd6ddb1e67baa7213ff3923333f9"
+  },
+  {
+   "path": "data/pages/057_28v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "42da5f977b65d96dc9cb19c5410081c72136e18e74136fc2a32c802757402105"
+  },
+  {
+   "path": "data/pages/058_29r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "bd49348f3239326fddfc49db62ba0625583bb564d6b8e5b718b0628842c8d877"
+  },
+  {
+   "path": "data/pages/059_29v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "e15506b22fb97e824987f99ef796680731e2145c1b3162c2552094390f06adbe"
+  },
+  {
+   "path": "data/pages/060_30r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "6c8c65243b17f4e7fe113a54ded7c870b16451bff46d9cf97bd6a829949f485f"
+  },
+  {
+   "path": "data/pages/061_30v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "76ec30a88fea8b042e19a82f6de68042c22811c9c8318ccee9800e2ea0aa768b"
+  },
+  {
+   "path": "data/pages/062_31r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "aca7c3dbbdec8b78200ce6a941c0f074475b74022cf10e8f0932025b05a6384e"
+  },
+  {
+   "path": "data/pages/063_31v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "25237f0080b39892215ccfe211e98eb04d83424d3db9c63e89ee4fbca85004f2"
+  },
+  {
+   "path": "data/pages/064_32r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "270e9a46c0d1b91dd3ff01566a5429e4b8349c24f305021512eebfffb25df5c4"
+  },
+  {
+   "path": "data/pages/065_32v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "96535dca35a6f9b7840cd04376378c14d897591d5db1a38073adc7ed0da99733"
+  },
+  {
+   "path": "data/pages/066_33r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "5e2486021eb9dcd80ddfda4830d09245bb4896e8a0fbdaa9e5fffdfe3c16d6bc"
+  },
+  {
+   "path": "data/pages/067_33v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "f015fc1d3807fce8a15c276ca75c0f29284cf5f196a9a187e9de92002918e601"
+  },
+  {
+   "path": "data/pages/068_34r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "f3ae3651f1df983a3ae479b995fba156731586a74def9f079ee9b0b2add9effc"
+  },
+  {
+   "path": "data/pages/069_34v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "fb5533aa5b29c16104aa916ebb8fd778ff84d41e34cea15f23f4f82082ed5f7a"
+  },
+  {
+   "path": "data/pages/070_35r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "5dc13ebb63ce1b233e2f14dda211edec9cfbd38a3243b04e2ca4cd64a74e6ce3"
+  },
+  {
+   "path": "data/pages/071_35v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "ad3521dbe0c8a678e8467e2e90048c56661ff35f7144f10a3ce93279c179cd01"
+  },
+  {
+   "path": "data/pages/072_36r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "a31d2649cd69ac139a9351b3d72d53ff51bc7dd57bba4f2724cd81d3123cda88"
+  },
+  {
+   "path": "data/pages/073_36v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "fbfe880b823ed7385eb0876919177122ab44215977729da5a45ce2a706400bd7"
+  },
+  {
+   "path": "data/pages/074_37r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "be5ec57ad5cde196358fe2b4cbef1a791b959c9e75b053fa3237027899199f32"
+  },
+  {
+   "path": "data/pages/075_37v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "0c3083ab04b3a15b452e42a8176aa28db106f9b7cb12299dc01f2747f79839a9"
+  },
+  {
+   "path": "data/pages/076_38r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "9cacfc9b555568ae0b0aa0eb36f8c48e6fd1346ef736efce2a5e58cb0620b5f1"
+  },
+  {
+   "path": "data/pages/077_38v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "47b36fff022064323126c108aa856de42ae37d8adbd8a9ed8087b209e718b641"
+  },
+  {
+   "path": "data/pages/078_39r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "5afbe3fb2afcea7719afacd67767092d6587d05c37a7cad078e80c335a05b8af"
+  },
+  {
+   "path": "data/pages/079_39v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "f68f8fade8f3b574ce78f28b273c4589d82a6209f7bc71f88fbbda895edd6897"
+  },
+  {
+   "path": "data/pages/080_40r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "ebb5d923c944a5f9e910c18acd8d6e66985d2ee71666549359ef1b1d5934bb4b"
+  },
+  {
+   "path": "data/pages/081_40v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "26f225cb3f5b5cb30f59f263906e26f573733fc403756c344fd2c7ed9f13dbe3"
+  },
+  {
+   "path": "data/pages/082_41r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "962f3f8d2840e98b1f455fbbf925bea57e0085c4a1d9d772323c6fa01511a54c"
+  },
+  {
+   "path": "data/pages/083_41v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "98c0061acd472ab8ca751c92b567747ffb9ea6a413dd9dff84e3d4a5b60f96a9"
+  },
+  {
+   "path": "data/pages/084_42r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "f1ed16f46b67f21407a83b16cc2d6dac4008f1bf736cb08686b30748cc0d8395"
+  },
+  {
+   "path": "data/pages/085_42v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "43254ad098df0fd4d57a0c7153858ca405cd1903426aa626981db22dadf7ff54"
+  },
+  {
+   "path": "data/pages/086_43r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "a908453b696e6bc504d754755f45d4b2a36351a78966a1a835b09ffec947ae0e"
+  },
+  {
+   "path": "data/pages/087_43v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "b73e6604328772ef094bb66356cca2ac66b62c6ed59e383b0832835f2f1195a8"
+  },
+  {
+   "path": "data/pages/088_44r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "724d576e15295905f40fc1c31f7c66344babd67e43ba555acf4dec0b23f23ab1"
+  },
+  {
+   "path": "data/pages/089_44v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "620a14d242c2df36e6d2046be986b946c085350524bb2fd26d572f234652d623"
+  },
+  {
+   "path": "data/pages/090_45r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "3b17e5e1e64195e9e49ad20e9c8dfdf3b423487e4fc3349a3b25bb8eb4d92f17"
+  },
+  {
+   "path": "data/pages/091_45v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "9894911f0e8c299280b27d9995f2ff405e083e0a42bf9410a8bbb6787de68207"
+  },
+  {
+   "path": "data/pages/092_46r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "7c5a34d2819df2d42c48c84498dd625d876a30dc9379ed7527962e9e2395ec25"
+  },
+  {
+   "path": "data/pages/093_46v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "75361960c061d31b65a3068e052524c8862c4b067701c923d68e391285d56d57"
+  },
+  {
+   "path": "data/pages/094_47r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "41b8eef12c7893cbb3572e06a83af3ccf56bc57dc9b41271bf0f51e85a6c4c74"
+  },
+  {
+   "path": "data/pages/095_47v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "477ff7ef268d2d0133175d498be5500439accb330e26cc67b36ea50fdb1b2149"
+  },
+  {
+   "path": "data/pages/096_48r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "d43c6838f697f6a367515e3cdcd8d34ba50440ad776e3ee26242ac2afd3145f1"
+  },
+  {
+   "path": "data/pages/097_48v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "f0ba153f41686d0bcb702e115c09edee779a9a3b8b96db963c3efbdd211064de"
+  },
+  {
+   "path": "data/pages/098_49r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "bed5f858392c34e005e778325cad7f3abfcd86e788fb8495c76e88a1e688d565"
+  },
+  {
+   "path": "data/pages/099_49v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "5cfa463bd2f62d7dd74003b22ffbb3a58603ece9bbcdd752f46d92551c0cca9f"
+  },
+  {
+   "path": "data/pages/100_50r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "a5f66caac7d80c1e67285723d27899257355a7ea4cdfde5996baeba9ba1f2e98"
+  },
+  {
+   "path": "data/pages/101_50v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "ec1370b833ce75b906f0f1fe405c71fd8870e0ea72b987380c4c6c791986494a"
+  },
+  {
+   "path": "data/pages/102_51r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "f554e51a5e05f7eb78f179d710bdca63e64a703cea3b8149e054fbe2483fabbc"
+  },
+  {
+   "path": "data/pages/103_51v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "842493358257c940a17ed15c17e0d4ea3f415f6876c6dc9c44cba609e608ddd8"
+  },
+  {
+   "path": "data/pages/104_52r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "db5a569f4d64fbfae48c40365d63b7c0b7bd53ca0123c96157787b2ccae70c6c"
+  },
+  {
+   "path": "data/pages/105_52v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "79864844ca3534b1a0fe212f86c7687c13ae5f2a132e90870eb315e2c52e7fbd"
+  },
+  {
+   "path": "data/pages/106_53r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "207ed6ec5eaf10a62c657c57431825a0b6ed0f2bffdb034d06a8ecfec400f5f8"
+  },
+  {
+   "path": "data/pages/107_53v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "b5163640fddeced57dc295a564f3ce1437b63aff6f3dcd8bcb0accc5602054c1"
+  },
+  {
+   "path": "data/pages/108_54r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "def881cd96a43bbec015c1497bc1a9953358fc5846d0d0a72b8774dbb2b97362"
+  },
+  {
+   "path": "data/pages/109_54v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "3d47c239885b13e61531bd8255b62080c8e3e4f86f93bd9b941ac7e76f1a27a9"
+  },
+  {
+   "path": "data/pages/110_55r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "0cf977d64bb334c91ef853b6d746a984ae062b1bc2bf66f0821e93e2463b170e"
+  },
+  {
+   "path": "data/pages/111_55v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "8f0d7881e2c36e9603fbe20abaeabb291385c800174a8b5aaa98ca24e1259542"
+  },
+  {
+   "path": "data/pages/112_56r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "b5c47a68728b220d50adc5c032e5d6da8bb99dd108dab8b38994e54fec82b0ca"
+  },
+  {
+   "path": "data/pages/113_56v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "09c90f056b8f31f519eea692d1962a10e5e8145ca250ae4eda885cd80cac581c"
+  },
+  {
+   "path": "data/pages/114_57r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "5de6c53c7af379881ada905fbf08a35a8e26cb3b9eb831267ccafde59e62cc9e"
+  },
+  {
+   "path": "data/pages/115_57v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "13537c17105e19809aa0403dac850db59e3e507abebf8a2b34a68aa3a416f37c"
+  },
+  {
+   "path": "data/pages/116_58r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "dd567c4a11dc66f63eef8c2be828ba859aa3dcceb99b31819ec258ea42c063e2"
+  },
+  {
+   "path": "data/pages/117_58v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "1f31826d3eaeb3fdab17e21255113aa525edb233e0076249e04bcb33379b07b8"
+  },
+  {
+   "path": "data/pages/118_65r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "15439bd19d93c890f9c95bddd287bf94f5a87cbd4d61a6426d0d3c8bf55341f0"
+  },
+  {
+   "path": "data/pages/119_65v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "6e41f5541f129221ee42ee94500e3cb26b5d643f851a5651acd0a049e5b1c370"
+  },
+  {
+   "path": "data/pages/120_66r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "89a389788405637d40b60f7d601a827a5206b353b5a4c82be8e82a8e5196abe3"
+  },
+  {
+   "path": "data/pages/121_66v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "478e77ad34c988b1f7de21225eca53c3d6107c7a2a2d29e201c9b265a3977fb5"
+  },
+  {
+   "path": "data/pages/122_67r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "6eeb9d32667faf6f3e7d71d8b6cc0961751adadad1749ea3f8c483473ff4fd9b"
+  },
+  {
+   "path": "data/pages/123_67v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "3df780992b8ae9e57998bcba92a8339ba5875607f694c9ef0a636f3cfecf097f"
+  },
+  {
+   "path": "data/pages/124_68r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "a4c6509f33694804f5b0a21975d2dce656bebd90dc525d175d9253af81e44ee4"
+  },
+  {
+   "path": "data/pages/125_68v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "d4063bad9706e353f557c80315defd0f99b929b27047c5af6fd559bd12f618de"
+  },
+  {
+   "path": "data/pages/126_69r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "3b704cba618ba0174a6794777acfdebff6dac2e8324c84810fc010e7859843c1"
+  },
+  {
+   "path": "data/pages/127_69v-and-70r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "d3154b7402acfd32c6393f0fd7765dd62c542f5df2cbe54c06cea470d10bbc26"
+  },
+  {
+   "path": "data/pages/128_70v-part.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "ff35a45753b17a0359ec90e02bf155cca678e3e76ec9c5faff2cf2cb7557240b"
+  },
+  {
+   "path": "data/pages/129_70v-part.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "823ad922b4a37b2fbd19fb30030f3587d73b72f89d891aadacfac968c1d375e5"
+  },
+  {
+   "path": "data/pages/130_71r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "1834a67e40f975dc17b71ae589104dc0af6398e14d94e422b6abc53cdd73ec10"
+  },
+  {
+   "path": "data/pages/131_71v-and-72r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "d853a6477fd4026441a5aa83552cd948720e9e98ac0a03eb3801dcab06f793a9"
+  },
+  {
+   "path": "data/pages/132_72v-part.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "ed04cf5102021fba06aae3151f5c193314ffdfaf4051bcd1a7fb88cb059856c0"
+  },
+  {
+   "path": "data/pages/133_72v-part.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "8579c1c612d8a4b55e4f55abf80e62ee33e320c2dfb260f394a7cb1a82c5b5a9"
+  },
+  {
+   "path": "data/pages/134_73r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "c7c2f091f42a6f642919d2c3f4b64df460155676f2ea1eb477e044ade0d6e90c"
+  },
+  {
+   "path": "data/pages/135_73v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "4e085e666f9bd9ab17dc8d5f233086948b5e26c91214ea18ade15516a6422f04"
+  },
+  {
+   "path": "data/pages/136_75r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "081f53f9afaf052c27b3e93d583ef697364f2f5fdccaad336df80a5ac6b817a3"
+  },
+  {
+   "path": "data/pages/137_75v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "64b594ef818f52c19848997cafb39a7276a0d69120df083984e3714d620d5470"
+  },
+  {
+   "path": "data/pages/138_76r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "310eeb221ef078af34fe3730c14ccde1e4121e5f2dcda7936b573de7b7e1869b"
+  },
+  {
+   "path": "data/pages/139_76v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "3b633f633237351f86ccdb37c5735ef0ed2ab74e74f04e51fac2cd84ebe4e5eb"
+  },
+  {
+   "path": "data/pages/140_77r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "def2ebf3c5b9f4054072c8f9345a894d494fb80f91650cd47339ddfcda6d2fa7"
+  },
+  {
+   "path": "data/pages/141_77v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "1957781d2eb3cccdc6621841e640b3b4f970ad04588872e115ba7fdefa0c00f9"
+  },
+  {
+   "path": "data/pages/142_78r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "ff155fe47ce9841f018703202bc4960c0214d764b3bb9f0eaf4a09d007c8f8c6"
+  },
+  {
+   "path": "data/pages/143_78v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "39833952ef44e637b64ff0a4263934a11ce340e628b2130f27f261213bf8cec1"
+  },
+  {
+   "path": "data/pages/144_79r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "3d50df96a20bd36181975ccb4600c5b3ef9ac946b2b7dffb876e75f028e5ff65"
+  },
+  {
+   "path": "data/pages/145_79v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "cf94e0fc62aa551ff67068eebdc297af5910cddf3863ce2ed194efb627c31c68"
+  },
+  {
+   "path": "data/pages/146_80r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "d22f4fdbbe432d85252cdbe470af31bc032c028f510b554e450b743b17ef6724"
+  },
+  {
+   "path": "data/pages/147_80v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "2cde127c78cfb39a6cc41f1167eeb4af11ac2bd11972205a13c5b65b3f0aa111"
+  },
+  {
+   "path": "data/pages/148_81r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "1b67dd566f062b3ba0fe99aaddeaa7878e616f2f2a01f68fff4a768ce8db3feb"
+  },
+  {
+   "path": "data/pages/149_81v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "7bc8a18784e76ad40fec00d774d2804f961624d42f239c6a66ff9e332447a319"
+  },
+  {
+   "path": "data/pages/150_82r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "a045c6f9565b70b4f0e54fd007e5ce20b7a78419e1d4a76edaeea744bc47a2ae"
+  },
+  {
+   "path": "data/pages/151_82v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "ba5b6c0e2517c563dd94b75af9eee54ecc7d06122745c2548aec4ec2e1dcf467"
+  },
+  {
+   "path": "data/pages/152_83r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "8754479580e89c8c92c080326d8ab5586ad83f5f14fd8133f27dd8d46c6aaeb1"
+  },
+  {
+   "path": "data/pages/153_83v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "ec1ff22d26f2d65fd6b7179f94df2b0cfc74dda979a7c89d4e7f7aedf0aed044"
+  },
+  {
+   "path": "data/pages/154_84r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "8af041b4c77aa22a1a4ce49e7105c1bc68ab80c4b59ae85835b65afd67c7ee69"
+  },
+  {
+   "path": "data/pages/155_84v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "32d2494cd5d1340baed3492796e19fede91c5cae97d487da3febae840212df53"
+  },
+  {
+   "path": "data/pages/156_85r-part-part-of-85-86-foldout.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "552c12929711c9defde69ee6ac67987867ff12c19d375ccc26c79c09ee51b132"
+  },
+  {
+   "path": "data/pages/157_85r-part-86v-part-part-of-85-86-foldout.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "21ae4d8bfc0f29cae72f7a0b109ad52fc8ea489a82dde268a114fe612245538c"
+  },
+  {
+   "path": "data/pages/158_86v-part-part-of-85-86-foldout.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "59b7ce068b5ff9749e77e9eedff8b528704ce44f13060809726260aa0dab61b7"
+  },
+  {
+   "path": "data/pages/159_85v-and-86r-foldout.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "c436c1561da3ccf9ae8f3ab44a354732e6584c1bad24d727712c6d8522e6c881"
+  },
+  {
+   "path": "data/pages/160_87r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "d30df39a4d4a80b4473e08c1e1340a9d27c5fbcd315b142106e5255543546365"
+  },
+  {
+   "path": "data/pages/161_87v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "72c0f5780db52803e685d52e29127bec4ae03c0e79afc938ccfbf43ecc80511e"
+  },
+  {
+   "path": "data/pages/162_88r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "112af1b2dfb5d1ff2913307a44b872a17dbe5aaa81457acc8fb5c01b952bb176"
+  },
+  {
+   "path": "data/pages/163_88v-and-89r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "75cebee7352aadf0ea218731c8f7509d717bacd31655802df031c16a28bd5e44"
+  },
+  {
+   "path": "data/pages/164_89v-part.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "015a88a9002cd86d340f2b4952f2a0b301e3843c797120d3bf8cc6ca5176065b"
+  },
+  {
+   "path": "data/pages/165_89v-part-and-90r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "5ccd4152fe5440d6fb70eb894ca233b0972cd0418a9e110c691d2b679e253471"
+  },
+  {
+   "path": "data/pages/166_90r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "ad107c04e8074a4681e5fc877bc015e7c5141cec193b232ee1c3f235c7ecfdb0"
+  },
+  {
+   "path": "data/pages/167_90v-part.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "f2b40ffbe3ac37b4eba007f06ea5d441f555b34db7a86b1ab26ce4b4d8050ad9"
+  },
+  {
+   "path": "data/pages/168_93r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "047e54fd56fa49c8bbe5ce2b476c1595be9d79dd6eb2bcb8b59807ea913a0320"
+  },
+  {
+   "path": "data/pages/169_93v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "19579e3ab26fb554d2329f3d5e0e362abb1e30072ae5bb853bc4ac30a07eb513"
+  },
+  {
+   "path": "data/pages/170_94r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "8ed27b855b3042dfd8b6fb95aaed84c104279c617c471aff094b4b1e620cf429"
+  },
+  {
+   "path": "data/pages/171_94v-and-95r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "cca6487ef1db92820347b7565fde5cfb922eee577e085a0c4353796791e3a4a9"
+  },
+  {
+   "path": "data/pages/172_95v-part.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "bc0ec9d41b08185c27e8579c3dd567f3d41e44f915d967bb851b9273b174dc60"
+  },
+  {
+   "path": "data/pages/173_95v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "0006910c90285260701f7edf2e22f2442d380367c66b495080a1563789d434b2"
+  },
+  {
+   "path": "data/pages/174_96r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "f5abc71c8760ee6e629fd1541e7b585e7b8363511513df1d9902c14baf466510"
+  },
+  {
+   "path": "data/pages/175_96v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "00d73f651bc8baf8b29265e4535ef6f449bf0f59d8b554450b7536c5754d6df4"
+  },
+  {
+   "path": "data/pages/176_99r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "9152e55a460e442741e37fc227bf034390f9ffb814ca9d3994aec7c9975fc6ec"
+  },
+  {
+   "path": "data/pages/177_99v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "f0f2698e906c826ff37ec058ada6c5296952799db4b431298efd4b5a606d0aed"
+  },
+  {
+   "path": "data/pages/178_100r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "85197226185fb58aebe4551be31942d5b061f15eccd0ec2fbd7d823403a8acd0"
+  },
+  {
+   "path": "data/pages/179_100v-and-101r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "95d8dc49591dd33eccc93152ee102f688af70d941763300ede739a0292ac77af"
+  },
+  {
+   "path": "data/pages/180_101v-part.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "66e649d4a0107c025d073a3bd3e3824bbd8a85f8bce9db35b2ef43ac7ed2a1e2"
+  },
+  {
+   "path": "data/pages/181_101v-part-and-102r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "009197926cd659501bd2fd9ec77226333611a7ee338b4fc8e822a8afbc9872f4"
+  },
+  {
+   "path": "data/pages/182_102v-part.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "c69e494ba29c32d704065f8811f18baccf916078d3bb8701de2ba6ed12bd4ee1"
+  },
+  {
+   "path": "data/pages/183_102v-part.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "d0bc5761cd7bcb6163487be6a088d5bf21436686905bc9e5d9429cc0562e4b45"
+  },
+  {
+   "path": "data/pages/184_103r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "4a3dffee82008fb49b7a2bc6122261b9fa7c20f20a9eae64c6b6770ac71e8116"
+  },
+  {
+   "path": "data/pages/185_103v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "3bde334b0abb7df75345241ad347b2ed14df81fbec6f4f2fa870974e64b1040e"
+  },
+  {
+   "path": "data/pages/186_104r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "786b38146540170a3c902d4cfd8be8b86c5f89be4619fe11638ed3f5d7eda23a"
+  },
+  {
+   "path": "data/pages/187_104v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "32e2e34676b0f5260d57eb2b0068450ff5bf9b2a4ee31da304d96d236064d3ef"
+  },
+  {
+   "path": "data/pages/188_105r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "fb39a2aa159c1c8f93293e6d15ec540734da4b33e88ea021ff8e05222355b6ee"
+  },
+  {
+   "path": "data/pages/189_105v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "782de4661317e5211285ca2b65e7436fbea686de4efa83ba182f0d36e18bd2a6"
+  },
+  {
+   "path": "data/pages/190_106r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "521cebf92e92afa47b8596cc53a33325de8cfcaaa9e01e276fc79576b112b417"
+  },
+  {
+   "path": "data/pages/191_106v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "0ca289e70f8a027cbc1497db673525916373d62a70569f2c0cadde6e4a0cd876"
+  },
+  {
+   "path": "data/pages/192_107r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "f032176c4b28eecfe27b3c81b9be8dc1430a7aa9cb88bf2ad6701f4fa009ca28"
+  },
+  {
+   "path": "data/pages/193_107v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "dea0d4bfccd6a4e70b089c03ca896b93a8d939018fa3ec695d3d49e518b1d1f3"
+  },
+  {
+   "path": "data/pages/194_108r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "d7d836792660d8255a8b3ce2c67c4d9ac5a07fc5cc56af918371adfe7aba3114"
+  },
+  {
+   "path": "data/pages/195_108v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "c63dfd099d495eb1b2937d1a77a573e43661e920429ab9d16c2ce743fc98c8f1"
+  },
+  {
+   "path": "data/pages/196_111r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "9b7b1e248a98cff903aad7a356a9b2e7811bd8ede7592c4b605a5573232ce50f"
+  },
+  {
+   "path": "data/pages/197_111v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "71ef7362be0215c9bd9672972e888ac3a717991211c1222a0cddcb71477b2f6f"
+  },
+  {
+   "path": "data/pages/198_112r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "75d5e9101beb29308cb4e9b52c66e3752fc6fbeaed58dc88854ec7bebac58278"
+  },
+  {
+   "path": "data/pages/199_112v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "8ead13f156a21557945cc6d4b4b78a8b06a4c435a6ccb17e59e8ab2cd7c63d53"
+  },
+  {
+   "path": "data/pages/200_113r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "27af9cdad1b450e6bed743ba439713e506f11f5fad98080d9fad527e11b46f63"
+  },
+  {
+   "path": "data/pages/201_113v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "f28eb8c98e0dedb8ac0c61aef1ac1802c82fd84f65a66ab36b54fdcc4b04080a"
+  },
+  {
+   "path": "data/pages/202_114r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "059e004dd5242347cb3885daf1773aa4470fe0ef2ff313c0e7be72e4874457bb"
+  },
+  {
+   "path": "data/pages/203_114v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "15c0443cd6def2f079531f315d38150487732959601a61d4588dbd8048660082"
+  },
+  {
+   "path": "data/pages/204_115r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "aabba3c5cfcb0f2a9bfa0965f0bca0480c128b46e275f92e7bc01bd96b566eab"
+  },
+  {
+   "path": "data/pages/205_115v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "5f3893521cb143636a1d0c3423d061799dff684ecc030e3f0e85694109e84942"
+  },
+  {
+   "path": "data/pages/206_116r.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "26b23da807b03d0c1ae7088cd2ef71efcbb62430882158ef77df3d1e72a044fe"
+  },
+  {
+   "path": "data/pages/207_116v.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "6df5ccc71b021caee14f49418cc7c9214a3fdafe4ea04f9eb3a4fae98c35fbe8"
+  },
+  {
+   "path": "data/pages/208_Back-flyleaf-recto.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "3fdd135f52822ef6163bd4f980a0ff538d467f82f84ffeb85f82f75dab12ea4c"
+  },
+  {
+   "path": "data/pages/209_Back-flyleaf-verso-inside-back-cover.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "10d1bd622ad810c192946d90c6ce9ea9f363ac59de91f6cab5320b46d2ffb823"
+  },
+  {
+   "path": "data/pages/210_Head.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "d1d41170becb22df1b12057b2f53a9baa232ab82c86afc76ab62923282d66975"
+  },
+  {
+   "path": "data/pages/211_Tail.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "954233cb64fb35995a04361c05464e5071f28e63d75cd2c9a8c18d8cd771dd0e"
+  },
+  {
+   "path": "data/pages/212_Fore-edge.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "014384ddd83beba2a59b8a9db4f548e1c4ea32a4b653d1d6c283eb36b375414f"
+  },
+  {
+   "path": "data/pages/213_Spine.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "7174ddc5025d33e5c1345afcb2bc3e9aa69fee3822009d8bb0e0e498e7ecedff"
+  },
+  {
+   "path": "data/pages/214_Back-cover.jpeg",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "df3707e460567fc736368ed666245ff6b123c7721a846c8bea8bfb91b64291be"
+  },
+  {
+   "path": "data/pages/index.csv",
+   "kind": "page-extract",
+   "url": null,
+   "licence": "images",
+   "source": "extracted from the owner's PDF",
+   "sha256": "62513cd8f169617658bda759bea3b508ee1f7e6b4bc598fe071929a9882f0a11"
+  },
+  {
+   "path": "data/transliteration/GC2a-n.txt",
+   "kind": "transliteration",
+   "url": "https://www.voynich.nu/data/GC2a-n.txt",
+   "licence": "transliterations",
+   "sha256": "b09570cb6c993bc2d87134d115e60a978650a8a6495483ddbb1f6005a586096f"
+  },
+  {
+   "path": "data/transliteration/IT2a-n.txt",
+   "kind": "transliteration",
+   "url": "https://www.voynich.nu/data/IT2a-n.txt",
+   "licence": "transliterations",
+   "sha256": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5"
+  },
+  {
+   "path": "data/transliteration/RF1b-e.txt",
+   "kind": "transliteration",
+   "url": "https://www.voynich.nu/data/RF1b-e.txt",
+   "licence": "transliterations",
+   "sha256": "e7d3238e35743e06c63367a933909ec37b1e2de7ada3a1b449447eafa1918782"
+  },
+  {
+   "path": "data/transliteration/ZL3b-n.txt",
+   "kind": "transliteration",
+   "url": "https://www.voynich.nu/data/ZL3b-n.txt",
+   "licence": "transliterations",
+   "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
+  }
+ ]
+}

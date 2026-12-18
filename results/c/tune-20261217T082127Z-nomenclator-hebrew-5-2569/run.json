@@ -1,0 +1,30 @@
+{
+"mode": "tune",
+"cell": {
+"name": "nomenclator-hebrew-5",
+"route": "c",
+"family": "nomenclator",
+"language": "hebrew",
+"error": 0.05,
+"languages": [
+"hebrew",
+"latin"
+],
+"solver": "routes.c.solver",
+"settings": {
+"starts": 2,
+"keep": 1,
+"code_trials": 40000,
+"error": 0.05,
+"codes": true
+},
+"threads": 6,
+"time_limit_s": 600,
+"uses_model": false
+},
+"controls": 4,
+"negatives": 4,
+"first_seed": 1,
+"sources": "arena.runner",
+"started": "20261217T082127Z"
+}

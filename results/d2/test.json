@@ -1,0 +1,216 @@
+{
+ "M1": {
+  "matches": 0,
+  "non_matches": 0,
+  "excluded": {
+   "unclear": 1746,
+   "one session": 56
+  },
+  "blocks": {},
+  "assignments": 1,
+  "result": "not testable",
+  "reason": "empty group"
+ },
+ "M2": {
+  "matches": 0,
+  "non_matches": 22,
+  "excluded": {
+   "unclear": 597,
+   "one session": 2
+  },
+  "blocks": {
+   "pool/P/1": [
+    "0f844b47f456"
+   ]
+  },
+  "assignments": 1,
+  "result": "not testable",
+  "reason": "empty group"
+ },
+ "result": "too few pairs",
+ "matches": [
+  [
+   "024b5ee61fb0",
+   "8fa177cc99ca"
+  ],
+  [
+   "024b5ee61fb0",
+   "d2509396ca35"
+  ],
+  [
+   "024b5ee61fb0",
+   "e93ee7d335fe"
+  ],
+  [
+   "095b90139899",
+   "13d9b980876c"
+  ],
+  [
+   "095b90139899",
+   "30c11c3ee91e"
+  ],
+  [
+   "095b90139899",
+   "bb37ffdaab87"
+  ],
+  [
+   "095b90139899",
+   "e083f55bb319"
+  ],
+  [
+   "13d9b980876c",
+   "e083f55bb319"
+  ],
+  [
+   "1c275337e29a",
+   "8016f3daad96"
+  ],
+  [
+   "23e21dbc92bf",
+   "d90e60692a78"
+  ],
+  [
+   "249bc96364ec",
+   "6d456abf759c"
+  ],
+  [
+   "249bc96364ec",
+   "cb1758a87ed6"
+  ],
+  [
+   "2851a7e6f1f8",
+   "9d048ae55d7d"
+  ],
+  [
+   "2d6262fb9d8c",
+   "8fa177cc99ca"
+  ],
+  [
+   "309463c3765b",
+   "d9bf2503b85b"
+  ],
+  [
+   "43c805d3da13",
+   "4fa200b210ca"
+  ],
+  [
+   "43c805d3da13",
+   "7cb4f2806773"
+  ],
+  [
+   "6587b6f62543",
+   "8b77358e6429"
+  ],
+  [
+   "6d456abf759c",
+   "cb1758a87ed6"
+  ],
+  [
+   "77eb29441376",
+   "7d2e2a49bffd"
+  ],
+  [
+   "7a349c367bed",
+   "b17649108021"
+  ],
+  [
+   "7ce057989045",
+   "85ca32b7b16e"
+  ],
+  [
+   "85aa9eff7451",
+   "8b77358e6429"
+  ],
+  [
+   "86ab366620e1",
+   "cb1758a87ed6"
+  ],
+  [
+   "bb37ffdaab87",
+   "e083f55bb319"
+  ]
+ ],
+ "votes": {
+  "M1": {
+   "both": 24,
+   "one": 56,
+   "neither": 1722
+  },
+  "M2": {
+   "both": 1,
+   "one": 2,
+   "neither": 618
+  }
+ },
+ "tested_matches": {
+  "M1": [],
+  "M2": []
+ },
+ "counts": {
+  "plant_part": {
+   "objects": 23,
+   "states": {
+    "labelled": 1,
+    "no label": 0,
+    "unclear": 22
+   },
+   "hands": {
+    "1": 10,
+    "unknown": 13
+   },
+   "label_exclusions": {},
+   "reasons": {
+    "one part and locus beside bottom jar": 1,
+    "several possible pages": 13,
+    "several parts without locus coordinates": 9
+   }
+  },
+  "figure": {
+   "objects": 66,
+   "states": {
+    "labelled": 10,
+    "no label": 0,
+    "unclear": 56
+   },
+   "hands": {
+    "unknown": 56,
+    "4": 10
+   },
+   "label_exclusions": {},
+   "reasons": {
+    "several possible pages": 56,
+    "ring and clock agree": 10
+   }
+  },
+  "plant": {
+   "objects": 27,
+   "states": {
+    "labelled": 1,
+    "no label": 21,
+    "unclear": 5
+   },
+   "hands": {
+    "1": 15,
+    "5": 2,
+    "unknown": 3,
+    "2": 6,
+    "3": 1
+   },
+   "label_exclusions": {},
+   "reasons": {
+    "no label locus on page": 21,
+    "f90 photo conflict": 3,
+    "one plant enclosing one label box and one Lp": 1,
+    "no unique herbal label position": 2
+   },
+   "paragraphs": {
+    "distinct_pages": 23,
+    "empty": 1,
+    "words_kept": 1853,
+    "words_with_question_mark": 15
+   }
+  }
+ },
+ "seed": 71059,
+ "opinion_of_the_other_model": "not yet checked"
+}

@@ -1,0 +1,288 @@
+{
+"status": "unspecific",
+"solver_seconds": {
+"runs": 102,
+"median": 12.437499999970896,
+"longest": 22.76600000000326
+},
+"rules": [
+{
+"rule": "2.1",
+"standing": "official",
+"note": "",
+"status": "unspecific",
+"text": [
+"unspecific. False alarms: markov: 20 of 20; copying: 19 of 20; scrambled: 20 of 20.",
+"The manuscript result carries no weight."
+],
+"cell": {
+"name": "nomenclator-arabic-5",
+"route": "c",
+"family": "nomenclator",
+"language": "arabic",
+"error": 0.05,
+"languages": [
+"arabic",
+"hebrew"
+],
+"solver": "routes.c.solver",
+"settings": {
+"starts": 2,
+"keep": 1,
+"code_trials": 40000,
+"error": 0.05,
+"codes": true
+},
+"threads": 6,
+"time_limit_s": 600,
+"uses_model": false
+},
+"groups": {
+"control": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 20,
+"interval": [
+0.8316,
+1.0
+]
+},
+"true_key": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 20,
+"interval": [
+0.8316,
+1.0
+]
+},
+"twin": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0,
+"interval": [
+0.0,
+0.1684
+]
+},
+"markov": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 20,
+"interval": [
+0.8316,
+1.0
+]
+},
+"copying": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 19,
+"interval": [
+0.7513,
+0.9987
+]
+},
+"scrambled": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 20,
+"interval": [
+0.8316,
+1.0
+]
+},
+"manuscript": {
+"required": 2,
+"valid": 2,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0
+}
+},
+"manuscript": {
+"A": {
+"outcome": "valid",
+"d": true,
+"language": "arabic",
+"over": 0.4356347290734597,
+"margin": 0.22506830949040246,
+"why": ""
+},
+"B": {
+"outcome": "valid",
+"d": true,
+"language": "arabic",
+"over": 0.4107460199771422,
+"margin": 0.1077553631790451,
+"why": ""
+}
+},
+"misses_with_d": [],
+"not_valid": [],
+"notes": [
+"With 20 draws, a solver with a true false-alarm rate of 10% still passes one family with probability 0.39.",
+"False alarms say nothing about text of a kind that no negative family imitates.",
+"Intervals are conditional on the corpus. When its texts are shorter than 20 separate draws, the plaintext starts of the controls may overlap.",
+"Start number in this route's log: 4."
+]
+},
+{
+"rule": "2.2",
+"standing": "proposed, the owner has not decided",
+"note": "A detection means that the language score reaches or beats the same output strings drawn independently. It is not evidence of meaning by itself.",
+"status": "not detected",
+"text": [
+"not detected; this solver reads 20 of 20 such ciphers.",
+"Controls read: 20 of 20. True-key decodes accepted: 20 of 20."
+],
+"cell": {
+"name": "nomenclator-arabic-5",
+"route": "c",
+"family": "nomenclator",
+"language": "arabic",
+"error": 0.05,
+"languages": [
+"arabic",
+"hebrew"
+],
+"solver": "routes.c.solver",
+"settings": {
+"starts": 2,
+"keep": 1,
+"code_trials": 40000,
+"error": 0.05,
+"codes": true
+},
+"threads": 6,
+"time_limit_s": 600,
+"uses_model": false
+},
+"groups": {
+"control": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 20,
+"interval": [
+0.8316,
+1.0
+]
+},
+"true_key": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 20,
+"interval": [
+0.8316,
+1.0
+]
+},
+"twin": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0,
+"interval": [
+0.0,
+0.1684
+]
+},
+"markov": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0,
+"interval": [
+0.0,
+0.1684
+]
+},
+"copying": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0,
+"interval": [
+0.0,
+0.1684
+]
+},
+"scrambled": {
+"required": 20,
+"valid": 20,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0,
+"hits": 0,
+"interval": [
+0.0,
+0.1684
+]
+},
+"manuscript": {
+"required": 2,
+"valid": 2,
+"invalid": 0,
+"missing": 0,
+"unaudited": 0
+}
+},
+"manuscript": {
+"A": {
+"outcome": "valid",
+"d": false,
+"language": "hebrew",
+"over": -0.6914700884544707,
+"margin": 0.41763474950613544,
+"why": ""
+},
+"B": {
+"outcome": "valid",
+"d": false,
+"language": "hebrew",
+"over": -0.5687044478769372,
+"margin": 0.5005038104622996,
+"why": ""
+}
+},
+"misses_with_d": [],
+"not_valid": [],
+"notes": [
+"With 20 draws, a solver with a true false-alarm rate of 10% still passes one family with probability 0.39.",
+"False alarms say nothing about text of a kind that no negative family imitates.",
+"Intervals are conditional on the corpus. When its texts are shorter than 20 separate draws, the plaintext starts of the controls may overlap.",
+"Start number in this route's log: 4."
+]
+}
+]
+}

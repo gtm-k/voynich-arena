@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Visual gaps · Step A review · 17 December 2026</title><style>
+:root{--paper:#faf8f1;--ink:#202e2b;--muted:#49625c;--line:#ccd1c8;--teal:#006957;--amber:#8b401e;--wash:#e7efe9;--tint:#f4e8dc}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1130px;margin:auto;padding:2rem clamp(1rem,4vw,3.2rem) 4rem}
+header,footer,.row,.legend{display:flex;justify-content:space-between;gap:.8rem;align-items:baseline;flex-wrap:wrap}
+header,footer{padding:1rem 0;font-size:.84rem;font-weight:650;border-block:1px solid var(--ink);letter-spacing:.05em}
+a{color:var(--teal);text-underline-offset:3px;overflow-wrap:anywhere}
+h1,h2,h3,.big{font-family:Georgia,serif;font-weight:normal;line-height:1.12;text-wrap:balance}
+h1{font-size:clamp(2.5rem,6vw,5rem);margin:2.1rem 0 1rem;letter-spacing:-.044em}
+h2{font-size:clamp(1.8rem,3vw,2.5rem);margin:2.2rem 0 1rem;letter-spacing:-.026em}
+h3{font-size:1.55rem;margin:1.8rem 0 .5rem}
+p{max-width:86ch;margin:.6rem 0 1rem}
+.lead{font-size:1.2rem;max-width:75ch}
+.meta,.small{font-size:.9rem;color:var(--muted)}
+.row{border-block:1px solid var(--line);margin:1.8rem 0;padding:1rem 0}
+.row strong{display:block;font-size:1.26rem}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.box{border-top:4px solid var(--teal);padding:1.1rem;background:var(--wash)}
+.box h3,.stop h3{margin:0 0 .7rem}
+.box p:last-child,.stop p:last-child{margin-bottom:0}
+.stop{margin:1.3rem 0;padding:1.1rem;border-left:4px solid var(--amber);background:var(--tint)}
+.figure{border-block:1px solid var(--line);padding:1rem 0;margin-top:1rem}
+.chart{display:grid;grid-template-columns:minmax(9rem,24%) 1fr 4rem;gap:.38rem 1rem;align-items:center;font-size:.9rem}
+.chart strong{text-align:right}
+.track{position:relative;background:#dadfd8}
+.track:after{content:"";position:absolute;left:var(--gate,80%);top:-3px;height:calc(100% + 6px);border-left:2px dashed var(--ink)}
+.bar{height:1rem;width:var(--v);background:var(--teal)}
+.rho{background:repeating-linear-gradient(135deg,#406c83 0 5px,#7899a8 5px 8px)}
+.stress{background:var(--amber)}
+.marker{font-weight:700;margin:1.25rem 0 .4rem}
+.flow{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;counter-reset:step}
+.flow li{border-top:1px solid var(--ink);padding:.6rem 0;font-size:.94rem}
+.flow li:before{counter-increment:step;content:"0" counter(step);display:block;color:var(--teal);font-weight:bold}
+.flow strong{display:block;margin:.3rem 0}
+details{border-top:1px solid var(--ink);padding:1rem 0}
+summary{font-weight:680;cursor:pointer;font-size:1.14rem}
+summary::marker{color:var(--teal)}
+summary:focus-visible,a:focus-visible,.scroll:focus-visible{outline:3px solid var(--amber);outline-offset:4px}
+.scroll{overflow:auto;max-width:100%;margin:1rem 0}
+table{border-collapse:collapse;width:100%;font-size:.9rem;line-height:1.45}
+th,td{padding:.65rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);min-width:7rem}
+th{background:var(--wash)}
+td:first-child{font-weight:620}
+code{font-size:.9em;overflow-wrap:anywhere}
+li{margin:.45rem 0}
+footer{margin-top:1.2rem}
+@media(max-width:680px){.grid,.flow{grid-template-columns:1fr}.row{display:grid;grid-template-columns:1fr 1fr}.chart{grid-template-columns:7.75rem 1fr 3.2rem;gap:.35rem}body{font-size:16px}.flow{gap:0}.flow li:before{float:left;margin-right:.8rem}main{padding-top:.6rem}}
+@media print{main{padding:0}body{background:white;font-size:10pt}details>*{display:block!important}.grid,.box,li,tr,.chart,summary{break-inside:avoid}.scroll{overflow:visible}table{font-size:8pt}td,th{min-width:0;padding:4px}a{color:inherit}.bar,th{print-color-adjust:exact}h2,h3{break-after:avoid}}
+/* Review tables */
+tbody th{background:none;font-weight:620}
+.chart{grid-template-columns:minmax(8rem,22%) 1fr 5.3rem;--gate:90%}
+thead th{vertical-align:bottom}
+nav{display:flex;flex-wrap:wrap;gap:.4rem 1.3rem;font-weight:600;font-size:.92rem}
+h2[id]{scroll-margin-top:1rem}
+details .scroll th:first-child{min-width:9rem}
+@media(max-width:540px){.chart{grid-template-columns:6rem 1fr 4.9rem;gap:.5rem}.row{grid-template-columns:1fr 1fr}td,th{min-width:6rem}.flow{display:block}}
+</style></head>
+<body><main>
+<p class="stop"><strong>17 December 2026 · Closed.</strong> Contract 1 completed layout. Test 2 stopped in design. The only start pilot under contract 2 missed. Review p15r7 stopped Test 3 before any new gap call. Neither main comparison ran. See the <a href="findings.md">findings</a>. The original design follows.</p>
+<header><span>VOYNICH ARENA · PHASE 15</span><span>FINAL PILOT DESIGN &nbsp; · &nbsp; 17 DEC 2026</span></header>
+<section aria-labelledby="revision">
+<h1 id="revision">Both questions qualify for one last pilot</h1>
+<p class="lead">The repaired designs cleared all three simulation thresholds. Neither new pilot has run. A miss closes that question. The start reading can proceed independently of the gap test.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Simulated operating checks">
+<table><caption>20,000 simulated trials at each accuracy · one pilot and one main control check</caption>
+<thead><tr><th scope="col">Question</th><th scope="col">Pilot passes at 97%</th><th scope="col">Main passes at 97%</th><th scope="col">Both pass at 97%</th><th scope="col">Joint failures at 85%</th><th scope="col">Power retained at 97%</th></tr></thead>
+<tbody>
+<tr><th scope="row">1b · Starts</th><td>19,641</td><td>19,649</td><td>19,300 (96.50%)</td><td>20,000</td><td>19,300 / 19,300</td></tr>
+<tr><th scope="row">3 · Gaps</th><td>19,422</td><td>19,773</td><td>19,203 (96.015%)</td><td>20,000</td><td>19,203 / 19,203</td></tr>
+</tbody></table></div>
+<p>Require at least 90% joint passage at 97% accuracy, 90% joint failure at 85% and power in 80% of joint passes at 97%. The model assumes independent errors. Power comes before later grading losses and the informative-sheet check.</p>
+<div class="grid">
+<div class="box"><h3>1b · 4 pilot calls and 25 main calls</h3>
+<p>The frozen layout passed 168 of 168 controls on the 125-page study. Use 490 marks on original pages and 88 controls. Exclude 51 marks on repeats. The 578 strips fit in 25 calls of up to 24.</p>
+<p>The pilot scores 88 constructed crossings at 3×. It does not test the main photographs at 2×. Four f1r word gaps check format at 2× without a pass mark.</p></div>
+<div class="box"><h3>3 · 3 pilot calls and up to 58 main calls</h3>
+<p>Use 12 edits and four unedited sites on f1r in the pilot. A pass permits 30 location calls and up to 28 grading calls. Keep the original 157 natural pairs.</p>
+<p>Reject a control crop that clips either measured sign before issuing it. Repeat the cue screen on the issued cuts. A grader’s abstention on an issued pair counts as wrong.</p></div>
+</div>
+<div class="stop"><h3>The ink cutoff matters</h3>
+<p>All 140 edits reproduced the measured sign boxes at their local cutoffs. An independent check below grey 245 gave five of six pilot orders and median errors of 0.125 and 0.232 body. The wider level would miss the 0.15 limit. Below grey 200, it gave six of six orders and zero for both medians. These are measurements of the printed cards.</p></div>
+<h2>What changed after the misses</h2>
+<p>Both earlier readers found all 168 layout items. They read 915 and 458 of 1,056 characters and joined 43 and 0 of 88 crossings. The gap pilots located 8 and 5 of 16 sites. Both boxes were correct at all 13 located sites. All 12 orders were correct.</p>
+<details open><summary>Which controls give away the order?</summary>
+<div class="scroll" tabindex="0" role="region" aria-label="Largest ordering advantage by measure">
+<table><caption>Best direction on the ideal cuts · half credit for ties · veto at 75%</caption>
+<thead><tr><th scope="col">Measure</th><th scope="col">6 pilot pairs</th><th scope="col">60 primary pairs</th><th scope="col">All 64 main pairs</th></tr></thead>
+<tbody><tr><th scope="row">Individual sign widths</th><td>66.67%</td><td>52.50%</td><td>53.13%</td></tr>
+<tr><th scope="row">All measures that exclude the gap</th><td>66.67%</td><td>55.00%</td><td>54.69%</td></tr>
+<tr><th scope="row">Measures that include the gap</th><td>66.67%</td><td>56.67%</td><td>54.69%</td></tr></tbody></table></div>
+<p>Measure each sign’s width, height and ink mass. Check position, stroke, tone and parchment. The span of the two largest ink parts and the dark spans below grey 140, 180, 200, 220 and 245 include the gap by construction. So do aspect and density. All 44 control measures face the same veto.</p>
+<p>The model tests all 27 combinations of half-width box shifts and body errors of ±25% on each edited main strip. It uses the live renderer. A lost crop removes the pair. A tie or reversal on an issued pair loses.</p>
+</details>
+<details><summary>How often each f1r line appears</summary>
+<p>ZL and IT agree on the required context at 30 of 35 candidate sites. The 128 main edits use 22 lines. Both cards in 40 primary pairs contain l, usually second. Only nine within-word sites on f1r start with l.</p>
+<p>Count each locator target below. The pilot includes unedited lines 1–4. Each f1r view shows only the target line. This can make controls recognisable. No other view in the same call showed the original site for any of the 12 pilot or 128 main edits.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Appearances by line in the location packets">
+<table><caption>f1r bands 1–14</caption>
+<thead><tr><th scope="col">Band</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th><th scope="col">5</th><th scope="col">6</th><th scope="col">7</th><th scope="col">8</th><th scope="col">9</th><th scope="col">10</th><th scope="col">11</th><th scope="col">12</th><th scope="col">13</th><th scope="col">14</th></tr></thead>
+<tbody><tr><th scope="row">Pilot</th><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td></tr>
+<tr><th scope="row">Main</th><td>0</td><td>3</td><td>0</td><td>10</td><td>6</td><td>0</td><td>6</td><td>8</td><td>8</td><td>0</td><td>10</td><td>3</td><td>3</td><td>2</td></tr></tbody></table>
+<table><caption>f1r bands 15–28</caption>
+<thead><tr><th scope="col">Band</th><th scope="col">15</th><th scope="col">16</th><th scope="col">17</th><th scope="col">18</th><th scope="col">19</th><th scope="col">20</th><th scope="col">21</th><th scope="col">22</th><th scope="col">23</th><th scope="col">24</th><th scope="col">25</th><th scope="col">26</th><th scope="col">27</th><th scope="col">28</th></tr></thead>
+<tbody><tr><th scope="row">Pilot</th><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td></tr>
+<tr><th scope="row">Main</th><td>6</td><td>10</td><td>5</td><td>5</td><td>0</td><td>4</td><td>0</td><td>3</td><td>5</td><td>10</td><td>3</td><td>6</td><td>6</td><td>6</td></tr></tbody></table>
+</div>
+</details>
+<details><summary>How a lost mark can affect starts</summary>
+<p>The six characters after a mark contain the start under test. On bands with equal reader and ZL counts, pair marks from the left before checking which ones join. Report join rates by ZL start class overall and on later lines. A difference above five percentage points in either comparison adds a warning to the outcome.</p>
+<p>ZL supplies both starts. Ordinary spaces already have addresses. Withhold all spaces on a skipped band, a count mismatch, a duplicate or a failed join. The simulation also withholds spaces after a missed detection.</p>
+</details>
+<details id="repairs"><summary>Repair record and regression tests</summary>
+<div class="scroll" tabindex="0" role="region" aria-label="Contract 2 repair checks">
+<table><caption>One repair round · checks on calibration images, simulated errors and test fixtures</caption>
+<thead><tr><th scope="col">Point</th><th scope="col">Change</th><th scope="col">Regression test</th></tr></thead>
+<tbody>
+<tr><th scope="row">1 · Crop</th><td>Test both whole signs in the returned crop, even if both boxes pass the overlap check.</td><td><code>test_issued_control_checks_real_cut</code></td></tr>
+<tr><th scope="row">2 · Loss</th><td>Use the same issuance function for live and simulated cuts. Recompute order and cue votes on surviving pairs.</td><td><code>test_simulated_shift_uses_actual_issuer</code><br><code>test_only_issued_pairs_vote_on_screen_and_orders</code></td></tr>
+<tr><th scope="row">3 · Cues</th><td>Balance the printed cards on 44 measures. Include detached pixels in total spans only when dark enough. Measure each large part separately.</td><td><code>test_visible_sign_cues_ignore_specks</code><br><code>test_cue_at_limit_stops_deck</code></td></tr>
+<tr><th scope="row">4 · Context</th><td>Exclude five disputed sites. Require an IT window to recover both boxes.</td><td><code>test_disputed_context_is_never_issued</code><br><code>test_full_calibration</code></td></tr>
+<tr><th scope="row">5 · Neighbours</th><td>Use disjoint f1r locator windows. Separate donor lines across calls.</td><td><code>test_adjacent_line_hides_original</code><br><code>test_same_text_in_one_call_and_changed_order</code></td></tr>
+<tr><th scope="row">6 · Reconnect</th><td>Accept a valid recovered turn under contract 2. Replay the original rule on earlier calls.</td><td><code>test_reconnect_retries_intact_reply</code> covers both rules.</td></tr>
+<tr><th scope="row">7 · Cutoff</th><td>Measure the pilot edges independently at two fixed grey levels.</td><td><code>test_independent_cutoff_sensitivity</code></td></tr>
+<tr><th scope="row">8 · Memory</th><td>Schedule the aliases before rendering one call at a time.</td><td><code>test_stream_one_flank_call_at_a_time</code></td></tr>
+<tr><th scope="row">9 · Code size</th><td>Share the grade packet builder. Keep the prompt together.</td><td><code>test_revised_natural_sample_and_deal_are_fixed</code> and four archived pilot replays</td></tr>
+<tr><th scope="row">1b · References</th><td>Withhold spaces on a count mismatch or failed join.</td><td><code>test_unreported_interruption_withholds_spaces</code><br><code>test_undetected_second_mark_in_simulation</code></td></tr>
+<tr><th scope="row">1b · Selection</th><td>Keep each failed join in its slot and warn above five points.</td><td><code>test_kth_mark_join_warning_even_without_power</code><br><code>test_join_warning_is_strict</code></td></tr>
+<tr><th scope="row">1b · Pilot</th><td>Separate the four unscored f1r checks and the gap design from the start gate.</td><td><code>test_strips_retain_old_denominator_and_ignore_original_text</code><br><code>test_starts_only_preparation_never_builds_gaps</code></td></tr>
+</tbody></table></div>
+</details>
+<details><summary>Execution and replay</summary>
+<p>Use <code>python -m routes.v prepare-starts</code> for an independent offline start build. It needs no revised gap files. Each call holds at most 24 enlarged strips in memory. The two designs together allow up to 90 first attempts, excluding the completed layout study.</p>
+<p>A completed, audited turn with a valid answer counts after a reconnect. Keep historical retry decisions fixed. All four original pilots replayed. The builder checked 594 new attachment hashes. The next live step requires a reviewed commit.</p>
+</details>
+<p><a href="contract-2.md">Second contract</a> · <a href="changes.md#last-revision">History and commands</a> · <a href="starts-operating.json">Start simulation</a> · <a href="gap-operating.json">Gap simulation</a></p>
+</section>
+<header><span>ARCHIVE · BEFORE THE FIRST TWO PILOTS</span><span>STEP A / REVISION 5</span></header>
+<h1>What can the photographs tell us?</h1>
+<p class="lead">A reader will mark interruptions on 125 open pages. We will compare them with two transcriptions and ask which signs follow. Other observers will measure gaps. Can nearby signs predict width? Test 2 stopped before observation because too few triples survived simulated reading errors. These pages informed the questions. The readings will be independent. The masked test remains stopped. No observer has run. Each test needs review and a pilot.</p>
+<nav aria-label="Review sections"><a href="#controls">Control checks</a><a href="#power">Power</a><a href="#checks">Address checks</a><a href="#rules">Test rules</a><a href="#outcomes">Outcome wording</a><a href="#record">Revision record</a></nav>
+<div class="row"><div><strong>125 pages</strong>35 physical sheets</div><div><strong>Test 2 stopped</strong>46 triples before losses</div><div><strong>157 pairs</strong>Context</div><div><strong>≤90 calls</strong>First attempts</div></div>
+<div class="stop"><h3>Why Test 2 stopped</h3><p>Test 2 stopped before observation. Of 19,412 control passes at 97% accuracy, 8,590 retained power (44.25%). Test 3 retained power in 19,660/19,660 (100.00%). The target was 80%. The false-alarm, control and power thresholds did not change.</p>
+</div>
+<h2 id="controls">How often would an accurate observer pass?</h2>
+<p>At 97% accuracy per item, all three simulations cleared the 90% target marked by the dashed line. Each bar requires both a successful pilot in at most two attempts and successful main controls.</p>
+<div class="figure"><div class="chart"><span>1b · Reader</span><div class="track" aria-hidden="true"><div class="bar" style="--v:98.165%"></div></div><strong>98.165%</strong>
+<span>2 · Stopped</span><div class="track" aria-hidden="true"><div class="bar" style="--v:97.060%"></div></div><strong>97.060%</strong>
+<span>3 · Context</span><div class="track" aria-hidden="true"><div class="bar" style="--v:98.300%"></div></div><strong>98.300%</strong>
+</div><p class="small">At 85% accuracy, 0 of 20,000 trials per test passed both stages. These are simulations. No manuscript result has been measured.</p></div>
+<details><summary>Inspect both pilot chances and main control counts</summary><h3>Chance of passing</h3>
+<p>In 20,000 seeded trials per accuracy require ≥90% joint passage at 97% and target ≥90% rejection at 85%. Joint means either pilot plus main controls.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Chance of passing"><table><thead><tr><th scope="col">Test</th><th scope="col">First pilot 97%</th><th scope="col">Either 97%</th><th scope="col">Main 97%</th><th scope="col">Joint pass 97%</th><th scope="col">Either 85%</th><th scope="col">Joint fail 85%</th></tr></thead>
+<tbody>
+<tr><th scope="row">1b</th><td>19,668</td><td>19,997</td><td>19,636</td><td>19,633</td><td>0</td><td>20,000</td></tr>
+<tr><th scope="row">2 (stopped)</th><td>19,401</td><td>19,966</td><td>19,445</td><td>19,412</td><td>331</td><td>20,000</td></tr>
+<tr><th scope="row">3</th><td>19,447</td><td>19,977</td><td>19,683</td><td>19,660</td><td>354</td><td>20,000</td></tr>
+</tbody></table></div>
+<p>Independent errors affect marks, characters, boxes, scales and orders. Recheck repeats and planted cues. Assume intact transport, separable references and no natural nuisance veto. Zero passes cannot prove impossibility.</p>
+</details><h2 id="power">Power and decisions</h2>
+<p>Counts per 1,000 trials conditional on controls. Stress adds 10% loss and 10% ties to 0.10 within-sheet correlation. Finish includes negative findings. These rows omit reading errors.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Power and decisions"><table><thead><tr><th scope="col">Test, units / sheets</th><th scope="col">Effect</th><th scope="col">Ideal</th><th scope="col">False alarms</th><th scope="col">Correlated</th><th scope="col">Stress</th><th scope="col">Finish</th><th scope="col">Finish and detect</th></tr></thead>
+<tbody>
+<tr><th scope="row">1b, 314 proxy matches / 27</th><td>+9 points</td><td>940</td><td>5</td><td>627</td><td>589</td><td>1,000</td><td>589</td></tr>
+<tr><th scope="row">2 (stopped), 46 triples / 17</th><td>80% either way</td><td>873</td><td>4</td><td>825</td><td>672</td><td>997</td><td>669</td></tr>
+<tr><th scope="row">3, 157 pairs / 24</th><td>70% ordered</td><td>981</td><td>5</td><td>726</td><td>700</td><td>1,000</td><td>700</td></tr>
+</tbody></table></div>
+<h3>How often did enough comparisons survive?</h3>
+<p>With equal parts substitutions, omissions and insertions on natural readings, these fractions of joint passes retained power on surviving sheet counts, before grading losses and informative-sheet checks. Target ≥80% at 97%. Test 2 figures describe the stopped design. Model half-width box shifts and ±25% body errors on eight pilot geometries.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Retained power"><table><thead><tr><th scope="col">Test</th><th scope="col">95%</th><th scope="col">97%</th><th scope="col">99%</th></tr></thead>
+<tbody>
+<tr><th scope="row">2 (stopped)</th><td>24/5,665 (0.42%)</td><td>8,590/19,412 (44.25%)</td><td>19,991/19,997 (99.97%)</td></tr>
+<tr><th scope="row">3</th><td>4,203/4,255 (98.78%)</td><td>19,660/19,660 (100.00%)</td><td>20,000/20,000 (100.00%)</td></tr>
+</tbody></table></div>
+<p>The proxy counts matches before reading losses. At six points, detections were 711 independent and 374 correlated. Null rates are 3% per start arm or 50% preference. Reverse each sheet’s vote sum independently, counting ties as zero and half credit. Use exact inclusive 1% tails, upper for 1b and 3, both for 2. On retained sheet counts require ≤19 false alarms, ≥800 ideal detections (700 for 2) and seven informative sheets (eight for 2). Report estimates with 95% percentile intervals from 10,000 whole-sheet draws even below power.</p>
+<p>At 95% accuracy, 28.33% of Test 2 trials and 21.28% of Test 3 trials passed controls. The power fractions apply only to those passes. The eight pilot examples may differ from the main sites.</p>
+<details><summary>Comparison losses and retained power</summary><p>Each entry is an incremental share of all original comparisons at 97%, before conditioning on controls. The old column uses the exact expected loss under the prior independent model. The new column uses the 20,000 trials. Evaluate boxes at correct scale first, then the net change with scale errors.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Comparison losses and retained power"><table><thead><tr><th scope="col">Gate</th><th scope="col">2 old (stopped)</th><th scope="col">2 new (stopped)</th><th scope="col">3 old</th><th scope="col">3 new</th></tr></thead>
+<tbody>
+<tr><th scope="row">Reading</th><td>42.91%</td><td>20.77%</td><td>34.34%</td><td>17.15%</td></tr>
+<tr><th scope="row">Boxes</th><td>9.54%</td><td>6.87%</td><td>7.53%</td><td>4.88%</td></tr>
+<tr><th scope="row">Body</th><td>4.15%</td><td>0.39%</td><td>3.44%</td><td>0.29%</td></tr>
+</tbody></table></div>
+<div class="scroll" tabindex="0" role="region" aria-label="Comparison losses and retained power"><table><thead><tr><th scope="col">Test</th><th scope="col">Accuracy</th><th scope="col">Joint passes / 20,000</th><th scope="col">Mean retained</th><th scope="col">Powered / passes</th><th scope="col">Share</th></tr></thead>
+<tbody>
+<tr><th scope="row">2 (stopped)</th><td>95%</td><td>5,665</td><td>24.73 of 46</td><td>24/5,665</td><td>0.42%</td></tr>
+<tr><th scope="row">2 (stopped)</th><td>97%</td><td>19,412</td><td>33.12 of 46</td><td>8,590/19,412</td><td>44.25%</td></tr>
+<tr><th scope="row">2 (stopped)</th><td>99%</td><td>19,997</td><td>41.99 of 46</td><td>19,991/19,997</td><td>99.97%</td></tr>
+<tr><th scope="row">3</th><td>95%</td><td>4,255</td><td>99.68 of 157</td><td>4,203/4,255</td><td>98.78%</td></tr>
+<tr><th scope="row">3</th><td>97%</td><td>19,660</td><td>121.96 of 157</td><td>19,660/19,660</td><td>100.00%</td></tr>
+<tr><th scope="row">3</th><td>99%</td><td>20,000</td><td>143.96 of 157</td><td>20,000/20,000</td><td>100.00%</td></tr>
+</tbody></table></div>
+<p>Run <code>stats.ideal</code> on each successful trial’s sorted nonempty sheet counts. Identical counts share the same seeded calculation. Keep whole pairs or triples only. This measures power before grading losses, ties in the answers and the informative-sheet check. The separate finish simulation includes those design stresses without reading errors. The two probabilities cannot be multiplied.</p>
+<p>Regression checks include <code>test_one_edit_unique_best_and_short_edge</code>, <code>test_f107v_missing_ra_cannot_move_boxes</code>, <code>test_f6v_omission_reads_on_outward</code>, <code>test_f8r_inserted_y_is_not_the_physical_y</code>, <code>test_twin_and_one_edit_neighbour</code>, <code>test_nonparagraph_competitors_and_extra_character</code>, <code>test_real_address_challenges</code>, <code>test_visible_crop_despite_box_and_scale_errors</code>, <code>test_pilot_geometry_matches_rendered_donor</code>, <code>test_retention_uses_surviving_sheet_counts</code> and <code>test_power_among_control_passes</code>.</p>
+</details>
+<h2 id="checks">Can a wrong reading pass?</h2>
+<p>For each internal sign boundary, use the nearest six EVA characters per side, including the pair. Count ch, sh, cth, ckh, cph and cfh as single signs. Include non-paragraph text. Find the fewest edits from that location to a different clean address on the same page before using any reply. Omit a sign and keep reading outward, insert a sign and clip the outer excess, or substitute one sign. The reverse journey can cost a different amount.</p>
+<p>A shift of one sign costs at most two edits, one omission and one insertion. Compare clean twins and all one-edit neighbours, which must share at least one exact side. Lose twins. Require an exact reading with a one-edit neighbour. Else allow one edit, also on isolated two-sign lines. Require three correct characters per side or all if shorter. Count ? as wrong. Require a unique best match on the requested band before checking word boundaries. Reject equally good alternatives even if they would fail a later check. Reject any best path that inserts or omits a central sign. For locators also require a unique best cut between two whole boxes. Planted controls keep their exact rule.</p>
+<p>The builder also counted insertions, omissions and substitutions. The builder reported agreement on all 1,460 tolerance assignments. That enumeration was not stored. On ZL, 6 of 503 reader marks required an exact match. On IT, 5 of 505 did. Test 2 had 1 exact-only site out of 138. Test 3 had 15 out of 314 and lost 4 indistinguishable sites. The remaining addresses allowed one edit.</p>
+<p>Test every original site and every transcribed interruption on compatible reader pages. Use each clean reading once and 50 independent readings per site, rate and model. Seeds are 155517 plus the test number. Choose a different page sign for substitutions and a random page sign for insertions just before the current sign in outward order. In the mixed model choose the three errors equally. Read to six characters or the edge for joins and up to seven surviving signs per side for locators. Compare both returned box identities against original offsets. Insertions have no original box.</p>
+<p>Wrong addresses per accepted reading at the intended sites follow. Require under 1% at 6% sign errors in each column and model. The 10% case gives information only. The actual observer error mix is unknown.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Wrong addresses"><table><thead><tr><th scope="col">Error per sign</th><th scope="col">1b ZL</th><th scope="col">1b IT</th><th scope="col">2 ZL (stopped)</th><th scope="col">3 ZL</th></tr></thead>
+<tbody>
+<tr><th scope="row">3% substitution</th><td>0/23,989</td><td>0/24,230</td><td>0/6,627</td><td>0/14,625</td></tr>
+<tr><th scope="row">3% omission</th><td>0/22,755</td><td>0/23,027</td><td>0/6,191</td><td>0/13,968</td></tr>
+<tr><th scope="row">3% insertion</th><td>0/22,922</td><td>0/23,142</td><td>0/6,315</td><td>0/14,098</td></tr>
+<tr><th scope="row">3% mixed</th><td>1/23,369</td><td>4/23,414</td><td>1/6,432</td><td>2/14,241</td></tr>
+<tr><th scope="row">6% substitution</th><td>0/21,669</td><td>0/21,889</td><td>0/5,967</td><td>0/13,125</td></tr>
+<tr><th scope="row">6% omission</th><td>2/19,805</td><td>1/20,034</td><td>1/5,336</td><td>0/11,971</td></tr>
+<tr><th scope="row">6% insertion</th><td>0/20,410</td><td>0/20,654</td><td>0/5,625</td><td>0/12,464</td></tr>
+<tr><th scope="row">6% mixed</th><td>18/20,625</td><td>15/20,873</td><td>11/5,664</td><td>17/12,468</td></tr>
+<tr><th scope="row">10% substitution</th><td>0/17,913</td><td>0/18,142</td><td>0/4,931</td><td>0/10,717</td></tr>
+<tr><th scope="row">10% omission</th><td>4/15,439</td><td>4/15,653</td><td>1/4,178</td><td>0/9,368</td></tr>
+<tr><th scope="row">10% insertion</th><td>0/16,686</td><td>0/16,808</td><td>0/4,557</td><td>0/10,189</td></tr>
+<tr><th scope="row">10% mixed</th><td>32/16,825</td><td>38/17,045</td><td>17/4,525</td><td>30/10,128</td></tr>
+</tbody></table></div>
+<p>The clean wrong-band and next-space probes produced no wrong matches. A neighbouring window can still contain the target boxes. A reader join at the actual next space is correct. This cannot tell whether the observer mistook a space for a drawing. At 6% omissions the only accepted wrong-band IT probe was wrong (1 of 25,250 offered). Pooling all three probe types, the highest rate at 6% was 12 wrong among 6,084 accepted (0.197%, Test 2 mixed). These deliberately displaced probes are separate from the intended readings above. See <code>addresses_checked</code> in design.json for all offered, accepted and wrong counts.</p>
+<p>The independent script <code>python -m routes.v.tests.attack_addresses</code> uses the public join and box functions with its own sign parsing and original offsets. It tries deleting or duplicating each of the nearest seven signs on either side, then deleting two consecutive signs. Single edits gave 0 wrong among 32,632 accepted. Double omissions gave 7/2,613 wrong joins on ZL, 8/2,667 on IT, 0/650 wrong pairs in Test 2 and 0/1,313 in Test 3. These targeted challenges do not estimate observer frequencies.</p>
+<h2 id="rules">From photographs to a decision</h2>
+<ol class="flow">
+<li><strong>Review one pin</strong>Keep both pilot decks, sources and wording fixed.</li>
+<li><strong>Check readability</strong>Repeat a missed pilot once before any main call.</li>
+<li><strong>Freeze replies</strong>Audit each job. Replay the pilot before using it.</li>
+<li><strong>Score once</strong>Check controls, losses and power on the retained sheets.</li>
+</ol>
+<h3>What counts as evidence</h3>
+<p><a href="https://www.voynich.ninja/thread-2945-page-2.html">MarcoP, 28 September 2019</a> and <a href="https://www.voynich.ninja/thread-6265.html">quimqu, 3 November 2026</a> reported the restart pattern. Route G found y plus a plain tall sign at 29/223 drawing marks versus 48/1,190 spaces on new open sheets. The later-line split followed inspection. The corrected Route G check (66f9d81) found a 9.1-point excess after matching the preceding sign. These comparisons cannot establish novelty, meaning or cause.</p>
+<p>Use open single panels. Exclude photos 165–167, nine exceptional layouts and calibration page f1r. Only the code and orchestrator hold the key. Fresh observers see anonymous images without transcriptions, partner keys or hypotheses. Record recognition.</p>
+<h3>1b · Drawing interruptions</h3>
+<p>Inspect 2,610 bands fitted to ZL counts on 35 sheets. Mark both edges and exactly six unspaced EVA characters each side. Use one ? per unreadable character and fewer only at line edges. Record uncertainty and skipped bands. Repeat 13 pages separately. Match one-to-one within 15/1,000 page width at both edges on the same band.</p>
+<p>Each round has five constructed pages including 44 bands at 48-pixel pitch. Rows have 0–3 crossings. Obstacle height is independent of crossing. Require at least 123/136 rows returned, 90% correct per returned class (originally 88 crossings, 40 near misses, 40 blanks), 88% precision and 94% flank characters correct across detected crossings for address scoring. Count skips as errors. Report missing, skipped and wrong counts separately. Pilot f1r checks format and reports joins without a content threshold.</p>
+<p>Report two-way ZL and IT agreement by page, section and band count. Omit unreadable bands and mismatched counts (IT f106r). Retain band agreement if addresses fail. Separate duplicates. For reader marks and natural locator pairs, compare six characters per side where available. Before scoring, find the fewest sign edits to another reading on the page, continuing outward after omissions. Reject twins, require exact readings one edit from a neighbour and otherwise allow one edit. Count ? as wrong. Require three correct characters per side or all if shorter. Require a unique best address across the page, on the requested band. Reject any best alignment that drops or inserts either adjacent sign.</p>
+<p>Match later reader marks to unused ordinary ZL spaces by page, line third and preceding sign (room is not measured). Exclude paragraph openers, uncertain starts, duplicates and references on ambiguous bands. Take the first eligible match in reading order. Count y then k, t, p or f within one Route G word, treating ch and sh as distinct signs. Report both shares, excess, all joined starts and bare tall signs.</p>
+<p>Only cases require matching readings. Report reference retention and join rates overall and on later lines. Split by ZL y-plus-tall versus other on bands with one mark per side. Count unclassified marks. Warn on either difference over five points. Unjoined addresses remain unknown.</p>
+<h3>2 · Forward gap (stopped)</h3>
+<p>Too few reliable triples remained for the grouping test. At 97% accuracy, only 44.25% of control passes retained power. No pilot or main calls.</p>
+<h3>3 · Context</h3>
+<p>Use Route I trained without the target sheet. Compare predictions ≥0.70 versus ≤0.30 on different lines within page, central signs and third. Exclude 472 potential Test 2 lines. Retain uncertain separators. Report share ordered, median high minus low and recorded separators after scoring. Four quarter-body controls are descriptive.</p>
+<h3>Pilots and gap controls</h3>
+<p>Before main calls repeat each miss once with the second frozen deck, same wording and thresholds. Either layout pass survives. Starts need both checks together.</p>
+<p>Locate 10/16 sites. Require both boxes at half intersection-over-union on nine, including two renderable f1r sites. Require median relative body error ≤0.15 overall and separately on usable real sites. Require 5/6 orders per separation and median absolute error below 0.15 body per level.</p>
+<p>Locators box signs on numbered strips. Require one best adjacent pair. Require 80% of planted strips returned and both boxes correct on 68% of returns. Repeat 10% of real sites. Require 35% comparable and 65% of those agreeing. Keep imperfect boxes and scales if the padded card shows both signs. Reject nuisance cues ordering ≥75% either way, excluding natural width, aspect and density. Separate partners.</p>
+<p>Separate graders count blank columns between signs. Divide by printed body height. Joins and overlap score zero. Of 60 primary pairs require at least 22 returned complete and 88% strictly ordered. Abstentions lose. Test 3 uses half a body, including 40 pairs with l. Treat differences within 10⁻¹² as equality. Repeat 10% of cards. Drop incomplete comparisons. Report losses by arm, stage and cumulatively, separating partner losses. Warn above five points.</p>
+<h3>Execution</h3>
+<p>Each pilot round allows one reader, one locator and two grading calls. Then allow 24 reader calls, 30 locations and 28 grades for Test 3. At most 90 first attempts. Require one tool-free turn and one JSON answer. Retry a technical break once. Hold access alarms for two readers. Freeze audited replies before scoring once. A crash after the claim requires a recorded orchestrator reset. See <a href="changes.md">procedures and history</a>.</p>
+<details id="outcomes"><summary>Outcome wording and warnings</summary><h3>Outcome sentences</h3>
+<p>Insert retained counts, grid crossing and applicable warnings.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Outcomes"><table><thead><tr><th scope="col">Outcome</th><th scope="col">Sentence</th></tr></thead>
+<tbody>
+<tr><th scope="row">1b, layout</th><td>The reader and transcription counts are reported in both directions.</td></tr>
+<tr><th scope="row">Layout failed</th><td>The reader missed the layout checks. No manuscript agreement or start comparison is reported.</td></tr>
+<tr><th scope="row">No bands</th><td>No readable bands remained for the agreement comparison.</td></tr>
+<tr><th scope="row">Addresses</th><td>The reader missed the address check. Only layout agreement is reported.</td></tr>
+<tr><th scope="row">1b, found</th><td>More matched starts after reader marks had y plus a plain tall sign.</td></tr>
+<tr><th scope="row">1b, not found</th><td>The matched excess after reader marks missed the one-sided 1% threshold. We planned for a 9-point excess with independent cases. A smaller excess remains possible. At 9 and 6 points, respectively, power was {a}/1,000 and {b}/1,000 for independent cases and {c}/1,000 and {d}/1,000 at correlation 0.10.</td></tr>
+<tr><th scope="row">1b, too few</th><td>The reader comparison lacked power. Its estimates carry no verdict.</td></tr>
+<tr><th scope="row">3, found</th><td>Among retained pairs of identical signs the higher prediction of a recorded space more often had the wider gap.</td></tr>
+<tr><th scope="row">3, not found</th><td>The predicted direction missed the one-sided 1% threshold. Power assumes 70% correct orders without measurement error. Controls test half a body. An association remains possible.</td></tr>
+<tr><th scope="row">3, control failed</th><td>A control failed. The context test is inconclusive.</td></tr>
+<tr><th scope="row">3, too few</th><td>Too few reliable pairs remained for the context test.</td></tr>
+<tr><th scope="row">Unreachable</th><td>Too few informative sheet contrasts remained to reach the 1% threshold.</td></tr>
+<tr><th scope="row">Missing evidence</th><td>Control evidence is missing. The comparison did not run.</td></tr>
+<tr><th scope="row">Pilot passed</th><td>The pilot passed.</td></tr>
+<tr><th scope="row">First layout miss</th><td>The first layout pilot missed. Run the second pilot.</td></tr>
+<tr><th scope="row">Pilot failed</th><td>The pilot calls missed their pass marks. The comparison did not run.</td></tr>
+<tr><th scope="row">Joins</th><td>Join rates differed by more than five percentage points. Selection may affect this comparison.</td></tr>
+<tr><th scope="row">Loss</th><td>Loss differed by more than five percentage points across arms. Selection may affect this comparison.</td></tr>
+<tr><th scope="row">Void</th><td>Confirmed access outside the packet. This test is void.</td></tr>
+</tbody></table></div>
+</details><h2 id="record">Revision record</h2>
+<h3>Fifth repair</h3><p>The old matcher accepted a different pair after a skipped sign. On f107v, band 28, removing the first ra selected the second. On f6v, band 4, reading past the missed y moved a mark from 33 to 32. Both readings now fail. A repeated y on f8r cannot supply a new target box. Exact twins and near twins have separate fixtures.</p>
+<p>Test 2 stopped before observation. Of 19,412 control passes at 97% accuracy, 8,590 retained power (44.25%). Test 3 retained power in 19,660/19,660 (100.00%). The target was 80%. The false-alarm, control and power thresholds did not change.</p>
+<details><summary>Fourth repair</summary><p>The fourth repair used substitutions alone. The fifth repair replaces those address and power figures.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Fourth repair"><table><thead><tr><th scope="col">Finding</th><th scope="col">Repair</th><th scope="col">Fixture</th></tr></thead>
+<tbody>
+<tr><th scope="row">1</th><td>Check the recorded f1r hash before the score claim and when replaying either pilot. Missing and changed files stop scoring.</td><td><code>test_pilot_donor_before_claim_and_replay</code></td></tr>
+<tr><th scope="row">2</th><td>Request exactly six characters per side where available and one ? per unreadable position. Six plus five still gives 968/1,056, below the unchanged 94% control.</td><td><code>test_reader_request_matches_character_gate</code></td></tr>
+<tr><th scope="row">3</th><td>Read outer answer objects. Ignore rows inside progress. A second answer or explicit unfinished reply still costs an attempt.</td><td><code>test_json_progress_and_two_answers</code></td></tr>
+<tr><th scope="row">4</th><td>Preserve layout from the first pilot when the second fails. Starts require both passes together. Only two layout misses end layout.</td><td><code>test_reader_pilots_combined_status</code></td></tr>
+<tr><th scope="row">5</th><td>Exclude unknown preceding signs from eligible references. With empty marks, 13,960 of 14,195 qualify.</td><td><code>test_exclude_unknown_previous_from_reference_count</code></td></tr>
+<tr><th scope="row">6</th><td>Count each missing original and repeat, including in band-count groups. Compare only bands returned by both.</td><td><code>test_either_repeat_member_lost</code></td></tr>
+</tbody></table></div>
+</details>
+<details><summary>Stopped Test 2 design</summary><p>Match later herbal or plant-parts yk or yt after drawings to word-initial and spaced examples by section, sheet and tall sign. Require spaced wider in ≥75% of complete triples and median separation ≥0.35 body. Compare absolute distances. Report share nearer close and median advantage. Positions differ. Neither direction assigns y to a word.</p>
+<p>The design used one-body separation and the pilot error limit, six pilot orders, 60 primary controls, 46 triples on 17 sheets, 17 location calls and up to 16 grading calls. The pilot shared narrow anchors with Test 3. Remove both one-body pilot jobs and all Test 2 main jobs. Keep the sites, controls and cue directions in locations-2.json for simulation only. Its call list is empty. Preserve the 472-line exclusion in Test 3. These historical outcomes cannot be issued by a new run.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Stopped Test 2 design"><table><thead><tr><th scope="col">Historical outcome</th><th scope="col">Wording</th></tr></thead>
+<tbody>
+<tr><th scope="row">2 (stopped), found</th><td>Among retained triples the gap after a drawing more often resembled the close reference. This is expected in ordinary writing and says little about y.</td></tr>
+<tr><th scope="row">2 (stopped), not found</th><td>The retained triples missed the two-sided 1% threshold. A preference remains possible. Before applying the power rule, with correlation 0.10, 10% ties and 10% loss, the first grid point with at least 80% power was {effect} among decisive triples. The simulation assumes no further measurement error.</td></tr>
+<tr><th scope="row">2 (stopped), control failed</th><td>A control failed. The grouping test is inconclusive.</td></tr>
+<tr><th scope="row">2 (stopped), too few</th><td>Too few reliable triples remained for the grouping test.</td></tr>
+<tr><th scope="row">2 (stopped), spaced</th><td>Among retained triples the gap after a drawing more often resembled the spaced reference. This does not assign y to a word.</td></tr>
+<tr><th scope="row">2 (stopped), no crossing</th><td>The retained triples missed the two-sided 1% threshold. A preference remains possible. Even the grid through 99% did not establish 80% power under the stated stress assumptions.</td></tr>
+</tbody></table></div>
+</details>
+<details><summary>Prior decisions</summary><p>Test 1 asked whether an outline could be found while hiding the signs and matching available room. The colour mask preserved 0/20 unpainted crossings and rejected 20/20 near misses. All paired images were identical. Each class needed 18/20. The test ended without a manuscript comparison. Only its control failure applies. These four historical sentences stay here for reproducibility.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Prior decisions"><table><thead><tr><th scope="col">Historical outcome</th><th scope="col">Wording</th></tr></thead>
+<tbody>
+<tr><th scope="row">Mask, found</th><td>After matching room, more starts after an outline had y and a tall sign.</td></tr>
+<tr><th scope="row">Mask, not found</th><td>We did not find an excess of y and a tall sign after matching room.</td></tr>
+<tr><th scope="row">Mask, control failed</th><td>The mask lost the outlines. The masked restart test is inconclusive.</td></tr>
+<tr><th scope="row">Mask, too few</th><td>Too few reliable matched starts remained for the restart test.</td></tr>
+</tbody></table></div>
+<p>The records at 1eb28bf and 1f42b24 preserve the earlier proposals. The second revision expanded the samples and replaced fixed retained counts with power on the retained sheet sizes. The third follows the orchestrator’s Phase 15 decisions before any pilot. In particular, PLAN.md approves comparing starts by page, line third and preceding sign. A reader’s drawing edges supply no comparable obstacle distance for ordinary spaces.</p>
+<p>The literature notes identify <a href="https://www.voynich.ninja/thread-2945-page-2.html">MarcoP, 28 September 2019</a> and <a href="https://www.voynich.ninja/thread-6265.html">quimqu, 3 November 2026</a>. Use the corrected Route G report at <code>66f9d8149e1e9747809c34f81fc06f91e7e44769:results/g/restart.md</code>. Its check matched 204/222 marks and changed the excess from 9.2 to 9.1 percentage points. The later-line split followed inspection. The present tests use already studied sheets.</p>
+</details>
+<details><summary>Reading and selection</summary><p>The frame contains all 125 eligible panels with running text. Eligibility ignores recorded interruptions. The guides were fitted to ZL line counts. IT has 46 lines against 47 on f106r, so omit those 47 bands from IT. Report agreement both ways, by page, section and number of bands. Compare 13 independent repeats by geometry. A repeat cannot replace the original. No disagreement alone establishes which reading is right.</p>
+<p>The key contains 88 interruptions on 56 rows plus 40 near misses and 40 blanks. A lost page leaves the denominators. Fewer than 123 returned rows or a missing class means insufficient control evidence. Unreadable rows on returned pages lose. Match both edges one-to-one. Report wrong items, extra marks and skips separately. Score up to six characters per side from the interruption outward. Count omitted and unknown characters as errors. A missed character threshold leaves band agreement available if layout passed. Full starts require both checks in the same pilot and again on main controls.</p>
+<p>Each pilot combines five independently constructed pages with f1r. The second uses new controls and the same excluded manuscript page with a different guide tint and identifier. On f1r require a formatted reply, report how many marks join and leave an empty denominator undefined. There is no content cutoff. The reader pilot includes 164 bands. Main calls span 78 to 201. The photograph is 2,400 pixels high so the smallest main guide pitch is 28.8 pixels. At 1,200 pixels high it would be 14.4. Full source height would more than double the area. Straight constructed rows and a limited alphabet cannot reproduce curved lines, ligatures, uncertain band splits, unusual drawings or all six-page workloads. Observer-side resizing remains untested. Source-coordinate masks hide foliation on copies only.</p>
+<p>A join checks unspaced page text before looking at boundaries. Apply the fifth repair’s address rule. Agreement counts one hit and the extra copies separately. The start analysis excludes all copies at a duplicated address and withholds references on ambiguously read bands. Interpret ch and sh as separate single signs and stop at each Route G word boundary. A lone y cannot borrow a tall sign.</p>
+<p>Ordinary spaces require no reading. The reference denominator is all later ZL spaces on original pages, including skipped bands. Show eligible and matched counts. Unjoined marks have no dependable location. Estimate join rates by following sign only on bands with one reader mark and one readable transcription mark. Also give exact agreement there, unclassified counts and overall joins. These anchors can differ from other marks. If either overall or later-line rates differ by more than five points between sign groups, append the selection warning to either statistical finding.</p>
+</details>
+<details><summary>Gap measurements</summary><p>The stopped Test 2 design had 46 triples on 17 sheets. Forty-two span pages. Mean relative positions are 0.650, 0.530 and 0.428 for drawing, close and spaced. Test 3 reserves 472 potential Test 2 lines. It retains 157 pairs on 24 sheets, with 128 on eight sheets. Fine position and crowding can still differ.</p>
+<p>The third revision changed these f1r donors, in source pixels. The second y moved to (915,1852,950,1900), the two t boxes to (989,746,1075,822) and (776,744,865,826), r to (1156,777,1195,828) and d to (1236,1223,1272,1276). It added l at (1244,791,1277,829) and (1231,1495,1264,1532) and ch at (1269,1160,1326,1190). The fourth tall donor excludes the preceding o. Donor extraction keeps the largest connected stroke.</p>
+<p>Keep the heavier ink variant at MaxFilter width 3 in the pilots and 5 in main controls. Both also use unfiltered strokes. This preserves the checked pilot contours and tests a wider stroke range in the main deck. On the same planted lines the strongest full-deck cue with width 3 versus 5 was 61.67% versus 56.67% in Test 2 and 56.25% versus 54.69% in Test 3. Both remain below the fixed 75% veto. Independent tests read connected contours against a fixed raster grid. The four f1r locations in each pilot must pass the production crop check to count. Their body errors have a separate median. Widths use the same 10⁻¹² boundary tolerance throughout. Equality at 0.15 fails the strict gap-error check and passes the body-error check. Equality at 0.35 passes natural separation.</p>
+<p>Test 3 has l in 106/157 natural and 40/60 primary planted pairs. The latter include 15 lch, 15 ld and 10 lo. Each pilot width peaked at 66.7% on the cue screen. The full main planted sets peaked at 56.7% and 54.7%. Recheck the 75% veto on surviving plants and on primary pairs alone. The four quarter-body pairs cannot rescue a failure. Apply the natural screen separately. Only natural gap-bearing width, aspect and density measures are exempt.</p>
+<p>At location count returned controls, exact boxes and repeat agreement. At grading, separate uncut pairs, technical loss and abstentions. A technical shortfall below the minimum returned evidence gets its own sentence. Discard incomplete comparisons. At each stage report attributable arm losses against that stage’s input, plus partners removed solely for completeness. Accumulate attributable losses against original arm counts. A spread above five points at any stage or cumulatively triggers the warning.</p>
+</details>
+<details><summary>Simulations and limits</summary><p><code>operating.simulate</code> reads both decks and the main manifest. Seeds 154218, 154219 and 154220 each give 20,000 trials per accuracy. Within each trial combine a pass in either pilot with a pass on main controls. The second chance operates only on a missed test. The stopped design used the same six pilot orders and locator inputs. These probabilities are per test.</p>
+<p>Each displaced crossing misses the tolerance and counts against precision. Each failed negative adds one false mark. Draw 12 independent characters per detected crossing. Planted main controls retain the conservative assumption that a box or scale error loses the card. For each natural site and accuracy, draw 1,024 independent mixed readings (8,192 for each pilot site) seeded by the design seed, line text, gap offset and accuracy. Use the production matcher and count only the correct pair of original boxes. Use the resulting site probabilities in the joint trials. Repeat appearances receive independent draws.</p>
+<p>Model a box error as a half-width horizontal shift and a body error as ±25%, both directions equally likely. Pilot checks use their own box positions, intersection-over-union and median errors. All 216 pilot geometry combinations agree with the real renderer on whether it can make the card. No main target has ground-truth boxes. For each main site draw one of the eight pilot geometries uniformly, apply its assigned print size and require the padded crop to contain both complete signs. Retained means a usable crop; its scale can still be off by up to 25%. The live grader must still reject clipped or ambiguous ink. This model cannot establish how often other shapes, vertical shifts, neighbouring ink or biased scale estimates will spoil a card.</p>
+<p>Compare repeat windows and both pairs of boxes using the same primary draws as the main sites. A reversed order swaps the two known widths. At the required order rate both level medians then pass. Recompute planted cue votes after crop loss. For Test 2 model correct and reversed natural separations as +1 and −1 body. Assume successful delivery, valid format and no natural cue veto. The estimates do not cover correlated observer errors or a systematic scale bias.</p>
+<p>Power is separate. The stricter matching rule reduces the proxy from 407 to 314 on 27 sheets. At 6, 8, 9 and 10 points the independent detections per 1,000 are 711, 885, 940 and 973. At correlation 0.10 they are 374, 571, 627 and 727. Six points came from the original proposal as a weaker association. Its precise historical rationale is undocumented. The decision uses nine points. Recompute power on retained sheet counts even for a negative result. Stress adds 10% ties and 10% loss. Passing controls does not guarantee enough data. Whole-sheet intervals describe retained comparisons and cannot correct differential loss.</p>
+<p>For scale, take one random order of each frame with seed 151717 plus the test number. The first passing counts on the tested grids were 225 matches on 27 sheets, 34 triples on 16 and 90 pairs on 19. These figures change with the sheet mix. Test 2 detected a 65% preference in only 132/1,000 correlated trials. Under stress its first grid point with at least 80% power was 83%.</p>
+</details>
+<details><summary>Preparation and handoff</summary><p><code>design.photos()</code> uses manifest eligibility without checking local file existence so a photo-free checkout can reproduce selection. Preparation hashes and loads the required open photographs. A missing file stops the build without silently changing the sample. Use <code>python -m routes.v prepare</code> only with a fresh external VOYNICH_PACKETS directory and the open VOYNICH_PHOTOS directory. Preparation runs the reader evaluator on real ZL and IT with empty and constructed replies before any claim. The resulting 0 and 503 counts are fixtures.</p>
+<p>Check the 60-call per-gap-test budget before rendering. Test 3 uses 58. Its 442 distinct strips occupy about 1.34 GiB as raw RGB before image objects, crops or scratch space. This design holds one test’s strips in memory. A larger frame would need streaming and a new budget. Above 60 sheets exact simulation uses slower Python convolution. No current sample reaches that limit.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Preparation and handoff"><table><thead><tr><th scope="col">Deck</th><th scope="col">Calls ready</th><th scope="col">Images</th></tr></thead>
+<tbody>
+<tr><th scope="row">Reader pilot</th><td>1</td><td>6</td></tr>
+<tr><th scope="row">Gap pilot</th><td>3</td><td>28</td></tr>
+<tr><th scope="row">Second reader pilot</th><td>1</td><td>6</td></tr>
+<tr><th scope="row">Second gap pilot</th><td>3</td><td>28</td></tr>
+<tr><th scope="row">Reader main</th><td>24</td><td>143</td></tr>
+<tr><th scope="row">Test 3 locations</th><td>30</td><td>474</td></tr>
+</tbody></table></div>
+<p>The manifests select 62 jobs and 685 images from packets-r4. No remaining image or instruction changed. Ignore the 19 unlisted jobs. Allow up to six pages, 16 locator strips or 18 grade cards per call. Frozen locations determine up to 28 grading jobs. Allow 86 first attempts with one pilot round or 90 with both. One technical retry per job gives a ceiling of 180 attempts. At ten minutes each, allow 15 hours serial or 25 four-lane waves (4 h 10 min) with separate stages. Double those times for universal retries. Review and holds are extra.</p>
+<p>After external approval use <code>python -m routes.v STAGE [T] --reviewed SHA</code> with the full reviewed commit. Keep the code, wording, thresholds and decks fixed. Commit the audited evidence and lock before each score or cut, and the scores and grade keys before use. A score claims its single run before computing. A crash after that claim requires a recorded reset by the orchestrator. Preserve the claim and evidence pending that decision.</p>
+<ol><li>Run <code>reader-pilot</code>, <code>freeze-reader-pilot</code>, <code>score-reader-pilot</code> and <code>pilot</code>, <code>freeze-pilot</code>, <code>score-pilot</code>. For a missed pilot append <code>-2</code> to each of its three stages once before any main call. A missed gap pilot uses the second locator, narrow anchors and half-body cards. Recompute the full pilot summary from the frozen replies before admitting a main test.</li><li>For 1b follow <code>read</code>, <code>freeze-reader</code>, <code>score-reader</code>. For a passing Test 3 follow <code>locate</code>, <code>freeze-locations</code>, <code>crops</code>, <code>grade</code>, <code>freeze-grades</code>, <code>score</code>. Reconstruct the grade key from frozen locations before use.</li><li>A progress message may precede one answer. Two answers cause a technical failure. An earlier answer wrapped in another object is not seen as an answer. Missing audit evidence and tool alarms remain separate. Read diagnostics for malformed or unreadable peer thread evidence. A partial scan cannot rule out a collision. Keep earlier answers fixed.</li><li>The sibling <code>.alarm.votes.json</code> names the alarm SHA-256 in <code>alarm</code> and two distinct readers, each with a decision and reason. Split votes and unreadable evidence remain blocked. Two outside votes void that test. Two clear votes discard the affected tool answer and permit only a remaining technical attempt.</li></ol>
+</details>
+<details><summary>Third revision regression checks</summary><div class="scroll" tabindex="0" role="region" aria-label="Third revision regression checks"><table><thead><tr><th scope="col">Finding</th><th scope="col">Change</th><th scope="col">Regression test</th></tr></thead>
+<tbody>
+<tr><th scope="row">1</th><td>Require page uniqueness on the stated band. The fourth repair changes the error tolerance.</td><td><code>test_longer_flanks_and_wrong_band</code></td></tr>
+<tr><th scope="row">2</th><td>Isolate the donor and measure the two main contours against a fixed grid.</td><td><code>test_fourth_t_real_contours</code>, <code>test_pilot_raster_truth_table</code></td></tr>
+<tr><th scope="row">3</th><td>Check real crops and natural body error separately.</td><td><code>test_natural_crop_and_body_separate</code></td></tr>
+<tr><th scope="row">4</th><td>Preserve strict and inclusive thresholds at equality.</td><td><code>test_strict_gap_error_at_pilot_heights</code>, <code>test_inclusive_separation_on_46_triples</code></td></tr>
+<tr><th scope="row">5</th><td>Pool flank characters, expand controls and simulate both pilot chances with the main checks.</td><td><code>test_joint_control_operating_points</code>, <code>test_reader_pilot_character_and_format_boundaries</code></td></tr>
+<tr><th scope="row">6</th><td>Include dense pages, multiple interruptions, balanced heights, f1r and l.</td><td><code>test_control_density_multiplicity_and_height</code>, <code>test_context_controls_use_realistic_pairs</code>, <code>test_pilot_folio_is_covered</code></td></tr>
+<tr><th scope="row">7</th><td>Accept progress and classify extra answers as technical failures.</td><td><code>test_json_progress_and_two_answers</code></td></tr>
+<tr><th scope="row">8</th><td>Match page, line third and preceding sign without fallback.</td><td><code>test_thirds_and_sign_are_required_for_matching</code></td></tr>
+<tr><th scope="row">9</th><td>Replay pilot results and limit second attempts to missed tests.</td><td><code>test_swapped_pilot_replayed</code>, <code>test_second_pilot_retries_only_live_width</code>, <code>test_reader_second_attempt_before_main</code></td></tr>
+<tr><th scope="row">10</th><td>Accumulate original arm losses separately from partner exclusions.</td><td><code>test_cumulative_case_loss_across_all_stages</code></td></tr>
+<tr><th scope="row">11</th><td>Distinguish missing evidence, skips, abstentions and wrong marks.</td><td><code>test_reader_lost_skipped_wrong_and_precision_alone</code>, <code>test_grade_transport_loss_and_abstentions</code></td></tr>
+<tr><th scope="row">12</th><td>Use Route G signs and word boundaries.</td><td><code>test_route_g_single_y_does_not_reach_next_word</code></td></tr>
+<tr><th scope="row">13</th><td>Cite dated reports, shorten the live contract and archive the mask.</td><td><code>test_contract_sources_and_history</code></td></tr>
+<tr><th scope="row">14</th><td>Identify incomplete thread scans in the log.</td><td><code>test_partial_thread_scan_warns</code></td></tr>
+<tr><th scope="row">15</th><td>Calculate the call budget before making images.</td><td><code>test_call_budget_before_render</code></td></tr>
+<tr><th scope="row">16</th><td>Split touched preparation and scoring functions. Rehearse with both transcriptions.</td><td><code>test_dry_run_real_transcriptions</code>, <code>test_closed_rehearsal</code></td></tr>
+<tr><th scope="row">Reader notes</th><td>Report duplicates, agreement by band count, selection warnings and retained power.</td><td><code>test_separate_duplicate_and_unmapped_marks_by_density</code>, <code>test_join_selection_and_retained_power</code>, <code>test_join_warning_is_strict</code></td></tr>
+</tbody></table></div>
+</details>
+<footer><span>Prepared deck · packets-r4 · 62 active jobs / 685 images</span><span><a href="design.json">Design data</a> · <a href="#controls">Back to controls</a></span></footer></main></body></html>

@@ -1,0 +1,37 @@
+{
+ "astra": {
+  "audit": "failed",
+  "standing": "audit failed, proposal only: never a candidate or a lead without a new clean run",
+  "reasons": [],
+  "flagged": [
+   {
+    "where": "transcript-1.jsonl",
+    "what": "command_execution: '/sl./s' is outside the input folder"
+   },
+   {
+    "where": "logs/files-opened",
+    "what": "open\t\\\\.\\nul"
+   }
+  ],
+  "hand-in": {
+   "keys": [],
+   "none.md": true,
+   "procedure.md": true,
+   "log": true,
+   "complete": true
+  },
+  "keys": {},
+  "not scored": []
+ },
+ "fable": {
+  "audit": "none",
+  "standing": "not scored",
+  "reasons": [
+   "stopped by the provider's safeguards, not a result"
+  ],
+  "flagged": [],
+  "hand-in": null,
+  "keys": {},
+  "not scored": []
+ }
+}

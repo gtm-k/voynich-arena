@@ -1,0 +1,35 @@
+{
+"mode": "final",
+"run": "20261217T084241Z-random-latin-fc5e",
+"cell": {
+"name": "random-latin",
+"route": "b",
+"family": "naibbe-random",
+"language": "latin",
+"error": 0.0,
+"languages": [
+"latin",
+"italian"
+],
+"solver": "routes.b.solver",
+"settings": {
+"starts": 8,
+"trials": [
+70000,
+60000,
+50000
+],
+"sign_starts": 10
+},
+"threads": 6,
+"time_limit_s": 600,
+"uses_model": false
+},
+"commit": "08c357c374bfa19fcdda8ff7a5effe47f4ab8f43",
+"salt": "fc5e6185dd2a22510aaf5c29346d0a83",
+"cell_sha256": "7013ede39329eaf89ee313df85a5922ee8bd28e244e1f98cfbae095dcdcfbc8b",
+"pair": [],
+"cell_path": "routes/b/cells/random-latin.json",
+"sources": "routes.b.sources",
+"started": "20261217T084241Z"
+}

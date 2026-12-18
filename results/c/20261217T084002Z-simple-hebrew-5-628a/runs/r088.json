@@ -1,0 +1,317 @@
+{
+"outcome": "done",
+"why": "",
+"solver_seed": 2887394921,
+"input_sha256": "ab10630ec48b3d448389ac0b880155102867a633b3ce8a279dda863cd97d2811",
+"solving_sha256": "ec1d26e578d90d8907cf6ba425e4c7fdd6f0f2d50c9a44d21f967862b8fba686",
+"keys": {
+"hebrew": {
+"schema_version": 2,
+"space_mode": "hard",
+"language": "hebrew",
+"units": [
+{
+"glyphs": "F",
+"out": "ו",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "י",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "I",
+"out": "א",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "t",
+"out": "ה",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "l",
+"out": "מ",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "k",
+"out": "ב",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "T",
+"out": "ר",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "ת",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "v",
+"out": "ל",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "g",
+"out": "נ",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "ש",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "כ",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "S",
+"out": "ד",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "U",
+"out": "ע",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "b",
+"out": "ק",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "פ",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "P",
+"out": "ח",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "s",
+"out": "ס",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "ט",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "G",
+"out": "ג",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "u",
+"out": "ז",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "j",
+"out": "צ",
+"cost": 1,
+"pos": "any"
+}
+]
+},
+"latin": {
+"schema_version": 2,
+"space_mode": "hard",
+"language": "latin",
+"units": [
+{
+"glyphs": "F",
+"out": "i",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "e",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "I",
+"out": "a",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "t",
+"out": "u",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "l",
+"out": "s",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "k",
+"out": "n",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "T",
+"out": "c",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "o",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "v",
+"out": "r",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "g",
+"out": "l",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "t",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "d",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "S",
+"out": "p",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "U",
+"out": "m",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "b",
+"out": "x",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "b",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "P",
+"out": "h",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "s",
+"out": "g",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "",
+"out": "y",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "G",
+"out": "f",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "u",
+"out": "z",
+"cost": 1,
+"pos": "any"
+},
+{
+"glyphs": "j",
+"out": "k",
+"cost": 1,
+"pos": "any"
+}
+]
+}
+},
+"signs": {
+"A": "j",
+"B": "k",
+"C": "I",
+"D": "v",
+"E": "S",
+"F": "s",
+"G": "",
+"H": "",
+"I": "P",
+"J": "g",
+"K": "",
+"L": "F",
+"M": "",
+"N": "",
+"O": "t",
+"P": "T",
+"Q": "u",
+"R": "",
+"S": "G",
+"T": "l",
+"U": "b",
+"V": "U"
+},
+"output_sha256": "4c7febde611b137024cfd32c1c0544a8ff6ea23fcba5dcd1db31337d40aa7533",
+"seconds_by_language": {
+"hebrew": 10.28200000000652,
+"latin": 7.85899999999674
+},
+"seconds": 18.14100000000326
+}

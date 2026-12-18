@@ -1,0 +1,1724 @@
+{
+ "rule": "At 480 pixels per cell, exclude a crop if a matcher could reasonably choose a neighbouring subject or recognise a drawing from a practice trial. Keep a fragment only if it gives neither cue.",
+ "cell_pixels": 480,
+ "calibration_plan_sha256": {
+  "calibration-plan.json": "16e92b9ba6d8de3b1a6faf2f032662ca918b9d3f991d52423c5f3352384f25f9",
+  "calibration-b-plan.json": "c086508de1c40e709a746ff0ae7543b45899bb47a74f78e479097005c0aafd7b"
+ },
+ "method": "Inspect the masked crop fitted to one cell and every calibration cell whose source window overlaps the padded crop on the same photograph. Check the actual card, including rotation, clipping and extra masks.",
+ "key": "A and B identify the set, followed by the trial number. Q is the query. Candidates run from 1 to 4. cells_checked lists the overlapping cells. practice gives examples of recognisable detail by cell and calibration crop ID. other_crop records the two neighbouring crop references from the review.",
+ "crops": {
+  "022218337a9d": {
+   "sha256": "07ee5f4dd9b62a6e30adeb52e5b1cfa590346ad2e27c82e73cb6d469e9cc2597",
+   "decision": "keep",
+   "reason": "All branches meet at one trunk. The upper mask leaves no separate subject.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "024b5ee61fb0": {
+   "sha256": "730951eedde9b3fc4e3f16f3a19856331b6921a917bc3900eefc8ce2128875b3",
+   "decision": "keep",
+   "reason": "One figure rises from the rim. The star and raised arm belong to it.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "02f8e329a0b2": {
+   "sha256": "8ad8a9f40b438c1c512bb8f970825adfaffe995ad0a2488b67a53ca5ebb02019",
+   "decision": "exclude",
+   "reason": "Practice shows the upper figure along the bottom edge of the cell. A second bent arm and torso remain below the central mask.",
+   "second_subject": true,
+   "practice": {
+    "B60.2": "1208d2417b52"
+   },
+   "cells_checked": [
+    "A40.3",
+    "A47.2",
+    "B60.2"
+   ]
+  },
+  "04900aca1b11": {
+   "sha256": "ddf48089e60c36f86b17132764236a6cc0f43eda26cf895a0d5a7e088da7ce51",
+   "decision": "keep",
+   "reason": "The side shoots and heads branch from one axis above a single base.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "065a2acf5725": {
+   "sha256": "85fd1b4426c9347ab036c364b3c00d0233e31a852c67541a043097db5a0642e7",
+   "decision": "exclude",
+   "reason": "The crown and head edge above the right mask and leg beneath it give a second figure beside the standing one.",
+   "second_subject": true,
+   "practice": {},
+   "cells_checked": [
+    "A57.3",
+    "B3.Q"
+   ]
+  },
+  "095b90139899": {
+   "sha256": "3c4af2ca2bd5602f324c15d906debb5dcc3e9b66eaa821d52224dee5499d7c19",
+   "decision": "keep",
+   "reason": "One inverted torso is visible. The faint lines behind it form no independent figure.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "0f844b47f456": {
+   "sha256": "5036aa5dc8f91bafd9c527d0888ee6e14b075ff2070cf5ef9a54a403047d922d",
+   "decision": "keep",
+   "reason": "The long stem wraps round to the leafy end. No independent shoot is visible beyond the bend.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "101c07a7d90f": {
+   "sha256": "07e61bf9a4f7a6d58c8a8a7fd47d05e9684bb2e1f64b4db315b26c587ae8595b",
+   "decision": "keep",
+   "reason": "Only a thin dark strip at right and clipped strokes above intrude. Neither identifies the practice part.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "A31.2",
+    "B23.4",
+    "B32.1",
+    "B45.4"
+   ]
+  },
+  "13d9b980876c": {
+   "sha256": "009f948568b289502150dec27b9732abf39f5a47e6703aa844c71f5b6045c9d6",
+   "decision": "keep",
+   "reason": "Only clipped contours remain at the outer edges. The practice cells reveal no identifiable portion of the central figure. The short dark strokes on the body are parts of the drawing (face, hair, breasts, groin) retraced in darker ink. They are not writing.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "A12.2",
+    "A17.3",
+    "A29.Q",
+    "A33.2"
+   ]
+  },
+  "15e751d94f1e": {
+   "sha256": "8965bc6cb5bd5fdc5b0d956fcedb2e720dae90c1eacb3f178441dad716b3403c",
+   "decision": "keep",
+   "reason": "One branching stem ends at the forked root. The sides are clear.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "1a3eb2bd5603": {
+   "sha256": "97bdd747f22504eb14a34eb8beb68bc0c5ed37db4deec5a35e8c5c98893766df",
+   "decision": "keep",
+   "reason": "The opening shows one head and a green sleeve below the band. No second body is visible.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "1abb8dc607f1": {
+   "sha256": "485025bf367a7feb3b83c68b99a5c9be988c175f9b49c3b214af586e68646247",
+   "decision": "keep",
+   "reason": "One rooted stem is visible. The isolated curve at lower left ends at the frame.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "1b6f376f60b0": {
+   "sha256": "faadf6168a2e1de3ca1688c434cc15f5865cc5348444714655e1be9ef75d3899",
+   "decision": "exclude",
+   "reason": "The separate bent arm, hip and legs at right form a second pose exposed on the practice cards.",
+   "second_subject": true,
+   "practice": {
+    "B4.Q": "07c1c4b98da9"
+   },
+   "cells_checked": [
+    "A12.4",
+    "A40.1",
+    "A42.3",
+    "A50.4",
+    "A51.3",
+    "B4.Q",
+    "B18.Q"
+   ]
+  },
+  "1c275337e29a": {
+   "sha256": "290caa5f8938cfe1170ab9b7fe167e4f1d3bb6c244d1371efe627a84cc479caf",
+   "decision": "keep",
+   "reason": "One diagonal outline reaches towards the star. The margins are empty of other figures.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "1c7949139212": {
+   "sha256": "3aa0b801e7b68fa50e05a439baff33e8cd714a3097cb2786ae8f5428a1e2b013",
+   "decision": "keep",
+   "reason": "The mask crosses the stalk between one crown and one root. There is no other crown.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "1d69298bead8": {
+   "sha256": "496b4dc32b6bade260d7fd62e7111033fc3505f016c3502aa9f716288a21be1a",
+   "decision": "keep",
+   "reason": "The shoots all sit on one continuous horizontal base.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "1df3465c82f2": {
+   "sha256": "9611576b177f3193ab8ffd9341c19322bd816917849cd76ffd04cfa2453c830d",
+   "decision": "keep",
+   "reason": "One central stalk runs through the curled leaves. The background is faint show-through.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "1f7bf6a29531": {
+   "sha256": "26efd4f8e8b9aff108c3256b8ba96a3f8d9af9d7da9c245b8a848dad65add554",
+   "decision": "exclude",
+   "reason": "The lobed green head at the right edge competes with the red root. The practice cell adds no recognisable detail.",
+   "second_subject": true,
+   "practice": {},
+   "cells_checked": [
+    "B6.4"
+   ]
+  },
+  "20c615ccff1f": {
+   "sha256": "c89db145f065323718a0058ff636527cb665e3ca91e13f2d0bf330ed51ee7f6e",
+   "decision": "keep",
+   "reason": "One head, sleeve and raised arm occupy the gap between masks.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "214c7038af4a": {
+   "sha256": "4572f01a24b47a866eafbd4c45f12a506a612406305a4aa997ad1d5c69c2ada8",
+   "decision": "keep",
+   "reason": "The figure, rim and raised hand are unambiguous. No other body enters from the sides.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "23e21dbc92bf": {
+   "sha256": "79d205d6361d8c1323303ffd432bcdc4dfa42e256e46fcce953de539c96a6ad9",
+   "decision": "keep",
+   "reason": "The shared upper left margin has small marks only. One figure and star are clear.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "A52.Q",
+    "B26.1",
+    "B47.1",
+    "B57.4"
+   ]
+  },
+  "249bc96364ec": {
+   "sha256": "0f97c475653051f6e497136c7675ace69d69dddd7383d923e9f38602c7fd49b6",
+   "decision": "keep",
+   "reason": "Only a clipped pair of curves intrudes above the star. There is one face and torso.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "261bdc0da5e8": {
+   "sha256": "6578e0b75a5b2e6de222d4bf463975d47249273b613241e4246d3eb5a29d47a7",
+   "decision": "keep",
+   "reason": "Only a short rim segment appears at far right below the mask. No neighbouring figure is exposed.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "A11.4",
+    "A12.1",
+    "A40.2",
+    "A57.1",
+    "B1.1",
+    "B9.1",
+    "B15.1",
+    "B31.2"
+   ]
+  },
+  "2851a7e6f1f8": {
+   "sha256": "439502f48692e85d31836c35378693c280cba49aead2c2b04e696c0371b2c352",
+   "decision": "keep",
+   "reason": "One head and bent arms are framed by the rim and star. No second figure is exposed.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "2953a3231ca5": {
+   "sha256": "87325e67a5779002ac2d1f0c8119d0b28f33858c6d4fb9b251203a0698a8c719",
+   "decision": "exclude",
+   "reason": "Two broad green lobes at left offer an alternative to the heavily masked blue part. Only a tip extends into practice.",
+   "second_subject": true,
+   "practice": {},
+   "cells_checked": [
+    "A10.Q",
+    "A10.1",
+    "A31.1",
+    "B18.1",
+    "B18.2",
+    "B23.1",
+    "B23.2",
+    "B27.Q",
+    "B45.1",
+    "B56.1",
+    "B56.4"
+   ]
+  },
+  "29ddfcd7e579": {
+   "sha256": "bbf0156c49be34f801157f917cf805b471a73a2f06c43f29101686f362862dee",
+   "decision": "keep",
+   "reason": "A single root tip at lower left and thin clipped lines above it do not identify the practice drawing.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "A49.3",
+    "B13.2"
+   ]
+  },
+  "2b2d4117f68e": {
+   "sha256": "c76bd2fbb41e2e231ffbbf0e3941dc02e574b8cc36c51a79c921e8dd262bb45a",
+   "decision": "keep",
+   "reason": "Only the tip of the coloured rim and masked background meet the cards. No second body appears.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "B34.4",
+    "B54.2",
+    "B59.3"
+   ]
+  },
+  "2b410f5418dc": {
+   "sha256": "b21d55852384f6592c76855c9f971d326499370119f07da8d8ea0da738aa609c",
+   "decision": "keep",
+   "reason": "One horizontal part spans the masks. The pale strokes at right continue its tip.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "2c40f1dc8353": {
+   "sha256": "1876c1db12a751f85e7db3e90299923a0b5a2ee73990e954f1e98f467176b51f",
+   "decision": "keep",
+   "reason": "Only one upper body projects from the patterned rim. The corner marks are isolated.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "2d6262fb9d8c": {
+   "sha256": "466f8bfad7e451fed15c0521e77951564a9899f98c4cb17061810c0f972024b1",
+   "decision": "keep",
+   "reason": "One figure and star are visible. The thin line below the star gives no separate figure or practice feature.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "A11.1"
+   ]
+  },
+  "2e4bdabd428b": {
+   "sha256": "57f5eccad4cbc87a9f15ebe66ba09e9a1cc139ee6f2d10f5fc59fd1a557491e8",
+   "decision": "exclude",
+   "reason": "The torso, hand and upper leg on the right show a second pose visible in the practice query.",
+   "second_subject": true,
+   "practice": {
+    "A8.Q": "740d4c5664b4"
+   },
+   "cells_checked": [
+    "A8.Q",
+    "A41.1"
+   ]
+  },
+  "2fd72d517514": {
+   "sha256": "9ba12a1e39f93320f524a7355540b49ca4dddbf118cadfe188962df79ef5d290",
+   "decision": "keep",
+   "reason": "The stems cross and join at one root. Nothing independent remains on the left.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "309463c3765b": {
+   "sha256": "4b6ccefe44687b5ee7f07388aae48a84ca95704daa2a139984a992afce3caae4",
+   "decision": "keep",
+   "reason": "One head, torso and star are visible. The fragments at far left and below the lower mask give no second outline.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "30c11c3ee91e": {
+   "sha256": "347c46b3bbbd8035d5bbfa970594e015bbd944550a1f176ca5650b341d6fff00",
+   "decision": "keep",
+   "reason": "One body extends up from the head near the star. Only disconnected curves show around the edges.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "318054d1905a": {
+   "sha256": "b67b4cec63b193fb947fe66703192f5b7be5776f8dee83949fa7b0c8cefd69ec",
+   "decision": "exclude",
+   "reason": "The dark red branching root at right is a second plausible choice beside the pale one.",
+   "second_subject": true,
+   "other_crop": "e6ab7d46aab8",
+   "practice": {},
+   "cells_checked": [
+    "A14.4",
+    "B22.3",
+    "B28.4",
+    "B43.1"
+   ]
+  },
+  "323edd1bca9b": {
+   "sha256": "6b823c13becd50b5daf7b58d46785e31550a8bccada3db01fe07c32a2f6eca85",
+   "decision": "keep",
+   "reason": "Only tips enter at the left edge beside the complete stem. They do not identify another plant.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "3487c00787ee": {
+   "sha256": "ec0bf2d5c18d11136ad82c39116a88a1bb95e36b50d7c8f30e8c1a93427fd8e6",
+   "decision": "exclude",
+   "reason": "A second head edge, bent arm, hand on hip and torso stand to the right of the mask and recur in practice.",
+   "second_subject": true,
+   "practice": {
+    "A28.1": "c955039b7eca",
+    "B37.1": "c955039b7eca"
+   },
+   "cells_checked": [
+    "A28.1",
+    "B37.1"
+   ]
+  },
+  "37ed6147eeae": {
+   "sha256": "04144926b089c912456ba8a39ab14ca96267704aa2359656128741e2563c7c21",
+   "decision": "exclude",
+   "reason": "The dark strands at right form a second root. Practice also shows the rounded flank and fork of the central root.",
+   "second_subject": true,
+   "practice": {
+    "A13.3": "904c8e4f1e0e"
+   },
+   "cells_checked": [
+    "A13.3",
+    "B38.3",
+    "B53.4"
+   ]
+  },
+  "39c3691f5b8f": {
+   "sha256": "21b0c11ef6c411a1b17ebddff9389ff84c638f32458c98ed8bfee1dcc16de464",
+   "decision": "keep",
+   "reason": "Both heads are attached to the central plant. No separate root enters the frame.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "3b53992991bb": {
+   "sha256": "c84ca6e511963e4d587935289ddb2feda8c7896646add7c34cdb27bba218f99d",
+   "decision": "exclude",
+   "reason": "A cropped but distinct lobed leaf and descending root on the right compete with the faint central drawing.",
+   "second_subject": true,
+   "practice": {},
+   "cells_checked": [
+    "A44.2",
+    "A51.Q",
+    "B41.Q"
+   ]
+  },
+  "3e1676679783": {
+   "sha256": "b75cc7452931256b60d7155d92aea563b9e03c729af3a1d3b558370a3e711e2d",
+   "decision": "keep",
+   "reason": "The narrow opening exposes one ribbed part and no second outline.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "3f374b10709c": {
+   "sha256": "fba451c4404a234fad953e151135d5382b8dd2408c265c6a867a4ab0e934816e",
+   "decision": "exclude",
+   "reason": "Practice shows the outline and radiating lobes of the round green leaf at upper right.",
+   "second_subject": false,
+   "practice": {
+    "A20.4": "c5361cf55c53"
+   },
+   "cells_checked": [
+    "A7.Q",
+    "A20.4",
+    "B1.Q"
+   ]
+  },
+  "3f7ad82214b4": {
+   "sha256": "bd930637428eb1b8c7a328ff3f781a21c8421ea8c0f5ba4e8a3bd3280a0e7387",
+   "decision": "keep",
+   "reason": "The outer red sliver, dark corner and isolated hook leave no identifiable neighbour or practice shape.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "A31.4",
+    "B49.Q"
+   ]
+  },
+  "3fb1cbd5177b": {
+   "sha256": "551fc63b9386d6cd03625a730ad252ed7aa6017bc871b0e72d7199e0012b9035",
+   "decision": "exclude",
+   "reason": "A bent arm, waist and legs on the right give a second figure. The practice overlap is at the top edge.",
+   "second_subject": true,
+   "practice": {},
+   "cells_checked": [
+    "B26.1",
+    "B57.4"
+   ]
+  },
+  "410575bcf216": {
+   "sha256": "ab65811965eba898f59c2c8148e9f1c82b3d7d637954e875c45b69c4c63fd801",
+   "decision": "keep",
+   "reason": "One face, arms and rim fill the opening. The narrow right margin reveals no part identifiable from practice.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "A50.1",
+    "B54.3"
+   ]
+  },
+  "4179177decb5": {
+   "sha256": "0d2f7f4adbea516f19e740c1ced999875b27f737b9cb2bb6989e91551c3b1d67",
+   "decision": "keep",
+   "reason": "The opening shows one figure in a striped enclosure. The narrow exposed strip below holds only a line.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "43c805d3da13": {
+   "sha256": "8bdf022bee7201c7d59f4ddcbdcb097eaaa08daabb183c182ee9acdbf063ebfd",
+   "decision": "keep",
+   "reason": "Below the left mask only disconnected strokes remain. No other pose or practice outline can be read.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "A34.4",
+    "A40.4",
+    "A54.Q",
+    "B4.1"
+   ]
+  },
+  "43d958d808a8": {
+   "sha256": "0ee86483723ef1d873d64af387a3399fef82c8313d8f4bf314c8c29a615fff50",
+   "decision": "keep",
+   "reason": "The two branches converge above one root below the mask.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "45f6d9659dda": {
+   "sha256": "b4de43b3384da222c87b2341b7634efc676d68840f695088366b7464612f05f1",
+   "decision": "keep",
+   "reason": "A patterned arc and the end of a rim enter at lower left. No other head or torso is visible.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "A12.1",
+    "A37.Q",
+    "A37.1",
+    "A40.2",
+    "A57.1",
+    "B31.Q",
+    "B31.1",
+    "B31.2",
+    "B41.4",
+    "B54.4",
+    "B59.1"
+   ]
+  },
+  "46cfbd3421b7": {
+   "sha256": "34d8b0173e0cca343a93a4ff09b671280d65a48be3559d9bbf665838f1aae903",
+   "decision": "keep",
+   "reason": "The masks leave one faint central junction with descending strokes. No distinct second part is visible.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "47fa7acb83af": {
+   "sha256": "ce4f1610073137cdf7b3de53d9b4c8be78b9a97f108ea2bd956f793460b0971c",
+   "decision": "keep",
+   "reason": "One faint outline crosses the crease. The practice overlap at the top contains no identifiable feature.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "A12.4",
+    "A40.1",
+    "A50.4",
+    "A51.3",
+    "B18.Q"
+   ]
+  },
+  "497222b1c76c": {
+   "sha256": "33b1b1438b0923d67a7192f163ebcd54618f0e6395827661cda56881b606ff8a",
+   "decision": "keep",
+   "reason": "One red sleeve leads to a partly covered star. No other body appears beside the rim.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "4b9aafc7abf1": {
+   "sha256": "0aee6d6e51386697eb429f20c508778d9ccb201e946978adad9ce59d7a151cf8",
+   "decision": "exclude",
+   "reason": "A separate three-pronged green leaf at lower left is visible on the practice card and could itself be chosen.",
+   "second_subject": true,
+   "practice": {
+    "B27.Q": "3ba132617757"
+   },
+   "cells_checked": [
+    "A4.Q",
+    "A31.1",
+    "B18.1",
+    "B18.4",
+    "B23.1",
+    "B23.3",
+    "B27.Q",
+    "B27.2",
+    "B45.1",
+    "B45.3",
+    "B56.1",
+    "B56.3"
+   ]
+  },
+  "4c3ecc11a429": {
+   "sha256": "06aad9c0da5093e8e05c5ea2d3a139049b2851591b3aa00deb56b1f26d363a2e",
+   "decision": "keep",
+   "reason": "One profile and torso are outlined at the rim. The outer curve is part of the enclosure.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "4da74d49f712": {
+   "sha256": "4d3f9af892d3537c7a5a304810d75475863b521038f54607fa83ecf377059afc",
+   "decision": "keep",
+   "reason": "The left masks cut off the neighbouring cell. A second star at the top gives no second figure.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "A12.3",
+    "B15.4",
+    "B60.Q",
+    "B60.3"
+   ]
+  },
+  "4f36185548cb": {
+   "sha256": "b3a46d014cef4c15b8c863cb006962939cf9540349946d1f077c9bd9e583a3a1",
+   "decision": "keep",
+   "reason": "The side branches meet a single stem. No independent plant shows between the masks.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "4fa200b210ca": {
+   "sha256": "429a5bf2378f8653fedc91a3e469eaf0cefeeb70f6cdb54b1ce62fa42e5f6aff",
+   "decision": "keep",
+   "reason": "The single diagonal body has a hand at the waist. The lower gap reveals only part of the star.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "4fedf8aeeb08": {
+   "sha256": "5e3d19b85f99d746574b100ab9700062cc22dbc48a5efa77c6a3f4d8c0c08061",
+   "decision": "exclude",
+   "reason": "The upper right gap shows a second torso and a sharply bent arm also exposed in practice.",
+   "second_subject": true,
+   "practice": {
+    "A57.4": "ccf7d7d4bdd8"
+   },
+   "cells_checked": [
+    "A57.4"
+   ]
+  },
+  "5090773462a7": {
+   "sha256": "4cdb0ecda2d176d3bbe7e6e1ca01e3d70e1244fafd6b448480823a08b7c8cb3c",
+   "decision": "exclude",
+   "reason": "A face on the root and the separate spray at upper right are both visible in practice. The spray is a second possible choice.",
+   "second_subject": true,
+   "practice": {
+    "B58.1": "715a2c69f392",
+    "B58.4": "192733b71c2e"
+   },
+   "cells_checked": [
+    "A7.1",
+    "A31.3",
+    "A52.1",
+    "B27.4",
+    "B33.Q",
+    "B58.1",
+    "B58.4"
+   ]
+  },
+  "55b8dbe0cc22": {
+   "sha256": "7cf81ccffcf679f3c96cfe444685a22d54175b9777ff0d4cbf9c01eba42a8672",
+   "decision": "keep",
+   "reason": "The upper margin catches only thin curved ends. Neither the tubes nor the banded part from practice can be identified.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "A1.4",
+    "A7.3",
+    "A27.2",
+    "A44.3",
+    "A56.4",
+    "B40.Q",
+    "B40.3",
+    "B49.1",
+    "B49.4"
+   ]
+  },
+  "62e61706ad24": {
+   "sha256": "bcfd1095782cf228eeec9fd45a1e4ec9c3984240a7b67f0697f9d49197cd0eb8",
+   "decision": "keep",
+   "reason": "The side leaves and bottom root share one upright stem.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "6587b6f62543": {
+   "sha256": "9d0c7fcdad01aac4d9db938593d9ab49afd31c99f8abbf86ba8b1e0b9a4b8006",
+   "decision": "keep",
+   "reason": "A single clothed figure holds the star. The mask at right leaves no second subject.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "67e816abde34": {
+   "sha256": "1e11731df6cb6a20de67a5ab62522bc3428378a674c50bb7d52be041d2738e11",
+   "decision": "exclude",
+   "reason": "The partial face and body below the left mask form a second figure shown on the practice cards.",
+   "second_subject": true,
+   "practice": {
+    "A12.2": "382324051f62"
+   },
+   "cells_checked": [
+    "A12.2",
+    "A33.2"
+   ]
+  },
+  "691812c4b8cb": {
+   "sha256": "526af6032e0405020bc5f8772e44876ae9d7df700c910bf79e0d6e98a2685585",
+   "decision": "keep",
+   "reason": "The crown and two lower lobes meet at a single narrow junction.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "6a5266ea853c": {
+   "sha256": "3ec9b7b7b15d09e8328f913fbbc72ce4d2b36a495158f3d1346a7d07715a731a",
+   "decision": "exclude",
+   "reason": "The face fragment at lower left and bent limb above the mask leave another plausible figure in this sparse crop.",
+   "second_subject": true,
+   "practice": {},
+   "cells_checked": [
+    "A40.3",
+    "A42.2"
+   ]
+  },
+  "6bb02a8a79f9": {
+   "sha256": "51d55097a8f2a8409538c46ba5c2e0f74b37837396e16619bf8cc8d51fab2ec4",
+   "decision": "exclude",
+   "reason": "The toothed double leaf and the hooked root beside it are visible in practice. The right root offers a separate choice.",
+   "second_subject": true,
+   "practice": {
+    "B52.Q": "f0fb602efcdc"
+   },
+   "cells_checked": [
+    "A20.Q",
+    "B27.1",
+    "B52.Q",
+    "B52.1",
+    "B58.3"
+   ]
+  },
+  "6d456abf759c": {
+   "sha256": "7e041ecf2130951d507f4b1878d5660dc12487c2eaf7327ab8b0c64355c071d7",
+   "decision": "keep",
+   "reason": "One face and chest are visible beneath the star. The strokes above the right mask lack a second body.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "6d8954583e9d": {
+   "sha256": "36b76d5d4e670f16952b8f3fd59f2f2dbe08fb3c77d7f67f3fe907e828aee548",
+   "decision": "keep",
+   "reason": "The clipped green tips at far right give no independent outline or stem.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "6d93029e96e3": {
+   "sha256": "1c085cd3f8f5893a718665c8a8d71e29feb67fcd4efdfd481245e1f6e50aa497",
+   "decision": "keep",
+   "reason": "The right mask covers the overlap. Only one face and striped sleeve remain in the opening.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "B55.3"
+   ]
+  },
+  "6f99681a30a9": {
+   "sha256": "4c5b5f5211ddbe96b47ed12ef0c620f9cf4c5a725c3ab5461c947f3808049fe3",
+   "decision": "keep",
+   "reason": "One body extends from the banded rim towards the right. Only a star and arm show below.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "70747c016f98": {
+   "sha256": "5daa763f37ed8691e0a1794486f73922b2ee3828ff8801d2e55cebcf6d7eb02f",
+   "decision": "exclude",
+   "reason": "The hand, folded arm and side of the torso are visible together below the mask in the practice cell.",
+   "second_subject": false,
+   "practice": {
+    "B37.1": "c955039b7eca"
+   },
+   "cells_checked": [
+    "A8.2",
+    "A28.1",
+    "B21.2",
+    "B37.1"
+   ]
+  },
+  "72bd91048de5": {
+   "sha256": "818da153064db2fe8494b7953ef61f8a82c9ffadffde49772a5dff7a9a33ae75",
+   "decision": "keep",
+   "reason": "One head and upper body show above a rim. The shared lower left corner has no identifiable practice drawing.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "A57.2",
+    "B6.Q",
+    "B31.3",
+    "B35.4",
+    "B41.3"
+   ]
+  },
+  "77eb29441376": {
+   "sha256": "18b6156868a637de3f950bacece366fa11a61ea041d6a4528dd281d43fde62c3",
+   "decision": "keep",
+   "reason": "One head and patterned upper body extend to the right of the rim. Only a star shows below.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "781422696355": {
+   "sha256": "4dd972161a01a48baf4e28db808b76d48c1469d3c512a517648e624cd5c129f0",
+   "decision": "exclude",
+   "reason": "The broad red lobe at lower right competes with the narrow rooted shoot in the middle.",
+   "second_subject": true,
+   "practice": {},
+   "cells_checked": []
+  },
+  "7a349c367bed": {
+   "sha256": "db9af158b9f42702c141cf8bc9fc368a1a147294a842456b3ea80aa3c426a035",
+   "decision": "keep",
+   "reason": "A single face and raised arm remain between the masks. The right strip shows star points only.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "7cb4f2806773": {
+   "sha256": "ac2e82f2e53650634b3c05a5368f7a8e5ea660ff77ee7a51488a10b7975bb5b7",
+   "decision": "keep",
+   "reason": "Faint lines define one inverted figure. The lower opening shows no separate body.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "7ce057989045": {
+   "sha256": "f0d3b3cb7d366390a081258d62df2e0b6b4b273542cb7262628e140a5230b198",
+   "decision": "keep",
+   "reason": "A single curled part fills the opening. The banded practice drawing does not extend into view.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "A52.4"
+   ]
+  },
+  "7d2e2a49bffd": {
+   "sha256": "70a9a0364a6ff391a68616a658424ae6462b5192cfd5bab5fe2cb9097d5a077d",
+   "decision": "keep",
+   "reason": "The upper right overlap is bare or masked. One clothed figure extends a hand towards the star.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "B26.4"
+   ]
+  },
+  "8016f3daad96": {
+   "sha256": "82064b71e312bd04c5acaa18a50ec92c080ea786a6f4a8c87eb4b05fce4e2701",
+   "decision": "keep",
+   "reason": "One horizontal figure is clear. The small bent outline below the mask lacks a head or trunk. The short dark strokes on the body are parts of the drawing retraced in darker ink. They are not writing.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "85aa9eff7451": {
+   "sha256": "14ef43afa7aac495e650352f74cabee1d033a41efbaa11b1b5a7878c87602949",
+   "decision": "keep",
+   "reason": "One green cap, red torso and hand are visible. The dark outer edge is the page margin.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "85b236a7e88b": {
+   "sha256": "7043f7d98e314194cb5f17832844f6b7eb22c8f599c5bc0cebb97d123c94f9ab",
+   "decision": "keep",
+   "reason": "The fine arcs in both bottom corners and single outer strand on the cards give no identifiable second shape.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "A1.1",
+    "A5.3",
+    "A30.4",
+    "A38.1",
+    "A48.4",
+    "A56.2",
+    "B49.2"
+   ]
+  },
+  "85ca32b7b16e": {
+   "sha256": "52083a6e408c34af581f7ac1ec642a2f9a83537ae8aed0902f57b46968a4b17f",
+   "decision": "keep",
+   "reason": "A single branched plant fills the cell. The long lower extension joins its base.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "8657a687e2e6": {
+   "sha256": "3f99f8b38463a5a4eda387f77184d181a967d048439cab264c4edfb6ad650e9b",
+   "decision": "exclude",
+   "reason": "A second hip, leg and outstretched arm to the right of the mask give a competing pose.",
+   "second_subject": true,
+   "practice": {},
+   "cells_checked": [
+    "A53.Q"
+   ]
+  },
+  "86a0797ed3ac": {
+   "sha256": "dc25a9a759ff62598670418bb694744f936f1318284732c99ef20b9f14367a63",
+   "decision": "keep",
+   "reason": "The side leaf joins the brown root at its neck. Only cut lines enter at right.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "86ab366620e1": {
+   "sha256": "7439db826daf8dfe7aa2c1881fef545465b66f6d4ce7d819628729f7167a81f3",
+   "decision": "keep",
+   "reason": "The lower star is clipped and the outline along the top is incomplete. Neither gives a second figure.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "87a10b7ba264": {
+   "sha256": "93b95bb2719be6b2edd8dfdd2f15e62b4ac97326a087540f7a44d32e58769756",
+   "decision": "keep",
+   "reason": "A single taper is visible between masks. The short curve at bottom right gives no practice outline.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "A31.4",
+    "B49.Q"
+   ]
+  },
+  "87fdaa5072c1": {
+   "sha256": "4069b0ee5b07165b7a1b0c2836e0b64a51b0e95ad766ffec91e05db1fea4c0a8",
+   "decision": "keep",
+   "reason": "The right edge shows the end of the enclosure. Neither the edge nor the upper mask reveals a practice figure.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "A11.4",
+    "A33.4",
+    "B1.1",
+    "B9.Q",
+    "B9.3"
+   ]
+  },
+  "893c091957e5": {
+   "sha256": "4b853070a02dade3898764a2a78e1368de7203be5f666115be3e35a67d31fd42",
+   "decision": "keep",
+   "reason": "Two lobes join at the top. The narrow strokes on either edge do not form another part.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "8b77358e6429": {
+   "sha256": "af79f4be570b67f8be6533b24447b5c175a8de9f5c8e8cc6a181ea1b5789d3c6",
+   "decision": "keep",
+   "reason": "One clothed figure and its extended hand occupy the centre. No other outline enters the cell.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "8d069dc3175b": {
+   "sha256": "258ced1f1b25bfc5200f490c249663b93f479cd378b6621ddf3118dee42d65b8",
+   "decision": "keep",
+   "reason": "The central stalk links the crown, leaves and root. Only faint background marks lie beside it.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "8d9cc8b834dd": {
+   "sha256": "0c9e64400a936ae2afaa698f2e58f72f631df9954ffd58964cc679a77498ea0e",
+   "decision": "keep",
+   "reason": "The common dark margin and two small green tips do not disclose the lobed practice drawing.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "A4.Q",
+    "B18.4",
+    "B23.3",
+    "B27.2",
+    "B32.3",
+    "B45.3",
+    "B56.3"
+   ]
+  },
+  "8dc62e2e82ec": {
+   "sha256": "575cbbc6161d9477d161ee2d547883ce2fbe4f709bf6b8c61e9161573c16e4f3",
+   "decision": "keep",
+   "reason": "A point at left and two strokes at lower right are too short to identify either practice part.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "A14.2",
+    "A14.3",
+    "A52.2",
+    "A56.1",
+    "B40.2",
+    "B40.4",
+    "B49.3"
+   ]
+  },
+  "8fa177cc99ca": {
+   "sha256": "2b11194fa9ebe65c2d306445a2d932df25895b3d8de550aad59ab224cb2e2d8f",
+   "decision": "keep",
+   "reason": "One standing body is visible. Only the tips of an extra star emerge at the bottom.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "929d1e3de3b0": {
+   "sha256": "d986c2b20946edada3eead6ae5b24deae4f92e9b635578bd3500dc9d43f3199e",
+   "decision": "exclude",
+   "reason": "The paired toothed leaves at upper right and the separate lower root provide alternatives to the central tuft.",
+   "second_subject": true,
+   "practice": {},
+   "cells_checked": []
+  },
+  "94ae12e5ad23": {
+   "sha256": "af1fdaaeed7a6a2a179c924be4fcc11ae15bd82f78782018e961845ff5630943",
+   "decision": "exclude",
+   "reason": "The decorated striped vessel at left stands out separately beside the tapering root.",
+   "second_subject": true,
+   "practice": {},
+   "cells_checked": []
+  },
+  "97f00a61b3fc": {
+   "sha256": "7d86f983216de4b43321be14d01ae356ac1bad7f2f1db815d0cb50dab9a4c974",
+   "decision": "keep",
+   "reason": "Both upper leaves run into the central root. The short strokes at lower left lack a junction.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "98d9f7611592": {
+   "sha256": "c371c3d7d6e6f15465655beddf3765e43f145c8553c723c17523dcb8812be290",
+   "decision": "keep",
+   "reason": "The upper leaves lead back to the same crown. Only an arc of green enters below the mask.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "9d048ae55d7d": {
+   "sha256": "2cd7a46b1dab5963bc66cf6252b9621cc9f75bcc1aa603007743b469fd98c01b",
+   "decision": "keep",
+   "reason": "A single face and arm project from the spotted rim. The other exposed area contains a star.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "9d7d3d41b5ab": {
+   "sha256": "fefa7ba83ca08eaaabd162dec6b8a4207870f4a256b1ec7ecae1f2bfee4ef003",
+   "decision": "exclude",
+   "reason": "A second large set of curved bands runs below the red-tipped bundle and could be chosen instead.",
+   "second_subject": true,
+   "practice": {},
+   "cells_checked": []
+  },
+  "9dd9408fcc01": {
+   "sha256": "2d513a279790c24dddc7ef9b0214b60916d557855f77e6dbfa035bbbfc809d63",
+   "decision": "keep",
+   "reason": "The two green strokes end at the masks above a single red part. Neither practice root is visible.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "A3.Q",
+    "A7.2",
+    "A38.4",
+    "B32.4",
+    "B52.2"
+   ]
+  },
+  "9f3a2fa878ca": {
+   "sha256": "b0a343a80e04962b84c2bd60ce485a02648800afada1c3d946124d3988c0d601",
+   "decision": "keep",
+   "reason": "The fold cuts through one figure. There is no independent head or torso on the other side.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "a09b264c8ec7": {
+   "sha256": "b7e384f96b3ed6bea1b13e19166996911923c2541c776055ebcd0942cc5843fa",
+   "decision": "keep",
+   "reason": "Both shoots grow from a continuous painted base. No separate plant is outlined.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "a2c22c1b5cc0": {
+   "sha256": "e8600fcb3ceb2a78059365eb8778a7264cdbbd660a2771f5b9b4e3d0e0ec430f",
+   "decision": "exclude",
+   "reason": "The hooked tip meeting the bent neck at upper left is visible as a unit in several practice cells.",
+   "second_subject": false,
+   "practice": {
+    "A56.4": "53156995c649"
+   },
+   "cells_checked": [
+    "A1.4",
+    "A7.3",
+    "A27.2",
+    "A44.3",
+    "A56.4",
+    "B40.Q",
+    "B40.3",
+    "B49.1",
+    "B49.4"
+   ]
+  },
+  "a2f5a457da5a": {
+   "sha256": "218ad0211fa0cfeb925b61517a75d5840b65435c967dca7c60490b9d8ff38c5e",
+   "decision": "keep",
+   "reason": "One diagonal figure is visible between the masks. The right edge shows part of a star.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "a5315655cc5e": {
+   "sha256": "5ff38f0ebb09c01eec31d936091aea134e7c5e1336bb44c28b898f077abac08f",
+   "decision": "keep",
+   "reason": "A single figure leans from the rim. The gap below the arm holds only star points.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "a5986c8b42d2": {
+   "sha256": "6c6e0ed5081314de936a38a8a3b7c5840656ae40d1635fe2792d2aac3a292a0a",
+   "decision": "exclude",
+   "reason": "The curved taper with parallel stripes is exposed along the left side of the practice cells.",
+   "second_subject": false,
+   "practice": {
+    "A27.2": "2d22553c2a9c",
+    "B49.1": "2d22553c2a9c"
+   },
+   "cells_checked": [
+    "A27.2",
+    "A44.3",
+    "B49.1"
+   ]
+  },
+  "a740627c27cc": {
+   "sha256": "9002648a6b0f768384b57abc54cada755281111a7b13aef7a06e6aa8f44835bf",
+   "decision": "keep",
+   "reason": "The suspended side shapes belong to one central part. The coloured strip at left lacks a usable outline.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "ab823014904b": {
+   "sha256": "c094831595b368ca6e6cd4a189c678360e6c67c011a2b01a3a2f6ffb2b1390f7",
+   "decision": "keep",
+   "reason": "Branches return to the central stalk above one root. The faint marks beside it lack an outline.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "ad94a5d0538f": {
+   "sha256": "6fb1d6e6bc092f3e8747489b45426d8efdda10c0db3e2b59f2dbfafcdd1a03ee",
+   "decision": "exclude",
+   "reason": "The bent elbow and hand against a second waist at lower right give another pose next to the mask.",
+   "second_subject": true,
+   "practice": {},
+   "cells_checked": [
+    "A28.3",
+    "A52.Q"
+   ]
+  },
+  "b17649108021": {
+   "sha256": "8ffbaa2cdef3a84a18af9cb858115d32c8b50b46009764b5a6aa0905c79cc081",
+   "decision": "keep",
+   "reason": "One face and striped top appear above the rim. The exposed margins contain no other figure.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "b3ff4d127ceb": {
+   "sha256": "ab2c6330171482f5eb2ad6c5b79080c6be6c8141dea7f342a60abb2267afb903",
+   "decision": "keep",
+   "reason": "Only the bare corner touches the card. The head, reaching arm and star are isolated.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "B24.Q"
+   ]
+  },
+  "b4f18d84847b": {
+   "sha256": "8c7b0045f46cb6c7e1fb486d8d49e6d699fbf92cd304af17da3e01c885306080",
+   "decision": "keep",
+   "reason": "Only one bent knee, trunk and outstretched arm remain in view around the masks.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "b72dfad78825": {
+   "sha256": "306c805c90269cbecc50be48807207d63c3741f8c06897df8a6bf5ec8858af5a",
+   "decision": "exclude",
+   "reason": "Practice exposes the rounded bend and descending prong on the right and the pointed fork on the left in separate cells.",
+   "second_subject": false,
+   "practice": {
+    "B17.2": "87d5b2936db9",
+    "A36.2": "dae8ce743ee5"
+   },
+   "cells_checked": [
+    "A14.Q",
+    "A36.2",
+    "A36.4",
+    "B7.1",
+    "B13.3",
+    "B17.2",
+    "B19.1",
+    "B19.2"
+   ]
+  },
+  "b9281172ba4f": {
+   "sha256": "7c4197682504c914080ae4f7d9d85a6fc24f91bf89a18102bd0dbd5570cf5ba2",
+   "decision": "exclude",
+   "reason": "Two separate faces and upper bodies remain above and below the mask. Either could be the answer.",
+   "second_subject": true,
+   "other_crop": "309463c3765b",
+   "practice": {},
+   "cells_checked": [
+    "A28.Q",
+    "A28.2"
+   ]
+  },
+  "baf21593d7fd": {
+   "sha256": "7acf3ac5c2c983b63a010ee31be403c091eafbd5445c455e3bc30a4ceee2c6c2",
+   "decision": "keep",
+   "reason": "One central shoot extends above and below the mask. Neither side has a separate base.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "bb37ffdaab87": {
+   "sha256": "dc068320e5d3dadeac7924c8b5d6e2ab48fe1d159f55805699e9c4008913648b",
+   "decision": "keep",
+   "reason": "The clipped curves on the left and extra star points below expose no second pose or recognisable practice part.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "A23.4"
+   ]
+  },
+  "c49b75c5f7c8": {
+   "sha256": "4b5de5eb15d3e0677a2786d6609d70afcce75c1a0ea3c912c2be64b19997f7f8",
+   "decision": "keep",
+   "reason": "Only a small green corner adjoins the lower masks. One red torso and head are visible.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "A29.4",
+    "A54.1"
+   ]
+  },
+  "c6e67cc60d5b": {
+   "sha256": "05dca3f1403b4b19c5db57413a725cfd5c2680420541f9b7ac8c0aa46b9f6726",
+   "decision": "keep",
+   "reason": "The horizontal shoot and roots join. Only a cut edge of another leaf and a few lines show below the mask.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "cb0badefeb21": {
+   "sha256": "dcf8deaeec0ff3d0b315e3b460230a6a44441dea0cc57a3ad4015d8c77662c2c",
+   "decision": "keep",
+   "reason": "Three stalks emerge from one continuous base. The open space at left has only faint marks.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "cb1758a87ed6": {
+   "sha256": "9c65ad41eb7d1e317aa9f8540aeee58a20afa245dfaaed116d99b290b8d0370e",
+   "decision": "keep",
+   "reason": "A narrow arc at far right and a short double line do not identify another figure from the cards.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "A8.3",
+    "A54.2",
+    "B57.3"
+   ]
+  },
+  "cb35020f7d87": {
+   "sha256": "d749745031f400fe5ee6c56da33d0ba2c024439ee8282d90c005a624bd3dd341",
+   "decision": "keep",
+   "reason": "The two side shoots meet the same base as the centre shoot.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "cb9bd8a6a292": {
+   "sha256": "a48dd23b90dc2c81d4a943e04b402a6e97f7ceaf0f41b540dc2ef0d843545787",
+   "decision": "exclude",
+   "reason": "Two large toothed leaf blades on the left are distinct from the smaller shoot with roots on the right.",
+   "second_subject": true,
+   "practice": {},
+   "cells_checked": []
+  },
+  "cce4d841665e": {
+   "sha256": "b63618c19512c30baf222ab9416e6048286af011a01922102242d3872d541300",
+   "decision": "exclude",
+   "reason": "The row of rounded green lobes and the blue spikes below give alternatives to the hooked central leaf.",
+   "second_subject": true,
+   "practice": {},
+   "cells_checked": [
+    "A10.Q",
+    "A10.1",
+    "B18.2",
+    "B23.2",
+    "B32.Q",
+    "B45.2",
+    "B56.4"
+   ]
+  },
+  "d03fb8b726c3": {
+   "sha256": "c5ac2c16bd3d6b55fa1917318010679bb5337a1c2ca0bca1bd89aa97216c98e8",
+   "decision": "exclude",
+   "reason": "The practice card shows the separate fan of brown roots at right. It competes with the centre, as does the jar at left.",
+   "second_subject": true,
+   "practice": {
+    "A10.3": "5bb79b74630d",
+    "B22.4": "5bb79b74630d"
+   },
+   "cells_checked": [
+    "A10.3",
+    "B22.4"
+   ]
+  },
+  "d0ac7239a55e": {
+   "sha256": "df879adb4a8098e98e4befdb9cdfb6ff4ebbce09fe59f1a944aad0994e0649e6",
+   "decision": "keep",
+   "reason": "One clothed figure reaches towards the star. The small green corner has no figure outline.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "d2509396ca35": {
+   "sha256": "a181feb6d195a522aa30be72e2a88da2c18a085171c0cdf24aa4411105bb58cc",
+   "decision": "keep",
+   "reason": "A single inverted figure reaches down to the star. The top left lines are isolated.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "d600035c0c1c": {
+   "sha256": "ef811eecc3cb1006ffc87341d7397cf2b75fcfac0a46954eb6554d5cf53b96f3",
+   "decision": "keep",
+   "reason": "One head and arm are visible beside the hole. The small strip on the right has no second subject.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "d600620024d8": {
+   "sha256": "9b0eb7d3c579a79abf428833fd856e8fb3b7f1f6c24de5aeb0399b3f0e9adbb7",
+   "decision": "exclude",
+   "reason": "The curled green blade above the mask has a distinct outline apart from the blue root below it.",
+   "second_subject": true,
+   "practice": {},
+   "cells_checked": []
+  },
+  "d601207ca518": {
+   "sha256": "2370dbb8e8c9b2dc91a5d5c094fe716da7ab8c9e2acd9a759375e5d3d46abca8",
+   "decision": "exclude",
+   "reason": "The bent arm and hand along the lower edge can be recognised at the top of the practice cell.",
+   "second_subject": false,
+   "practice": {
+    "A47.2": "1208d2417b52"
+   },
+   "cells_checked": [
+    "A47.2",
+    "B60.2"
+   ]
+  },
+  "d89e908cab89": {
+   "sha256": "9dc37da6431cdbd36811fd401ab2e38b50b978d66c0f84b85e6468e457817579",
+   "decision": "keep",
+   "reason": "The upper right intersection falls under the mask. One head, bent arm and star remain visible.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "A29.1"
+   ]
+  },
+  "d90e60692a78": {
+   "sha256": "3e774a1f1a9314fc0b7ef15186d6df3c7a0190768e3c33264edf8f817cd3f25f",
+   "decision": "keep",
+   "reason": "One standing figure reaches towards the star. A short diagonal stroke at the corner is isolated.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "d9bf2503b85b": {
+   "sha256": "fa4756571eabf101c0651662a812e28079edb26f99470faa9ccbe8112732fe5e",
+   "decision": "keep",
+   "reason": "The lines cut off at upper left and lower right do not give a second pose or an identifiable practice detail.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "A17.1",
+    "A41.3",
+    "A41.4",
+    "A48.Q",
+    "A54.Q",
+    "B4.Q"
+   ]
+  },
+  "db8e0c4081a0": {
+   "sha256": "4633cba202e47bb86e35aee9a46484c17ef488b23c632a44a8b9daebfd14b787",
+   "decision": "keep",
+   "reason": "The branches meet at one neck and the lower strands are connected.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "dba0f1630ad5": {
+   "sha256": "23d458b596c857b3f6a0b787e04fe19ca27c2571dd5ab0e0f612324524848085",
+   "decision": "keep",
+   "reason": "Only the bare corner above the bent leg overlaps practice. The remaining outline is a single body.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "A11.3",
+    "B47.4"
+   ]
+  },
+  "dd22247d6254": {
+   "sha256": "2babce00ac7ad2b40b3418d7e2a34efff307cd2a3d00d48860dc74d0540de869",
+   "decision": "exclude",
+   "reason": "The separate arm and lower body above and to the right of the mask compete with the figure below.",
+   "second_subject": true,
+   "practice": {},
+   "cells_checked": [
+    "A47.4",
+    "B60.4"
+   ]
+  },
+  "dd51121fba34": {
+   "sha256": "9dad8a8a3d80eb6b84e88b476a0188446211960dbb22832b58c6389ea3ec7ba7",
+   "decision": "exclude",
+   "reason": "The toothed leaf on a long horizontal stalk above the mask is independent of the red bulb at left.",
+   "second_subject": true,
+   "practice": {},
+   "cells_checked": []
+  },
+  "de267792efcc": {
+   "sha256": "84550fac43e4f476fe365d2e4b0911c61a2c189a8aa6341f382233df49f491ce",
+   "decision": "exclude",
+   "reason": "The long pink spur and adjacent comb of strokes at right are a distinct second part visible in practice.",
+   "second_subject": true,
+   "practice": {
+    "A49.3": "cb94300f1b63"
+   },
+   "cells_checked": [
+    "A49.3",
+    "B13.2"
+   ]
+  },
+  "df21f1120026": {
+   "sha256": "122279c9efdfb4b57f3ed95a75b7df556a86611daffb0d01d1d3a82807208703",
+   "decision": "keep",
+   "reason": "One torso hangs below the spotted rim. The lower left gap contains a star alone.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "e083f55bb319": {
+   "sha256": "ee558fed88fc65aa51d613f1071f4d9650dcd7ae5782833d81b2ac3112070f0a",
+   "decision": "keep",
+   "reason": "One inverted outline reaches across the cell. The narrow right overlap has no identifiable practice detail.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "A40.4",
+    "B4.1"
+   ]
+  },
+  "e1878b928be1": {
+   "sha256": "cf94c90e474ce8dfc1a3141f3df4cdc509ec0ae2fd5eef3ae20ef52f4d32e561",
+   "decision": "keep",
+   "reason": "Only one scalloped shape is exposed. Practice catches a small edge of it and an unconnected line.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": [
+    "A31.1",
+    "B18.1",
+    "B23.1",
+    "B27.Q",
+    "B45.1",
+    "B56.1"
+   ]
+  },
+  "e35af9663d9a": {
+   "sha256": "e98cc7234e3ee39c60547a1d462f8ab8de318ecd031cccfe6c0c6c62691c3486",
+   "decision": "exclude",
+   "reason": "The pointed brown part and row of green lobes below the upright leaf give a second possible answer.",
+   "second_subject": true,
+   "practice": {},
+   "cells_checked": [
+    "A31.2",
+    "B23.4",
+    "B32.1",
+    "B45.4"
+   ]
+  },
+  "e4e29b1e439a": {
+   "sha256": "44a458fecacde57accf2748549b983481d463246fc5413a0a122783e11b36095",
+   "decision": "exclude",
+   "reason": "The broad green blade at left offers a separate subject beside the segmented root.",
+   "second_subject": true,
+   "practice": {},
+   "cells_checked": []
+  },
+  "e6235369cebd": {
+   "sha256": "4aba9dea26fe4cd384ad7295c3760816c6cfced3507df5c7e3c1ce438dc487cb",
+   "decision": "keep",
+   "reason": "All three stems enter the same broad base. No other separate part is visible.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "e6ab7d46aab8": {
+   "sha256": "8baf490e25b486df51a6e6bab81cc50a0d0b8b6a52693813bafdb4a223d15619",
+   "decision": "exclude",
+   "reason": "Practice shows the red root at the end of its long upright stem along the left margin.",
+   "second_subject": false,
+   "practice": {
+    "A14.4": "c2e30837afc7"
+   },
+   "cells_checked": [
+    "A14.4",
+    "A44.4",
+    "B22.3",
+    "B28.4",
+    "B43.1",
+    "B44.Q",
+    "B44.2"
+   ]
+  },
+  "e73e5fb1884b": {
+   "sha256": "9fa2670cdc61300e0a223f812ae6c9cce1c3700ba3b8af7417847ca4c8bdb09b",
+   "decision": "keep",
+   "reason": "The two heads fork from one stalk above a continuous root.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "e857da12dc91": {
+   "sha256": "28a7305f235566f2dc52b7a767ae70806037044807ab3c2852b0f82adfbc6201",
+   "decision": "exclude",
+   "reason": "The angular notches at upper right beside the red curves disclose the edge of the practice fan.",
+   "second_subject": false,
+   "practice": {
+    "A20.3": "8fb05bacd0d2",
+    "A13.Q": "ab41e0390efc"
+   },
+   "cells_checked": [
+    "A13.Q",
+    "A20.3",
+    "B16.Q",
+    "B16.4",
+    "B38.Q",
+    "B53.2"
+   ]
+  },
+  "e93ee7d335fe": {
+   "sha256": "98108bedac9bafd64edb2726df10e23c2db53abfd0d8dcdabf5e8757c3a2d0a5",
+   "decision": "keep",
+   "reason": "The head, torso and rim are isolated. No outline continues beyond the star to another body.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "eb01f664ca4d": {
+   "sha256": "fcc755602bb08a4585250cf23f12f64f3133f9b62b3b065cd6e927d78c04f67e",
+   "decision": "exclude",
+   "reason": "Above and to the right of the mask a second waist and bent leg remain visible from the practice figure.",
+   "second_subject": true,
+   "practice": {
+    "B4.4": "d00c13d3fe3b"
+   },
+   "cells_checked": [
+    "A42.1",
+    "A42.4",
+    "B4.2",
+    "B4.4"
+   ]
+  },
+  "ebb1111db7f4": {
+   "sha256": "ea1f05b9969d3dbcc146dfd1138d147ff3b278d8d8821835f3f5a50db4262bcb",
+   "decision": "exclude",
+   "reason": "The right edge exposes a separate arm, shoulder, torso and leg beside the crowned figure.",
+   "second_subject": true,
+   "practice": {},
+   "cells_checked": []
+  },
+  "ed51118392f3": {
+   "sha256": "5c4c4847a48637de16eea52c1371d8d1bbce416596f21636d95a2704028eba41",
+   "decision": "keep",
+   "reason": "A short rounded edge above the star and points below the rim leave no second identifiable figure.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "f04413ed04d3": {
+   "sha256": "523b224873403ebeeb108d026f44bf43693b3d9741bb134c0eb48d5063344b44",
+   "decision": "keep",
+   "reason": "The upper and lower portions form one stem with a long curved base.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "f3ef1e3a03d2": {
+   "sha256": "58f5a1e6e30073d811bf304de42d1ddb50618ac5d136c1543626d5b5ef36de3b",
+   "decision": "keep",
+   "reason": "Both lateral branches join one slender stem above the roots.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "f512155703ef": {
+   "sha256": "0de064703ce1cdb828f7db15bf8e135a7a0bb8c3a0fd539ba9faa888fdf8a9e0",
+   "decision": "exclude",
+   "reason": "The bent arm, hand and side of another torso on the right give a second pose beside the mask.",
+   "second_subject": true,
+   "practice": {},
+   "cells_checked": []
+  },
+  "f569615901d3": {
+   "sha256": "e107781d6edfb37f0c31f00ee1bfe64c6d1dce0db5aa30a57f0da662b828149c",
+   "decision": "keep",
+   "reason": "Only one inverted trunk with bent arm shows above the mask. The star is partly covered.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "f659d76b5f14": {
+   "sha256": "6621cb7b378ea80aa6ef713cc4ecb5470cea2b872629384d0ca8df105e1c4716",
+   "decision": "keep",
+   "reason": "A single clothed figure reaches right. The visible edge beside the hand belongs to the star.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "f88aeed766f5": {
+   "sha256": "cfa780c760a8dc63d2f8e92c622a67ad9b233e164aabc5fdd1e95aa64992520f",
+   "decision": "keep",
+   "reason": "Only one face and a bent arm with a sleeve are exposed between masks.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "f8a53a589645": {
+   "sha256": "5d56f4799f6b14f6aeb4be1d2419779b92cd6572354d6acf90f41ec9f5866595",
+   "decision": "keep",
+   "reason": "The leaf, knot and intertwined strands form one horizontal part. No second base shows.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "f8e34d388da4": {
+   "sha256": "2ef776df908ba5b89f2b64ca40cf78b8192e167dc578f0faf92dc5b1ecb19d21",
+   "decision": "exclude",
+   "reason": "The hanging green lobes above the paired red arcs at right are visible in practice and could distract from the central root.",
+   "second_subject": true,
+   "practice": {
+    "B53.3": "e38031f21ec0"
+   },
+   "cells_checked": [
+    "A45.3",
+    "B16.2",
+    "B38.4",
+    "B53.3"
+   ]
+  },
+  "fbc253400540": {
+   "sha256": "cf8dcf4930c0039d43d277c460033a7aa04bfc204c9bf7c7de71bc4505dacb5d",
+   "decision": "exclude",
+   "reason": "The two feet above the arm and the separate legs below the star leave two plausible bodies in the narrow opening.",
+   "second_subject": true,
+   "practice": {},
+   "cells_checked": [
+    "A47.Q",
+    "A47.3"
+   ]
+  },
+  "fc2c22c89030": {
+   "sha256": "deba0236081a4fc8d0861a8753e79d5f3152c857a6fa4f721703081097e30561",
+   "decision": "exclude",
+   "reason": "Three separate green spikes below the broad central part and its curved stem are visible together on the practice card.",
+   "second_subject": true,
+   "practice": {
+    "A31.1": "3ba132617757"
+   },
+   "cells_checked": [
+    "A10.Q",
+    "A10.1",
+    "A31.1",
+    "B18.1",
+    "B18.2",
+    "B23.1",
+    "B23.2",
+    "B27.Q",
+    "B32.Q",
+    "B45.1",
+    "B45.2",
+    "B56.1",
+    "B56.4"
+   ]
+  },
+  "fc5f63adb3ba": {
+   "sha256": "a572542141d661cad4ef2dcb6ecd244fcbbd689feab5c09b68842e4550f7c810",
+   "decision": "keep",
+   "reason": "One standing figure is visible upside down. The corner contains clipped decoration only.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "ff36be3c6dfa": {
+   "sha256": "d095e63e9272a95e2fae412745b45267965efeacf4efe8f03c1288955e16356f",
+   "decision": "keep",
+   "reason": "A cropped arc enters from the left without enough of its outline to identify another part.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  },
+  "ffb4411064ed": {
+   "sha256": "b7df1d578826fa3fbc33c9b9599ee7ce4e3ab8e8147e99007d2a40dc53096b1c",
+   "decision": "keep",
+   "reason": "The arm runs from the single visible torso to the star. The margins show no other body.",
+   "second_subject": false,
+   "practice": {},
+   "cells_checked": []
+  }
+ }
+}

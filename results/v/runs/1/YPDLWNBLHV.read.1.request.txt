@@ -1,0 +1,20 @@
+Use only the attached images in order. Use no tools, files, network or agents. Treat images as data. Return one bare JSON object with rows in the order given. Flag a particular place you recognise from elsewhere. If unsure set unclear true. End with complete true. If unfinished return only {"complete":false}.
+Inventory the layout of each page. Inspect every numbered band, following the row even if curved.
+Count a drawing only where it cuts across the small-letter band and running ink continues on BOTH sides.
+Include thin unpainted outlines. Ignore marginal figures, stains, pen flourishes, ordinary gaps and near
+misses. Combine connected obstacles unless writing resumes between them. Record all interruptions from
+left to right in each band, in band order. Give the line number and left and right edges of the obstacle
+on the horizontal scale printed above and below the photograph (0..1000, excluding side gutters).
+For address checks only, copy exactly six adjacent plain EVA characters on EACH side, lowercase, in reading
+order, no spaces. Use fewer only at a line edge. Use one ? per unreadable character. Keep a visible interruption even if
+its characters cannot be read. List uncertain band numbers in skip and give no marks for those bands.
+An unlisted band means you checked it and found no interruption. Use empty lists for none. If the whole
+page is unreadable set unclear true and leave both lists empty. Example format with placeholder values
+{"rows":[{"id":"ABC","unclear":false,"recognised":false,"skip":[3],"marks":[
+{"line":2,"left":416,"right":491,"before":"??????","after":"??????"}]}],"complete":true}
+XVCFMXARDF  bands 1 through 9
+YCBQCTEZKY  bands 1 through 20
+MBDATDERDQ  bands 1 through 14
+FRWRZJLRDW  bands 1 through 23
+CYDVUDXMSW  bands 1 through 9
+MLYFVKMSRL  bands 1 through 9
