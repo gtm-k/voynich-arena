@@ -34,7 +34,7 @@ A *solver* sees part of a text and proposes one key per language. A *judge* test
 One test condition presents the solving parts of 102 texts in shuffled order, with renamed signs and no source labels.
 
 ```mermaid
-flowchart LR
+flowchart TD
     accTitle: How one test condition works
     accDescr: The manuscript samples, ciphers with known answers and artificial texts go to the solver without labels. The judge applies the acceptance rule. The outcome depends on all three groups.
     subgraph IN["One test condition: 102 unlabelled texts"]
